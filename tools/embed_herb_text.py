@@ -4,10 +4,9 @@
 Input : src/dataset-evidence/herb_texts.tsv (row order = model herb index)
 Output: src/dataset-evidence/herb_text_embedding-64.txt (568 x 64)
 
-Pipeline: bge-small-en-v1.5 (384-d, L2-normalized) -> PCA(64) -> row L2-norm.
-PCA keeps the projection deterministic (fixed random_state) and offline.
-Set HF_ENDPOINT (e.g. https://hf-mirror.com) before running if huggingface.co
-is unreachable.
+Pipeline: bge-small-en-v1.5 (384-d, L2-normalized) -> PCA(64) via SVD ->
+row L2-norm. Fully deterministic and offline. Set HF_ENDPOINT (e.g.
+https://hf-mirror.com) before running if huggingface.co is unreachable.
 """
 import os
 import numpy as np
@@ -21,7 +20,6 @@ DIM = 64
 
 def main():
     from sentence_transformers import SentenceTransformer
-    from sklearn.decomposition import PCA
 
     ids, texts = [], []
     with open(TEXTS, encoding='utf-8') as f:
@@ -38,9 +36,12 @@ def main():
     emb = np.asarray(emb, dtype=np.float32)
     print('encoded: %s' % (emb.shape,))
 
-    pca = PCA(n_components=DIM, random_state=42)
-    red = pca.fit_transform(emb).astype(np.float32)
-    print('PCA explained variance (64 comps): %.4f' % pca.explained_variance_ratio_.sum())
+    # PCA via SVD (numpy only, deterministic)
+    centered = emb - emb.mean(axis=0, keepdims=True)
+    _, s, vt = np.linalg.svd(centered, full_matrices=False)
+    red = (centered @ vt[:DIM].T).astype(np.float32)
+    ev = (s ** 2) / (len(emb) - 1)
+    print('PCA explained variance (64 comps): %.4f' % float(ev[:DIM].sum() / ev.sum()))
 
     norms = np.linalg.norm(red, axis=1, keepdims=True)
     norms[norms == 0] = 1.0

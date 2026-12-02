@@ -1,5 +1,6 @@
 # Virtual environments
 .venv/
+.venv-embed-pkgs/
 venv/
 env/
 HGHDA-main/venv/
