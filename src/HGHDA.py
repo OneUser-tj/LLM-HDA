@@ -32,6 +32,19 @@ class HGHDA(herbRecommender):
             assert self.attr_matrix.shape[0] == self.num_herbs, \
                 'herb attribute rows %d != num_herbs %d' % (self.attr_matrix.shape[0], self.num_herbs)
             print('Loaded herb attributes %s from %s' % (self.attr_matrix.shape, path))
+        self.use_sim = False
+        self.sim_file = 'herb_sim_knn10.txt'
+        if self.config.contains('herb.sim.setup'):
+            opt = OptionConf(self.config['herb.sim.setup'])
+            self.use_sim = opt.isMainOn()
+            if opt.contains('-file'):
+                self.sim_file = opt['-file']
+        if self.use_sim:
+            path = os.path.join(dataDir(self.config), self.sim_file)
+            self.sim_matrix = np.loadtxt(path, dtype=np.float32)
+            assert self.sim_matrix.shape == (self.num_herbs, self.num_herbs), \
+                'herb sim shape %s != (%d, %d)' % (self.sim_matrix.shape, self.num_herbs, self.num_herbs)
+            print('Loaded herb similarity %s from %s' % (self.sim_matrix.shape, path))
 
     def buildAdjacencyMatrix(self):
         row, col, entries = [], [], []
@@ -240,6 +253,9 @@ class HGHDA(herbRecommender):
                                                     name='attr_proj')
             self.attr_alpha = tf.Variable(1.0, dtype=tf.float32, name='attr_alpha')
             self.attr_matrix_const = tf.constant(self.attr_matrix, dtype=tf.float32)
+        if self.use_sim:
+            self.sim_alpha = tf.Variable(1.0, dtype=tf.float32, name='sim_alpha')
+            self.sim_matrix_const = tf.constant(self.sim_matrix, dtype=tf.float32)
 
         def self_gating(em,channel):
             return tf.multiply(em,tf.nn.sigmoid(tf.matmul(em,self.weights['gating%d' % channel])+self.weights['gating_bias%d' %channel]))
@@ -263,6 +279,8 @@ class HGHDA(herbRecommender):
 
             new_hc_edge=tf.matmul(dense_H_e,compound_embeddings,a_is_sparse = True)
             new_compound_embeddings = tf.matmul(dense_H_n,new_hc_edge,a_is_sparse = True)
+            if self.use_sim:
+                new_hc_edge = new_hc_edge + self.sim_alpha * tf.matmul(self.sim_matrix_const, new_hc_edge)
             new_pd_edge=tf.matmul(dense_P_e,protein_embeddings,a_is_sparse = True)
             new_protein_embeddings = tf.matmul(dense_P_n,new_pd_edge,a_is_sparse = True)
 
