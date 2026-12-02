@@ -104,6 +104,45 @@ dataset.setup=-dir ./dataset-path        # 论文式纯路径推断数据集
 dataset.setup=-dir ./dataset-evidence    # 证据增强数据集
 ```
 
+## 🧬 中药属性特征注入（LLM-guided）
+
+在 HGHDA 之上为药节点引入 HERB 2.0 的中医属性（四气五味、归经、功效、主治等），提供两种特征形态，共用同一条注入通路。
+
+### 属性数据获取
+
+`tools/fetch_herb_properties.py` 调 HERB `detail_api` 的 `summary` 表，为 568 味药抓取 Property（四气五味）/ Meridian（归经）/ Use part / Function（功效）/ Indication（主治）/ Toxicity 及名称、跨库编号，存为 `src/dataset-evidence/herb_summary_raw.tsv`（行序 = 模型药索引）。覆盖率：Function/Indication 约 78%，Property 60%，Meridian 52%，Toxicity 5%。
+
+### 两种属性特征
+
+| 特征 | 文件 | 构建方式 | 维度 |
+|---|---|---|---|
+| multi-hot | `herb_attribute_multihot.txt` | `tools/build_herb_attributes.py`：31 个性味标签 + 12 个归经标签 + 2 个缺失指示位 | 568×45 |
+| 文本 embedding | `herb_text_embedding-64.txt` | `tools/build_herb_text.py` 拼接字段文本 → `tools/embed_herb_text.py`：bge-small-en-v1.5 编码 → PCA(64) → 行归一 | 568×64 |
+
+multi-hot 可解释但粒度粗：568 药只有 306 种不同向量，226 药因属性字段缺失共享同一向量；文本向量每药唯一（44 味仅有名称的药也能编码）。文本工具需额外安装 `pip install torch sentence-transformers`（主模型不需要）。
+
+### 注入方式（模型构造）
+
+药表示仍由 H-C 超图卷积给出（`hc_edge`），属性经可训练投影升维后以残差形式注入：
+
+```
+h_herb = hc_edge + α · A · W_a
+```
+
+- `A`（568×d）为属性矩阵（d=45 或 64）；`W_a`（d×64）可训练，随 `weights` 字典参与 L2 正则；α 为可训练标量
+- 注入点在 5 层卷积累加之后、与疾病表示点积之前（`src/HGHDA.py`）
+- 开关：配置项 `herb.attribute.setup=on -file <特征文件>`；缺省关闭，行为与原版完全一致
+- 对应配置：`HGHDA_cold_attr.conf`（multi-hot）、`HGHDA_cold_text.conf`（文本向量）
+
+### 冷启动对照（dataset-evidence，seed 42，5 折均值）
+
+| 配置 | AUROC | AUPRC | Best F1 |
+|---|---|---|---|
+| 基线 | 0.7243 | 0.6790 | 0.7242 |
+| + multi-hot 属性 | 0.7280 | 0.6871 | 0.7313 |
+
+multi-hot 的增益在运行间噪声范围内，瓶颈是属性覆盖率与标签粒度；文本向量版用于验证更细粒度的属性信号（结果待补）。
+
 ## 🚀 安装
 
 创建虚拟环境并安装依赖：
@@ -124,6 +163,8 @@ python main.py ./HGHDA.conf            # dataset-path，标准 5 折交叉验证
 python main.py ./HGHDA_cold.conf       # dataset-path，冷启动（按 herb 分组）
 python main.py ./HGHDA_std.conf        # dataset-path，标准 5 折（同 HGHDA.conf）
 python main.py ./HGHDA_evidence.conf   # dataset-evidence，标准 5 折
+python main.py ./HGHDA_cold_attr.conf  # dataset-evidence，冷启动 + 四气五味/归经属性注入
+python main.py ./HGHDA_cold_text.conf  # dataset-evidence，冷启动 + 文本属性向量注入
 ```
 
 注意：本机为 CPU（tensorflow-cpu）环境；不要并行运行两个训练进程。

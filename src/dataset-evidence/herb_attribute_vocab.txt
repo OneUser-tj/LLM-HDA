@@ -1,0 +1,45 @@
+0	Property	Acrid
+1	Property	Astringent
+2	Property	Big Hot
+3	Property	Bitter
+4	Property	Bland
+5	Property	Calm
+6	Property	Cold
+7	Property	Cool
+8	Property	Extremely Poisonous
+9	Property	Hot
+10	Property	Mild
+11	Property	Minor Cold
+12	Property	Minor Warm
+13	Property	Neutral
+14	Property	Pungent
+15	Property	Punkery
+16	Property	Salty
+17	Property	Slightly Bitter
+18	Property	Slightly Cold
+19	Property	Slightly Pungent
+20	Property	Slightly Salty
+21	Property	Slightly Sour
+22	Property	Slightly Sweet
+23	Property	Slightly Toxic
+24	Property	Slightly Warm
+25	Property	Sour
+26	Property	Sweet
+27	Property	Sweetsour
+28	Property	Tasteless
+29	Property	Toxic
+30	Property	Warm
+31	Property	<MISSING_PROPERTY>
+32	Meridian	Bladder
+33	Meridian	Gallbladder
+34	Meridian	Heart
+35	Meridian	Kidney
+36	Meridian	Large Intestine
+37	Meridian	Liver
+38	Meridian	Lung
+39	Meridian	Pericardium
+40	Meridian	Small Intestine
+41	Meridian	Spleen
+42	Meridian	Stomach
+43	Meridian	Triple Energizers
+44	Meridian	<MISSING_MERIDIAN>

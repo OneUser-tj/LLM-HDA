@@ -130,6 +130,33 @@ The model consumes fixed 64-d embeddings for all H_C ingredients
 Embeddings are trained separately from the main model, following the HGHDA
 paper's two-stage design (similarity matrices → compact embeddings).
 
+### Herb attribute matrix (multi-hot)
+
+`herb_attribute_multihot.txt` (568 × 45) encodes each herb's TCM properties
+from `herb_summary_raw.tsv` as a multi-hot vector: 31 Property labels
+(四气五味) + 12 Meridian labels (归经) + 2 missing-indicator columns (one per
+field group, set when the field is NA — ~40% of herbs lack Property/Meridian
+records). Rebuild with:
+
+```bash
+python tools/build_herb_attributes.py
+```
+
+Row order matches the model herb index (first appearance in `H_C.txt`);
+column meanings are in `herb_attribute_vocab.txt`. Loaded by the model when
+`herb.attribute.setup=on` (see `HGHDA_cold_attr.conf`), projected to 64-d by a
+trainable matrix and added to the herb edge embedding.
+
+### Herb text embedding (LLM-guided)
+
+`herb_text_embedding-64.txt` (568 × 64): each herb's summary fields are
+composed into one text (`herb_texts.tsv`, built by `tools/build_herb_text.py`),
+encoded with the local model bge-small-en-v1.5 (384-d, CPU), compressed by PCA
+to 64-d (random_state=42) and row L2-normalized (`tools/embed_herb_text.py`;
+requires `pip install torch sentence-transformers`). Row order matches the
+model herb index. Unlike the multi-hot matrix, every herb gets a distinct
+vector — including the 44 name-only herbs. Used by `HGHDA_cold_text.conf`.
+
 ## 4. Negative samples
 
 All known H-D pairs are positives (rating 1). At training time

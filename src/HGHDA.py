@@ -2,6 +2,7 @@
 import tensorflow.compat.v1 as tf
 tf.disable_v2_behavior()
 from base.herbRecommender import herbRecommender
+from util.config import OptionConf, dataDir
 from scipy.sparse import coo_matrix,hstack
 #import tensorflow as tf
 import numpy as np
@@ -15,6 +16,22 @@ os.environ["CUDA_VISIBLE_0EVICES"]="2"
 class HGHDA(herbRecommender):
     def __init__(self,conf,trainingSet=None,testSet=None,fold='[1]'):
         super(HGHDA, self).__init__(conf,trainingSet,testSet,fold)
+
+    def readConfiguration(self):
+        super(HGHDA, self).readConfiguration()
+        self.use_attr = False
+        self.attr_file = 'herb_attribute_multihot.txt'
+        if self.config.contains('herb.attribute.setup'):
+            opt = OptionConf(self.config['herb.attribute.setup'])
+            self.use_attr = opt.isMainOn()
+            if opt.contains('-file'):
+                self.attr_file = opt['-file']
+        if self.use_attr:
+            path = os.path.join(dataDir(self.config), self.attr_file)
+            self.attr_matrix = np.loadtxt(path, dtype=np.float32)
+            assert self.attr_matrix.shape[0] == self.num_herbs, \
+                'herb attribute rows %d != num_herbs %d' % (self.attr_matrix.shape[0], self.num_herbs)
+            print('Loaded herb attributes %s from %s' % (self.attr_matrix.shape, path))
 
     def buildAdjacencyMatrix(self):
         row, col, entries = [], [], []
@@ -218,6 +235,11 @@ class HGHDA(herbRecommender):
                                                              name='g_W_%d_1' % (i + 1))
             self.weights['gating_bias%d' % (i + 1)] = tf.Variable(initializer([1, self.emb_size]),
                                                                   name='g_W_b_%d_1' % (i + 1))
+        if self.use_attr:
+            self.weights['attr_proj'] = tf.Variable(initializer([self.attr_matrix.shape[1], self.emb_size]),
+                                                    name='attr_proj')
+            self.attr_alpha = tf.Variable(1.0, dtype=tf.float32, name='attr_alpha')
+            self.attr_matrix_const = tf.constant(self.attr_matrix, dtype=tf.float32)
 
         def self_gating(em,channel):
             return tf.multiply(em,tf.nn.sigmoid(tf.matmul(em,self.weights['gating%d' % channel])+self.weights['gating_bias%d' %channel]))
@@ -264,6 +286,8 @@ class HGHDA(herbRecommender):
         protein_embeddings = tf.reduce_sum(all_protein_embeddings, axis=0)
         hc_edge=tf.reduce_sum(all_hc_embeddings,axis=0)
         pd_edge=tf.reduce_sum(all_pd_embeddings,axis=0)
+        if self.use_attr:
+            hc_edge = hc_edge + self.attr_alpha * tf.matmul(self.attr_matrix_const, self.weights['attr_proj'])
 
 
         self.neg_idx = tf.placeholder(tf.float32, name="neg_holder")
