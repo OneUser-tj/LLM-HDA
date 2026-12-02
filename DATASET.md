@@ -149,13 +149,17 @@ trainable matrix and added to the herb edge embedding.
 
 ### Herb text embedding (LLM-guided)
 
-`herb_text_embedding-64.txt` (568 × 64): each herb's summary fields are
-composed into one text (`herb_texts.tsv`, built by `tools/build_herb_text.py`),
-encoded with the local model bge-small-en-v1.5 (384-d, CPU), compressed by PCA
-to 64-d (random_state=42) and row L2-normalized (`tools/embed_herb_text.py`;
-requires `pip install torch sentence-transformers`). Row order matches the
-model herb index. Unlike the multi-hot matrix, every herb gets a distinct
-vector — including the 44 name-only herbs. Used by `HGHDA_cold_text.conf`.
+`herb_text_embedding-64.txt` (568 × 64): each herb's six attribute fields
+(Property/Meridian/Use part/Function/Indication/Toxicity — names excluded)
+are composed into one text (`herb_texts.tsv`, built by
+`tools/build_herb_text.py`), encoded with the local model bge-small-en-v1.5
+(384-d, CPU), compressed to 64-d by deterministic SVD and row L2-normalized
+(`tools/embed_herb_text.py`; run with the numpy-1.26 shadow dir
+`.venv-embed-pkgs` via PYTHONPATH, plus `USE_TF=0`). The 110 herbs with no
+attribute fields get zero vectors and are isolated in the similarity graph.
+Row order matches the model herb index. Used by `HGHDA_cold_text.conf`
+(injection) and, via `tools/build_herb_sim.py`, `HGHDA_cold_sim.conf`
+(herb-herb kNN channel).
 
 ## 4. Negative samples
 

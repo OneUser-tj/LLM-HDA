@@ -47,6 +47,10 @@ def main():
     norms[norms == 0] = 1.0
     red = red / norms
 
+    empty = np.array([t.strip() == '' for t in texts])
+    red[empty] = 0.0
+    print('empty-text herbs zeroed (isolated in sim graph): %d' % int(empty.sum()))
+
     np.savetxt(OUT, red, fmt='%.6f')
     print('row norm mean %.3f -> %.3f' % (float(np.linalg.norm(red, axis=1).mean()), 1.0))
     print('-> %s (%d x %d)' % (OUT, red.shape[0], red.shape[1]))
