@@ -1,0 +1,207 @@
+0	M:Bladder
+1	M:Gallbladder
+2	M:Heart
+3	M:Intestine
+4	M:Kidney
+5	M:Large Intestine
+6	M:Liver
+7	M:Lung
+8	M:Pericardium
+9	M:Skin
+10	M:Small Intestine
+11	M:Spleen
+12	M:Stomach
+13	M:Triple Energizers
+14	P:Acrid
+15	P:Astringent
+16	P:Big Hot
+17	P:Bitter
+18	P:Bland
+19	P:Calm
+20	P:Cold
+21	P:Cool
+22	P:Extremely Poisonous
+23	P:Extremely toxic
+24	P:Hot
+25	P:Mild
+26	P:Minor Cold
+27	P:Minor Warm
+28	P:Neutral
+29	P:Pungent
+30	P:Punkery
+31	P:Salty
+32	P:Slightly Astringent
+33	P:Slightly Bitter
+34	P:Slightly Cold
+35	P:Slightly Cool
+36	P:Slightly Pungent
+37	P:Slightly Salty
+38	P:Slightly Sour
+39	P:Slightly Sweet
+40	P:Slightly Toxic
+41	P:Slightly Warm
+42	P:Sour
+43	P:Sweet
+44	P:Sweetsour
+45	P:Tasteless
+46	P:Toxic
+47	P:Very Cold
+48	P:Warm
+49	T:Extremely toxic
+50	T:Non-toxic
+51	T:Slightly toxic
+52	T:Toxic
+53	U:A drug consisting of dried fungal stroma growing on larva of a caterpillar
+54	U:Achene
+55	U:Aerial parts
+56	U:Aerial parts or root
+57	U:Algae
+58	U:Apisin
+59	U:Balsam
+60	U:Bark
+61	U:Bast
+62	U:Bee glue
+63	U:Bee wax
+64	U:Berry
+65	U:Black seed
+66	U:Body
+67	U:Branch
+68	U:Branch node
+69	U:Branchlet
+70	U:Bud
+71	U:Bulb
+72	U:Cane
+73	U:Capitulum
+74	U:Coral bone
+75	U:Daughter root
+76	U:Dried aerial parts
+77	U:Dried fruit
+78	U:Dried plumule and radicle in seed
+79	U:Dried rhizome
+80	U:Dried root
+81	U:Dried secretion of skin glands
+82	U:Dried sporocarp
+83	U:Dried strumose bulbel in vine
+84	U:Dried thallus
+85	U:Dried whole
+86	U:Dried whole herb
+87	U:Dry decocted paste of branch and trunk without bark
+88	U:Fermented processed products of seeds
+89	U:Fermented rice
+90	U:Fleshy stem
+91	U:Flower
+92	U:Flower and inflorescence
+93	U:Flower and root
+94	U:Flower bud
+95	U:Flower head
+96	U:Flower or bark
+97	U:Flower or whole herb
+98	U:Flower, fruit
+99	U:Flower, leaf and stem
+100	U:Fossil
+101	U:Fresh fruit
+102	U:Fresh leaf
+103	U:Fresh root
+104	U:Frond
+105	U:Fruit
+106	U:Fruiting aerial parts
+107	U:Fruiting body
+108	U:Heartwood
+109	U:Herb
+110	U:Herb with flower
+111	U:Herbaceous twigs
+112	U:Honey
+113	U:Human placenta
+114	U:Inflorescence
+115	U:Kernel
+116	U:Latex
+117	U:Latex from unripe capsules
+118	U:Leaf
+119	U:Leaf and stem with flower
+120	U:Leaf juice
+121	U:Leaf or root
+122	U:Leaf or whole herb
+123	U:Meat
+124	U:Milk
+125	U:Mineral
+126	U:Mother root
+127	U:Mycelium
+128	U:Needle
+129	U:Non-ossifying young horn of male deer or stag
+130	U:Nut
+131	U:Oil
+132	U:Oil expressed from seeds
+133	U:Peel
+134	U:Pericarp
+135	U:Petiole
+136	U:Pollen
+137	U:Processed liquid
+138	U:Processed starch
+139	U:Processed sugar
+140	U:Resin
+141	U:Rhizoma pinelliae
+142	U:Rhizome
+143	U:Rhizome or whole plant
+144	U:Ripe fruit
+145	U:Ripe fruit or seed
+146	U:Ripe seed
+147	U:Root
+148	U:Root and leaf
+149	U:Root and rhizome
+150	U:Root and root cortex
+151	U:Root bark
+152	U:Root cortex
+153	U:Root cortex, leaf and fruit
+154	U:Root of valeiana officinalis
+155	U:Root or bark
+156	U:Root or leaf
+157	U:Root or stem-leaf
+158	U:Root or twig
+159	U:Root or whole herb
+160	U:Root, bark
+161	U:Root, leaf
+162	U:Root, leaf and flower
+163	U:Root, leaf, flower or seed
+164	U:Root, stem-leaf
+165	U:Royal jelly
+166	U:Sarcocarp
+167	U:Sclerotium
+168	U:Sclerotium and stroma
+169	U:Seed
+170	U:Seed coat
+171	U:Seed of beans
+172	U:Seed oil
+173	U:Silk covering spun by larva
+174	U:Slough
+175	U:Solid glue made from donkey skin by decoction and concentration
+176	U:Solid residue obtained by evaporating liquid which drains from leaves
+177	U:Spicate fruit
+178	U:Sporocarp
+179	U:Stalk
+180	U:Stem
+181	U:Stem and branch-leaf
+182	U:Stem bark
+183	U:Stem vine
+184	U:Stem-branch
+185	U:Stem-leaf
+186	U:Stem-leaf or whole herb
+187	U:Stigma
+188	U:Style and stigma
+189	U:Tender leaf or tender bud
+190	U:Tender stem
+191	U:Tuber
+192	U:Tuberoid
+193	U:Twig
+194	U:Volatile oil
+195	U:Volatile oil crystal
+196	U:Whole body
+197	U:Whole herb
+198	U:Whole herb and root
+199	U:Whole herb and seed
+200	U:Whole herb or root
+201	U:Whole herb with root
+202	U:Whole herb, flower or fruit
+203	U:Wood
+204	U:Yellow seed
+205	U:Young fruit
+206	U:Young twig
