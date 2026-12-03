@@ -104,35 +104,41 @@ dataset.setup=-dir ./dataset-path        # 论文式纯路径推断数据集
 dataset.setup=-dir ./dataset-evidence    # 证据增强数据集
 ```
 
-## 🧬 中药属性特征注入（LLM-guided）
+## 🧬 中药属性增强（LLM-guided）
 
-在 HGHDA 之上为药节点引入 HERB 2.0 的中医属性（四气五味、归经、功效、主治等），提供两种特征形态，共用同一条注入通路。
+在 HGHDA 之上为药节点引入中医属性（四气五味、归经、部位、功效、主治、毒性），特征经两条互补通路进入模型。整体架构：
+
+![架构图](docs/architecture.png)
 
 ### 属性数据获取
 
-`tools/fetch_herb_properties.py` 调 HERB `detail_api` 的 `summary` 表，为 568 味药抓取 Property（四气五味）/ Meridian（归经）/ Use part / Function（功效）/ Indication（主治）/ Toxicity 及名称、跨库编号，存为 `src/dataset-evidence/herb_summary_raw.tsv`（行序 = 模型药索引）。覆盖率：Function/Indication 约 78%，Property 60%，Meridian 52%，Toxicity 5%。
+`tools/fetch_herb_properties.py` 调 HERB `detail_api` 的 `summary` 表，为 568 味药抓取 Property（四气五味）/ Meridian（归经）/ Use part / Function（功效）/ Indication（主治）/ Toxicity 及名称、跨库编号，存为 `src/dataset-evidence/herb_summary_raw.tsv`（行序 = 模型药索引）。覆盖率：Function/Indication 约 78%，Property 60%，Meridian 52%，Toxicity 5%——110 味药六个字段全空。
 
-### 两种属性特征
+### 三种属性特征
 
 | 特征 | 文件 | 构建方式 | 维度 |
 |---|---|---|---|
-| multi-hot | `herb_attribute_multihot.txt` | `tools/build_herb_attributes.py`：31 个性味标签 + 12 个归经标签 + 2 个缺失指示位 | 568×45 |
-| 文本 embedding | `herb_text_embedding-64.txt` | `tools/build_herb_text.py` 拼接字段文本 → `tools/embed_herb_text.py`：bge-small-en-v1.5 编码 → PCA(64) → 行归一 | 568×64 |
+| multi-hot | `herb_attribute_multihot.txt` | `tools/build_herb_attributes.py`：31 性味 + 12 归经 + 2 缺失指示位 | 568×45 |
+| 文本 embedding | `herb_text_embedding-64.txt` | `build_herb_text.py` 六字段拼接 → `embed_herb_text.py`：bge-small-en 编码 → SVD-64 → 行归一（110 味空文本药置零） | 568×64 |
+| LLM 补全 embedding | `herb_text_embedding_enriched-64.txt` | `llm_enrich_herb_text.py`：DeepSeek 按六字段格式**只补缺失字段**（已有值从 TSV 原样保留，出处物理隔离），539 药补 1409 字段，逐药审计见 `herb_llm_filled.json` | 568×64 |
 
-multi-hot 可解释但粒度粗：568 药只有 306 种不同向量，226 药因属性字段缺失共享同一向量；文本向量每药唯一（44 味仅有名称的药也能编码）。文本工具需额外安装 `pip install torch sentence-transformers`（主模型不需要）。
+multi-hot 可解释但粒度粗（568 药仅 306 种向量）；文本向量每药唯一但 110 味无属性药为零向量；LLM 补全后仅剩 1 味空（HERB006364 烟曲霉——非药用真菌，LLM 正确地六字段全部回答 Unknown，未产生幻觉）。文本/LLM 工具需额外安装 `pip install torch sentence-transformers`（主模型不需要）；LLM 调用读取环境变量 `LLM_API_KEY / LLM_BASE_URL / LLM_MODEL`（任意 OpenAI 兼容服务），原始响应缓存在 `herb_llm_cache_fields.json`（可复现、重跑零成本）。
 
-### 注入方式（模型构造）
+### 两条使用通路（模型构造）
 
-药表示仍由 H-C 超图卷积给出（`hc_edge`），属性经可训练投影升维后以残差形式注入：
+**① 属性注入**（开关 `herb.attribute.setup`）——属性向量经可训练投影，以残差形式加在最终药表示上（5 层卷积之后、与疾病表示点积之前）：
 
 ```
-h_herb = hc_edge + α · A · W_a
+h_herb = hc_edge + α · A · W_a        # W_a 可训练投影（参与 L2 正则），α 可训练标量
 ```
 
-- `A`（568×d）为属性矩阵（d=45 或 64）；`W_a`（d×64）可训练，随 `weights` 字典参与 L2 正则；α 为可训练标量
-- 注入点在 5 层卷积累加之后、与疾病表示点积之前（`src/HGHDA.py`）
-- 开关：配置项 `herb.attribute.setup=on -file <特征文件>`；缺省关闭，行为与原版完全一致
-- 对应配置：`HGHDA_cold_attr.conf`（multi-hot）、`HGHDA_cold_text.conf`（文本向量）
+**② 药-药相似度通道**（开关 `herb.sim.setup`）——属性向量 kNN 建图（`tools/build_herb_sim.py`：cosine top-10 → 对称化 → 行归一），每层传播时注入邻居聚合：
+
+```
+Eˡ ← Eˡ + α_s · S · Eˡ               # 冷启动测试药逐层向相似训练药"借"表示
+```
+
+两开关独立、可叠加；缺省全关时行为与原版 HGHDA 完全一致。对应配置：`HGHDA_cold_attr.conf`（multi-hot 注入）、`HGHDA_cold_text.conf`（文本注入）、`HGHDA_cold_llm.conf`（LLM 补全注入）、`HGHDA_cold_sim.conf`（属性图通道）、`HGHDA_cold_llmsim.conf`（LLM 补全图通道）。
 
 ### 冷启动对照（dataset-evidence，seed 42，5 折均值）
 
@@ -174,8 +180,11 @@ python main.py ./HGHDA.conf            # dataset-path，标准 5 折交叉验证
 python main.py ./HGHDA_cold.conf       # dataset-path，冷启动（按 herb 分组）
 python main.py ./HGHDA_std.conf        # dataset-path，标准 5 折（同 HGHDA.conf）
 python main.py ./HGHDA_evidence.conf   # dataset-evidence，标准 5 折
-python main.py ./HGHDA_cold_attr.conf  # dataset-evidence，冷启动 + 四气五味/归经属性注入
-python main.py ./HGHDA_cold_text.conf  # dataset-evidence，冷启动 + 文本属性向量注入
+python main.py ./HGHDA_cold_attr.conf  # dataset-evidence，冷启动 + multi-hot 属性注入
+python main.py ./HGHDA_cold_text.conf  # dataset-evidence，冷启动 + 文本向量注入
+python main.py ./HGHDA_cold_llm.conf   # dataset-evidence，冷启动 + LLM 补全向量注入
+python main.py ./HGHDA_cold_sim.conf   # dataset-evidence，冷启动 + 属性相似度通道
+python main.py ./HGHDA_cold_llmsim.conf # dataset-evidence，冷启动 + LLM 补全图通道
 ```
 
 注意：本机为 CPU（tensorflow-cpu）环境；不要并行运行两个训练进程。

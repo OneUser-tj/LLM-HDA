@@ -161,6 +161,22 @@ Row order matches the model herb index. Used by `HGHDA_cold_text.conf`
 (injection) and, via `tools/build_herb_sim.py`, `HGHDA_cold_sim.conf`
 (herb-herb kNN channel).
 
+### LLM-completed attribute embedding
+
+`herb_texts_enriched.tsv` / `herb_text_embedding_enriched-64.txt` /
+`herb_sim_enriched_knn10.txt`: same six-field format, but missing fields are
+completed by a generative LLM (`tools/llm_enrich_herb_text.py`, any
+OpenAI-compatible API via `LLM_API_KEY/LLM_BASE_URL/LLM_MODEL`). Values
+present in HERB 2.0 are kept verbatim from the tsv — the LLM only fills
+fields marked missing (structured, database-style output; no free prose).
+This run (DeepSeek deepseek-chat): 539 herbs received 1,409 completed fields
+(`herb_llm_filled.json` audit); raw responses cached in
+`herb_llm_cache_fields.json`; only HERB006364 (Aspergillus fumigatus, a
+non-medicinal fungus) stayed empty — the LLM correctly answered "Unknown"
+for all six fields. LLM-completed content is model prior knowledge, used
+only as auxiliary features/similarity priors, never as labels. Used by
+`HGHDA_cold_llm.conf` / `HGHDA_cold_llmsim.conf`.
+
 ## 4. Negative samples
 
 All known H-D pairs are positives (rating 1). At training time
