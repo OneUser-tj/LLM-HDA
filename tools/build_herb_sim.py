@@ -10,12 +10,13 @@ so that S @ H is a weighted average of neighbor representations and stays on
 the same scale as the term it is added to in the model.
 """
 import os
+import sys
 import numpy as np
 
 DATASET = 'src/dataset-evidence'
-EMB = os.path.join(DATASET, 'herb_text_embedding-64.txt')
+EMB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(DATASET, 'herb_text_embedding-64.txt')
 K = 10
-OUT = os.path.join(DATASET, 'herb_sim_knn%d.txt' % K)
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(DATASET, 'herb_sim_knn%d.txt' % K)
 
 
 def main():
