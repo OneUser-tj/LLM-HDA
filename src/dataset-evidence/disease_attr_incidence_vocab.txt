@@ -1,0 +1,48 @@
+0	H:Abnormal cellular phenotype
+1	H:Abnormality of blood and blood-forming tissues
+2	H:Abnormality of connective tissue
+3	H:Abnormality of head or neck
+4	H:Abnormality of limbs
+5	H:Abnormality of metabolism/homeostasis
+6	H:Abnormality of prenatal development or birth
+7	H:Abnormality of the breast
+8	H:Abnormality of the cardiovascular system
+9	H:Abnormality of the digestive system
+10	H:Abnormality of the ear
+11	H:Abnormality of the endocrine system
+12	H:Abnormality of the eye
+13	H:Abnormality of the genitourinary system
+14	H:Abnormality of the immune system
+15	H:Abnormality of the integument
+16	H:Abnormality of the musculature
+17	H:Abnormality of the nervous system
+18	H:Abnormality of the respiratory system
+19	H:Abnormality of the skeletal system
+20	H:Constitutional symptom
+21	H:Growth abnormality
+22	H:Neoplasm
+23	Me:Animal Diseases
+24	Me:Behavior and Behavior Mechanisms
+25	Me:Cardiovascular Diseases
+26	Me:Chemically-Induced Disorders
+27	Me:Congenital, Hereditary, and Neonatal Diseases and Abnormalities
+28	Me:Digestive System Diseases
+29	Me:Endocrine System Diseases
+30	Me:Eye Diseases
+31	Me:Female Urogenital Diseases and Pregnancy Complications
+32	Me:Hemic and Lymphatic Diseases
+33	Me:Immune System Diseases
+34	Me:Infections
+35	Me:Male Urogenital Diseases
+36	Me:Mental Disorders
+37	Me:Musculoskeletal Diseases
+38	Me:Neoplasms
+39	Me:Nervous System Diseases
+40	Me:Nutritional and Metabolic Diseases
+41	Me:Occupational Diseases
+42	Me:Otorhinolaryngologic Diseases
+43	Me:Pathological Conditions, Signs and Symptoms
+44	Me:Respiratory Tract Diseases
+45	Me:Skin and Connective Tissue Diseases
+46	Me:Stomatognathic Diseases
+47	Me:Wounds and Injuries

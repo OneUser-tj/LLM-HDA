@@ -58,6 +58,19 @@ class HGHDA(herbRecommender):
             assert self.attr_incidence.shape[0] == self.num_herbs, \
                 'attr incidence rows %d != num_herbs %d' % (self.attr_incidence.shape[0], self.num_herbs)
             print('Loaded attribute incidence %s from %s' % (self.attr_incidence.shape, path))
+        self.use_disch = False
+        self.disch_file = 'disease_attr_incidence.txt'
+        if self.config.contains('disease.attrchannel.setup'):
+            opt = OptionConf(self.config['disease.attrchannel.setup'])
+            self.use_disch = opt.isMainOn()
+            if opt.contains('-file'):
+                self.disch_file = opt['-file']
+        if self.use_disch:
+            path = os.path.join(dataDir(self.config), self.disch_file)
+            self.dis_incidence = np.loadtxt(path, dtype=np.float32)
+            assert self.dis_incidence.shape[0] == self.num_diseases, \
+                'disease incidence rows %d != num_diseases %d' % (self.dis_incidence.shape[0], self.num_diseases)
+            print('Loaded disease incidence %s from %s' % (self.dis_incidence.shape, path))
 
     def buildAdjacencyMatrix(self):
         row, col, entries = [], [], []
@@ -280,6 +293,17 @@ class HGHDA(herbRecommender):
             self.weights['attr_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                        name='attr_ch_proj')
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
+        if self.use_disch:
+            D_inc = self.dis_incidence
+            deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
+            deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
+            self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
+            self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
+            self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
+                                            name='dis_node_emb')
+            self.weights['dis_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
+                                                      name='dis_ch_proj')
+            self.dis_beta = tf.Variable(1.0, dtype=tf.float32, name='dis_beta')
 
         def self_gating(em,channel):
             return tf.multiply(em,tf.nn.sigmoid(tf.matmul(em,self.weights['gating%d' % channel])+self.weights['gating_bias%d' %channel]))
@@ -299,6 +323,7 @@ class HGHDA(herbRecommender):
         dense_P_e=tf.sparse_tensor_to_dense(P_e,validate_indices=False)
         dense_P_n=tf.sparse_tensor_to_dense(P_n,validate_indices=False)
         attr_node_emb = self.attr_node_emb if self.use_attrch else None
+        dis_node_emb = self.dis_node_emb if self.use_disch else None
         for i in range(self.n_layer):
 
 
@@ -314,6 +339,12 @@ class HGHDA(herbRecommender):
                 new_hc_edge = new_hc_edge + self.attr_beta * new_attr_edge
             new_pd_edge=tf.matmul(dense_P_e,protein_embeddings,a_is_sparse = True)
             new_protein_embeddings = tf.matmul(dense_P_n,new_pd_edge,a_is_sparse = True)
+            if self.use_disch:
+                new_dis_edge = tf.matmul(self.dense_D_e, dis_node_emb, a_is_sparse=True)
+                new_dis_node = tf.matmul(self.dense_D_n, new_dis_edge, a_is_sparse=True)
+                dis_node_emb = tf.nn.leaky_relu(tf.matmul(new_dis_node, self.weights['dis_ch_proj'])) + dis_node_emb
+                dis_node_emb = tf.math.l2_normalize(dis_node_emb, axis=1)
+                new_pd_edge = new_pd_edge + self.dis_beta * new_dis_edge
 
             compound_embeddings =tf.nn.leaky_relu(tf.matmul(new_compound_embeddings,self.weights['layer_%d' %(i+1)])+ compound_embeddings)
 

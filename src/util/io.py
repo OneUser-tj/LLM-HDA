@@ -69,8 +69,10 @@ class FileIO(object):
         if ratingConfig.contains('-delim'):
             delim=ratingConfig['-delim']
         # 负样本数量与正样本数量相同（1:1比例）
+        # 固定种子的独立 RNG，保证与 LLM-H2G（pair_mode=hghda, negative_seed=42）采到
+        # 完全相同的负样本序列，从而实现严格同折对比
         n_positive = len(trainingData)
-        new_ratings = random.sample(ratings, min(n_positive, len(ratings)))
+        new_ratings = random.Random(42).sample(ratings, min(n_positive, len(ratings)))
 
         for lineNo, line in enumerate(new_ratings):
             hda = split(delim,line.strip())
