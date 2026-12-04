@@ -71,11 +71,14 @@ class FileIO(object):
         # 负样本数量与正样本数量相同（1:1比例）
         n_positive = len(trainingData)
         # 用独立种子的 Random 抽取负样本，保证每次运行抽到完全相同的负样本；
-        # 种子默认 42，可通过 evaluation.setup 的 -seed 修改（与冷启动分折共用同一种子）
+        # 种子优先级：-negseed > -seed > 默认 42。-negseed 与冷启动分折种子（-seed）
+        # 相互独立，用于在固定折划分的前提下更换负样本批次
         seed = 42
         if conf.contains('evaluation.setup'):
             evaluation = OptionConf(conf['evaluation.setup'])
-            if evaluation.contains('-seed'):
+            if evaluation.contains('-negseed'):
+                seed = int(evaluation['-negseed'])
+            elif evaluation.contains('-seed'):
                 seed = int(evaluation['-seed'])
         rng = random.Random(seed)
         new_ratings = rng.sample(ratings, min(n_positive, len(ratings)))
