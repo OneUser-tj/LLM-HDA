@@ -69,10 +69,16 @@ class FileIO(object):
         if ratingConfig.contains('-delim'):
             delim=ratingConfig['-delim']
         # 负样本数量与正样本数量相同（1:1比例）
-        # 固定种子的独立 RNG，保证与 LLM-H2G（pair_mode=hghda, negative_seed=42）采到
-        # 完全相同的负样本序列，从而实现严格同折对比
         n_positive = len(trainingData)
-        new_ratings = random.Random(42).sample(ratings, min(n_positive, len(ratings)))
+        # 用独立种子的 Random 抽取负样本，保证每次运行抽到完全相同的负样本；
+        # 种子默认 42，可通过 evaluation.setup 的 -seed 修改（与冷启动分折共用同一种子）
+        seed = 42
+        if conf.contains('evaluation.setup'):
+            evaluation = OptionConf(conf['evaluation.setup'])
+            if evaluation.contains('-seed'):
+                seed = int(evaluation['-seed'])
+        rng = random.Random(seed)
+        new_ratings = rng.sample(ratings, min(n_positive, len(ratings)))
 
         for lineNo, line in enumerate(new_ratings):
             hda = split(delim,line.strip())
