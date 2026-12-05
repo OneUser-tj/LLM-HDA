@@ -1,0 +1,1330 @@
+Disease ID	System	Category	Nature
+HBDIS000014	Reproductive	Pregnancy loss	Functional, Genetic, Inflammatory
+HBDIS000043	Nervous	Viral encephalitis	Infectious, Inflammatory, Necrotizing
+HBDIS000010	Developmental	Multiple congenital anomalies	Congenital, Genetic
+HBDIS000032	Immune	HIV infection	Infectious, Immune
+HBDIS000011	Reproductive	Pregnancy loss	Genetic, Congenital, Inflammatory
+HBDIS000006	Digestive	Abdominal pain	Functional, Inflammatory
+HBDIS000051	Endocrine	Adrenal insufficiency	Autoimmune, Genetic, Metabolic
+HBDIS000030	Skin	Acneiform skin disorders	Inflammatory, Functional
+HBDIS000072	Neoplastic	Adrenal gland cancer	Neoplastic
+HBDIS000081	Musculoskeletal	Metabolic bone disease	Metabolic, Degenerative
+HBDIS000053	Neoplastic	Adenocarcinoma	Neoplastic
+HBDIS000087	Hematologic	Neutropenic disorders	Autoimmune, Genetic, Toxic
+HBDIS000057	Neoplastic	Benign epithelial neoplasm	Neoplastic
+HBDIS000025	Metabolic	Acid-base disorders	Metabolic, Functional
+HBDIS000096	Urogenital	Glomerular filtration disorder	Functional, Metabolic
+HBDIS000098	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS000110	Endocrine	Experimental diabetes mellitus	Metabolic, Toxic
+HBDIS000112	Skin	Autoimmune hair loss	Autoimmune, Inflammatory
+HBDIS000111	Skin	Hair loss disorders	Genetic, Autoimmune, Inflammatory
+HBDIS000115	Oral	Alveolar bone loss	Degenerative, Inflammatory
+HBDIS000132	Metabolic	Amyloid deposition disorders	Metabolic, Genetic, Degenerative
+HBDIS000126	Nervous	Cognitive disorders	Functional, Degenerative
+HBDIS000136	Immune	Anaphylactic hypersensitivity	Inflammatory, Immune
+HBDIS000154	Hematologic	Microangiopathic hemolytic anemia	Vascular, Degenerative
+HBDIS000145	Hematologic	Hemolytic anemia	Genetic, Autoimmune, Vascular, Toxic
+HBDIS000117	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS000146	Hematologic	Hemolytic anemia	Autoimmune, Vascular, Toxic
+HBDIS000166	Cardiovascular	Aortic aneurysm	Vascular, Degenerative
+HBDIS000142	Hematologic	Bone marrow failure	Autoimmune, Genetic, Toxic
+HBDIS000140	Hematologic	Red blood cell disorders	Metabolic, Genetic, Functional
+HBDIS000191	Urogenital	Ovulatory dysfunction	Endocrine, Functional
+HBDIS000169	Cardiovascular	Ischemic heart disease	Vascular, Functional
+HBDIS000188	Psychiatric	Eating disorders	Psychiatric, Functional
+HBDIS000204	Psychiatric	Anxiety disorders	Functional
+HBDIS000165	Cardiovascular	Aortic aneurysm	Vascular, Degenerative
+HBDIS000196	Respiratory	Pneumoconiosis	Inflammatory, Degenerative, Toxic
+HBDIS000210	Cardiovascular	Aortic aneurysm	Vascular, Degenerative
+HBDIS000212	Cardiovascular	Valvular heart disease	Degenerative, Congenital, Inflammatory
+HBDIS000205	Psychiatric	Anxiety disorders	Functional
+HBDIS000218	Nervous	Language disorders	Functional, Degenerative, Vascular
+HBDIS000234	Cardiovascular	Cardiac arrhythmia	Functional, Genetic, Vascular
+HBDIS000236	Cardiovascular	Peripheral arterial disease	Vascular, Degenerative
+HBDIS000237	Cardiovascular	Arterial occlusive disease	Vascular, Degenerative, Inflammatory
+HBDIS000242	Musculoskeletal	Joint pain	Functional, Inflammatory
+HBDIS000245	Musculoskeletal	Crystal arthropathy	Metabolic, Inflammatory
+HBDIS000246	Musculoskeletal	Infectious arthritis	Infectious, Inflammatory
+HBDIS000244	Musculoskeletal	Inflammatory arthritis	Inflammatory, Autoimmune
+HBDIS000224	Digestive	Appendiceal inflammation	Inflammatory, Infectious
+HBDIS000249	Musculoskeletal	Infectious arthritis	Infectious, Inflammatory
+HBDIS000247	Musculoskeletal	Inflammatory arthritis	Autoimmune, Inflammatory
+HBDIS000258	Infectious	Fungal respiratory infection	Infectious, Inflammatory
+HBDIS000160	Hematologic	Hemoglobinopathies	Genetic, Degenerative
+HBDIS000254	Respiratory	Occupational lung disease	Inflammatory, Degenerative, Toxic
+HBDIS000134	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS000260	Respiratory	Respiratory failure	Functional, Vascular
+HBDIS000261	Respiratory	Neonatal respiratory disorders	Functional, Traumatic
+HBDIS000243	Musculoskeletal	Inflammatory arthritis	Inflammatory, Autoimmune, Degenerative
+HBDIS000283	Immune	Autoimmune disorders	Autoimmune, Inflammatory
+HBDIS000282	Psychiatric	Autism spectrum disorder	Genetic, Developmental, Functional
+HBDIS000248	Musculoskeletal	Inflammatory arthritis	Autoimmune, Inflammatory
+HBDIS000288	Urogenital	Male infertility disorders	Genetic, Congenital, Functional
+HBDIS000265	Respiratory	Chronic airway disease	Inflammatory, Autoimmune, Functional
+HBDIS000310	Immune	Systemic vasculitis	Autoimmune, Inflammatory, Vascular
+HBDIS000308	Psychiatric	Mental disorders	Functional
+HBDIS000273	Cardiovascular	Atherosclerotic vascular disease	Vascular, Inflammatory, Degenerative
+HBDIS000302	Digestive	Esophageal neoplastic disease	Neoplastic, Inflammatory
+HBDIS000319	Respiratory	Occupational lung disease	Inflammatory, Autoimmune
+HBDIS000330	Psychiatric	Mood disorders	Functional, Genetic
+HBDIS000324	Digestive	Biliary obstruction	Functional, Inflammatory
+HBDIS000333	Urogenital	Bladder cancer	Neoplastic
+HBDIS000363	Metabolic	Body weight disorder	Metabolic, Functional
+HBDIS000367	Musculoskeletal	Bone disorders	Degenerative, Metabolic, Genetic, Congenital
+HBDIS000209	Cardiovascular	Aortic disease	Vascular, Degenerative, Genetic
+HBDIS000370	Musculoskeletal	Metabolic bone disease	Metabolic, Genetic, Degenerative
+HBDIS000381	Neoplastic	Skin carcinoma in situ	Neoplastic
+HBDIS000372	Musculoskeletal	Bone cancer	Neoplastic
+HBDIS000389	Neoplastic	Brain cancer	Neoplastic
+HBDIS000386	Nervous	Encephalopathy	Degenerative, Metabolic, Vascular, Infectious, Neoplastic
+HBDIS000388	Nervous	Cerebral fluid imbalance	Vascular, Metabolic, Toxic
+HBDIS000393	Reproductive	Breast disorders	Inflammatory, Neoplastic, Metabolic, Congenital
+HBDIS000400	Respiratory	Chronic airway disease	Inflammatory, Infectious, Degenerative
+HBDIS000414	Neoplastic	Mature B-cell lymphoma	Neoplastic, Infectious, Genetic
+HBDIS000420	Musculoskeletal	Soft tissue calcification	Metabolic, Genetic
+HBDIS000418	Metabolic	Wasting syndrome	Metabolic, Inflammatory
+HBDIS000430	Oral	Oral fungal infection	Infectious, Inflammatory
+HBDIS000329	Psychiatric	Mood disorders	Functional, Genetic
+HBDIS000432	Psychiatric	Substance use disorders	Functional
+HBDIS000425	Neoplastic	Malignant neoplasms	Neoplastic, Genetic
+HBDIS000433	Psychiatric	Substance use disorders	Functional
+HBDIS000445	Neoplastic	Laryngeal cancer	Neoplastic
+HBDIS000447	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS000441	Neoplastic	Carcinoma	Neoplastic
+HBDIS000448	Neoplastic	Skin cancer	Neoplastic
+HBDIS000164	Genetic	Chromosomal abnormalities	Genetic, Congenital
+HBDIS000407	Respiratory	Neonatal chronic lung disease	Developmental, Inflammatory, Congenital
+HBDIS000463	Neoplastic	Urothelial carcinoma	Neoplastic, Inflammatory
+HBDIS000464	Neoplastic	Mixed malignant tumors	Neoplastic, Genetic
+HBDIS000458	Respiratory	Non-small cell lung cancer	Neoplastic
+HBDIS000471	Cardiovascular	Cardiovascular disorders	Vascular, Congenital, Degenerative
+HBDIS000462	Neoplastic	Squamous cell carcinoma	Neoplastic, Genetic
+HBDIS000337	Urogenital	Bladder cancer	Neoplastic
+HBDIS000442	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS000476	Nervous	Peripheral nerve entrapment	Functional, Degenerative
+HBDIS000472	Cardiovascular	Carotid artery disease	Vascular, Degenerative, Inflammatory
+HBDIS000483	Digestive	Colorectal cancer	Neoplastic
+HBDIS000486	Skin	Bacterial skin infection	Infectious, Inflammatory
+HBDIS000484	Digestive	Gluten-sensitive enteropathy	Autoimmune, Inflammatory, Genetic
+HBDIS000489	Nervous	Central nervous system disease	Functional, Degenerative, Congenital
+HBDIS000460	Urogenital	Kidney cancer	Neoplastic, Genetic
+HBDIS000468	Cardiovascular	Cardiomyopathy	Genetic, Degenerative, Functional
+HBDIS000485	Neoplastic	Neoplastic cell transformation	Neoplastic, Genetic
+HBDIS000101	Psychiatric	Substance use disorders	Toxic, Functional
+HBDIS000391	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS000505	Cardiovascular	Cerebrovascular ischemic disease	Vascular, Functional
+HBDIS000509	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS000496	Cardiovascular	Cerebrovascular aneurysm	Vascular, Degenerative, Congenital
+HBDIS000539	Infectious	Chlamydial infections	Infectious, Inflammatory
+HBDIS000547	Digestive	Sclerosing cholangitis	Inflammatory, Autoimmune, Genetic
+HBDIS000506	Nervous	Neurodevelopmental disorders	Congenital, Functional
+HBDIS000546	Digestive	Autoimmune liver disease	Autoimmune, Inflammatory, Genetic
+HBDIS000503	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS000553	Digestive	Biliary tract disease	Functional, Metabolic
+HBDIS000607	Psychiatric	Substance use disorders	Toxic, Functional
+HBDIS000504	Cardiovascular	Cerebrovascular ischemia	Vascular, Metabolic
+HBDIS000518	Reproductive	Cervical cancer	Neoplastic
+HBDIS000632	Immune	Primary immunodeficiency	Genetic, Functional
+HBDIS000653	Digestive	Functional bowel disorder	Functional
+HBDIS000469	Cardiovascular	Cardiomyopathy	Genetic, Degenerative
+HBDIS000668	Cardiovascular	Coronary artery disease	Vascular, Degenerative, Inflammatory
+HBDIS000669	Cardiovascular	Coronary artery disease	Vascular, Degenerative, Inflammatory
+HBDIS000674	Respiratory	Respiratory symptoms	Functional
+HBDIS000621	Digestive	Colorectal cancer	Neoplastic
+HBDIS000615	Digestive	Intestinal inflammation	Inflammatory
+HBDIS000616	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune
+HBDIS000677	Infectious	Enterovirus infections	Infectious, Inflammatory
+HBDIS000625	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS000695	Endocrine	Adrenal cortical hyperfunction	Metabolic, Endocrine
+HBDIS000624	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS000694	Digestive	Peptic ulcer disease	Inflammatory, Degenerative
+HBDIS000686	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune, Genetic
+HBDIS000699	Neoplastic	Salivary gland cancer	Neoplastic, Genetic
+HBDIS000712	Other	Benign cystic lesions	Congenital, Degenerative
+HBDIS000719	Cardiovascular	Sudden cardiac death	Vascular, Functional
+HBDIS000717	Otorhinolaryngologic	Hearing loss	Genetic, Congenital, Degenerative, Traumatic, Toxic, Infectious
+HBDIS000709	Urogenital	Urinary bladder infection	Inflammatory, Infectious
+HBDIS000726	Psychiatric	Acute confusional states	Functional, Metabolic, Toxic
+HBDIS000735	Nervous	Demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS000731	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS000736	Nervous	Demyelinating disease	Inflammatory, Autoimmune, Degenerative
+HBDIS000706	Respiratory	Inherited airway disease	Genetic, Degenerative, Functional
+HBDIS000753	Psychiatric	Mood disorders	Functional
+HBDIS000737	Infectious	Arboviral infections	Infectious, Vascular
+HBDIS000754	Psychiatric	Mood disorders	Functional
+HBDIS000762	Skin	Contact dermatitis	Inflammatory, Allergic
+HBDIS000757	Skin	Inflammatory skin disease	Inflammatory, Autoimmune
+HBDIS000760	Skin	Drug-induced skin reactions	Inflammatory, Immune
+HBDIS000756	Psychiatric	Mood disorders	Functional
+HBDIS000752	Psychiatric	Mood disorders	Functional
+HBDIS000765	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory
+HBDIS000761	Skin	Atopic dermatitis	Inflammatory, Autoimmune, Genetic
+HBDIS000772	Endocrine	Diabetes mellitus	Metabolic, Endocrine
+HBDIS000777	Endocrine	Lipodystrophic diabetes	Genetic, Metabolic, Degenerative
+HBDIS000782	Endocrine	Diabetic complications	Metabolic, Functional
+HBDIS000775	Endocrine	Experimental diabetes mellitus	Metabolic, Degenerative
+HBDIS000446	Urogenital	Prostate cancer	Neoplastic
+HBDIS000767	Immune	Autoimmune connective tissue disease	Autoimmune, Inflammatory, Vascular, Genetic
+HBDIS000780	Cardiovascular	Diabetic vascular disease	Metabolic, Vascular, Degenerative
+HBDIS000774	Endocrine	Diabetes mellitus	Metabolic, Endocrine
+HBDIS000789	Digestive	Intestinal motility disorders	Infectious, Inflammatory, Functional
+HBDIS000776	Endocrine	Autoimmune diabetes	Autoimmune, Metabolic, Genetic
+HBDIS000784	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS000783	Urogenital	Diabetic kidney disease	Metabolic, Vascular, Degenerative
+HBDIS000778	Endocrine	Type 2 diabetes	Metabolic, Genetic
+HBDIS000785	Ophthalmic	Diabetic eye disease	Metabolic, Vascular, Degenerative
+HBDIS000845	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS000825	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS000830	Ophthalmic	Ocular surface disease	Inflammatory, Functional
+HBDIS000821	Developmental	Chromosomal anomaly syndromes	Genetic, Congenital
+HBDIS000828	Other	Adverse drug reactions	Toxic
+HBDIS000854	Reproductive	Menstrual pain disorders	Functional, Inflammatory
+HBDIS000827	Immune	Drug hypersensitivity reactions	Inflammatory, Immune-mediated
+HBDIS000837	Digestive	Peptic ulcer disease	Inflammatory, Metabolic
+HBDIS000859	Respiratory	Respiratory symptoms	Functional
+HBDIS000903	Respiratory	Chronic airway disease	Degenerative, Functional
+HBDIS000887	Cardiovascular	Fluid overload disorders	Vascular, Metabolic
+HBDIS000907	Nervous	Encephalitis	Inflammatory, Infectious, Autoimmune
+HBDIS000917	Nervous	Autoimmune demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS000886	Skin	Eczematous dermatitis	Inflammatory, Autoimmune
+HBDIS000832	Musculoskeletal	Muscular dystrophy	Genetic, Degenerative
+HBDIS000944	Hematologic	Eosinophilic disorders	Inflammatory, Immune
+HBDIS000936	Infectious	Protozoal intestinal infection	Infectious, Inflammatory
+HBDIS000945	Respiratory	Eosinophilic lung disease	Inflammatory, Infectious
+HBDIS000946	Neoplastic	Glioma tumors	Neoplastic
+HBDIS000931	Reproductive	Uterine cancer	Neoplastic
+HBDIS000933	Urogenital	Endometrial disorders	Inflammatory, Functional
+HBDIS000950	Skin	Severe cutaneous adverse reactions	Inflammatory, Toxic, Immune-mediated
+HBDIS000947	Infectious	Mycoplasma infections	Infectious
+HBDIS000968	Otorhinolaryngologic	Nasal bleeding disorders	Vascular, Traumatic
+HBDIS000959	Nervous	Generalized epilepsy	Functional, Genetic
+HBDIS000992	Digestive	Esophageal cancer	Neoplastic
+HBDIS000996	Digestive	Esophageal inflammatory disease	Inflammatory
+HBDIS000956	Nervous	Epileptic disorders	Functional, Genetic
+HBDIS001015	Ophthalmic	Eye disorders	Functional, Congenital, Degenerative
+HBDIS001018	Ophthalmic	Bacterial eye infections	Infectious, Inflammatory
+HBDIS001043	Other	Constitutional symptoms	Functional
+HBDIS000984	Infectious	Bacterial infections	Infectious, Inflammatory
+HBDIS001055	Developmental	Prenatal alcohol exposure disorders	Toxic, Congenital, Developmental
+HBDIS001046	Digestive	Alcoholic liver disease	Metabolic, Toxic, Inflammatory
+HBDIS001058	Developmental	Fetal growth restriction	Congenital, Metabolic, Vascular
+HBDIS001045	Digestive	Fatty liver disease	Metabolic, Degenerative
+HBDIS001093	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001062	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001075	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001109	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001110	Other	Unclassified disease	Functional
+HBDIS001123	Other	Unclassified disease	Functional
+HBDIS001105	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001136	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001134	Other	Hereditary bullous dermatoses	Genetic, Inflammatory
+HBDIS001139	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001140	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001150	Other	Rare genetic syndrome	Genetic, Congenital
+HBDIS001167	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001171	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001138	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001170	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001169	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001181	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001180	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001210	Other	Unclassified disease	Functional
+HBDIS001214	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001163	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001176	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001225	Other	Rare genetic disease	Genetic
+HBDIS001241	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001247	Other	Hereditary bullous dermatoses	Genetic, Inflammatory
+HBDIS001222	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001249	Other	Hereditary bullous disease	Genetic, Autoimmune
+HBDIS001252	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001251	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001259	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001262	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001263	Other	Hereditary bullous dermatoses	Genetic, Inflammatory
+HBDIS001275	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001286	Other	Unclassified disease	Functional
+HBDIS001296	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001303	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001311	Other	Rare genetic syndrome	Genetic, Congenital
+HBDIS001318	Other	Hereditary bullous disease	Genetic, Inflammatory
+HBDIS001312	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001265	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001329	Other	Rare genetic disease	Genetic, Congenital
+HBDIS001330	Hematologic	Hemoglobin disorders	Genetic, Metabolic
+HBDIS001336	Digestive	Alcoholic liver disease	Toxic, Inflammatory
+HBDIS001333	Digestive	Viral hepatitis	Inflammatory, Infectious
+HBDIS001335	Digestive	Viral hepatitis	Infectious, Inflammatory
+HBDIS001323	Infectious	Severe viral hemorrhagic fever	Infectious, Vascular, Inflammatory
+HBDIS001338	Digestive	Chronic hepatitis	Inflammatory, Infectious
+HBDIS001346	Digestive	Hepatorenal syndrome	Functional, Vascular
+HBDIS001345	Digestive	Liver enlargement	Functional, Metabolic, Inflammatory
+HBDIS001344	Digestive	Liver cancer	Neoplastic
+HBDIS001352	Digestive	Diaphragmatic hernia	Congenital, Anatomical
+HBDIS001339	Digestive	Toxic liver injury	Toxic, Inflammatory
+HBDIS001359	Psychiatric	Substance use disorders	Functional
+HBDIS001365	Infectious	Herpesvirus infections	Infectious, Inflammatory
+HBDIS001343	Digestive	Liver cancer	Neoplastic
+HBDIS001370	Nervous	Viral encephalitis	Infectious, Inflammatory
+HBDIS001341	Digestive	Viral hepatitis	Infectious, Inflammatory
+HBDIS001419	Digestive	Bilirubin metabolism disorder	Metabolic, Genetic
+HBDIS001421	Metabolic	Calcium metabolism disorders	Metabolic, Endocrine
+HBDIS001418	Nervous	Chronic pain disorders	Functional, Inflammatory
+HBDIS001342	Metabolic	Copper metabolism disorders	Genetic, Metabolic, Degenerative
+HBDIS001387	Immune	HIV infection	Infectious, Viral
+HBDIS001432	Metabolic	Glucose metabolism disorder	Metabolic, Endocrine
+HBDIS001436	Metabolic	Lipid metabolism disorders	Metabolic, Genetic
+HBDIS001434	Endocrine	Insulin secretion disorders	Metabolic, Endocrine, Functional
+HBDIS001264	Cardiovascular	Heart failure	Functional, Vascular
+HBDIS001429	Cardiovascular	Vascular perfusion disorders	Vascular, Functional
+HBDIS001452	Endocrine	Parathyroid disorders	Metabolic, Functional
+HBDIS001426	Metabolic	Familial hypercholesterolemia	Genetic, Metabolic
+HBDIS001449	Urogenital	Renal metabolic stone disease	Metabolic, Genetic
+HBDIS001453	Nervous	Eating behavior disorders	Functional, Metabolic
+HBDIS001454	Other	Cellular proliferation disorders	Functional, Genetic
+HBDIS001437	Metabolic	Familial combined hyperlipidemia	Metabolic, Genetic
+HBDIS001458	Immune	IgE-mediated hypersensitivity	Inflammatory, Immune
+HBDIS001456	Immune	Allergic hypersensitivity	Inflammatory, Immune-mediated
+HBDIS001465	Digestive	Portal hypertension	Vascular, Functional
+HBDIS001470	Endocrine	Thyroid hyperfunction disorders	Functional, Autoimmune
+HBDIS001473	Metabolic	Lipid metabolism disorders	Metabolic, Genetic
+HBDIS001474	Other	Tissue overgrowth	Degenerative, Functional
+HBDIS001478	Psychiatric	Sexual dysfunction disorders	Functional
+HBDIS001486	Metabolic	Glucose metabolism disorders	Metabolic, Endocrine
+HBDIS001490	Metabolic	Electrolyte disorders	Metabolic
+HBDIS001425	Metabolic	Lipid metabolism disorders	Metabolic, Genetic
+HBDIS001510	Skin	Inherited keratinization disorders	Genetic, Degenerative
+HBDIS001504	Other	Temperature regulation disorders	Functional, Metabolic
+HBDIS001543	Urogenital	Reproductive infertility	Functional, Genetic, Congenital
+HBDIS001404	Nervous	Neurodegenerative movement disorders	Genetic, Degenerative
+HBDIS001519	Immune	Immunodeficiency disorders	Genetic, Functional
+HBDIS001546	Neoplastic	Breast cancer	Neoplastic
+HBDIS001502	Cardiovascular	Hemodynamic disorders	Vascular, Functional
+HBDIS001463	Cardiovascular	Hypertensive disease	Vascular, Functional
+HBDIS001552	Psychiatric	Sleep disorders	Functional
+HBDIS001545	Urogenital	Male reproductive failure	Functional, Genetic, Endocrine
+HBDIS001466	Respiratory	Pulmonary vascular disease	Vascular, Functional
+HBDIS001561	Digestive	Intestinal disorders	Inflammatory, Infectious, Functional
+HBDIS001565	Digestive	Intestinal obstruction	Functional, Mechanical
+HBDIS001564	Digestive	Intestinal cancer	Neoplastic
+HBDIS001553	Metabolic	Insulin resistance disorders	Metabolic, Functional
+HBDIS001548	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune
+HBDIS001567	Digestive	Intestinal polyps	Neoplastic, Genetic
+HBDIS001574	Digestive	Functional bowel disorder	Functional
+HBDIS001547	Other	Systemic inflammatory response	Inflammatory
+HBDIS001549	Infectious	Viral respiratory infection	Infectious, Inflammatory
+HBDIS001596	Nervous	Mitochondrial myopathy	Genetic, Metabolic, Degenerative
+HBDIS001576	Cardiovascular	Ischemic vascular disease	Vascular, Metabolic
+HBDIS001598	Ophthalmic	Corneal inflammatory disease	Inflammatory, Infectious
+HBDIS001607	Skin	Keratinization disorders	Genetic, Degenerative
+HBDIS001580	Nervous	Epileptic seizures	Functional
+HBDIS001590	Musculoskeletal	Joint arthropathy	Degenerative, Inflammatory, Congenital
+HBDIS001608	Skin	Reactive skin eruptions	Inflammatory, Infectious
+HBDIS001615	Urogenital	Urinary tract calculi	Metabolic, Genetic
+HBDIS001617	Urogenital	Chronic kidney disease	Inflammatory, Metabolic, Vascular, Genetic
+HBDIS001638	Reproductive	Preterm labor	Functional, Inflammatory
+HBDIS001662	Other	Heavy metal toxicity	Toxic, Metabolic, Degenerative
+HBDIS001620	Urogenital	Kidney cancer	Neoplastic
+HBDIS001692	Nervous	Neurological symptoms	Functional
+HBDIS001619	Urogenital	Chronic kidney disease	Degenerative, Metabolic, Vascular
+HBDIS001663	Psychiatric	Neurodevelopmental disorders	Functional, Developmental
+HBDIS001666	Cardiovascular	Heart failure	Functional, Vascular, Degenerative
+HBDIS001702	Hematologic	Acute lymphoblastic leukemia	Neoplastic, Genetic
+HBDIS001679	Infectious	Protozoal skin infection	Infectious, Inflammatory
+HBDIS001681	Infectious	Protozoal parasitic infection	Infectious, Inflammatory
+HBDIS001678	Infectious	Protozoal parasitic infection	Infectious, Inflammatory
+HBDIS001721	Hematologic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS001695	Hematologic	Chronic lymphocytic leukemia	Neoplastic, Autoimmune
+HBDIS001618	Urogenital	Acute kidney disease	Functional, Vascular, Toxic
+HBDIS001748	Metabolic	Inborn lipid metabolism errors	Metabolic, Genetic
+HBDIS001759	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS001694	Hematologic	Hematologic malignancy	Neoplastic
+HBDIS001724	Neoplastic	T-cell lymphoma	Neoplastic, Infectious
+HBDIS001710	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS001767	Digestive	Cholestatic liver disease	Autoimmune, Inflammatory, Degenerative
+HBDIS001544	Urogenital	Female reproductive disorders	Functional, Genetic, Inflammatory
+HBDIS001766	Digestive	Alcoholic liver disease	Toxic, Degenerative, Inflammatory
+HBDIS001768	Digestive	Chronic liver disease	Degenerative, Inflammatory, Vascular
+HBDIS001772	Digestive	Liver cancer	Neoplastic
+HBDIS001713	Hematologic	Myeloid leukemia	Neoplastic, Genetic
+HBDIS001706	Hematologic	Acute myeloid leukemia	Neoplastic
+HBDIS001769	Digestive	Chronic liver disease	Inflammatory, Metabolic, Degenerative
+HBDIS001773	Digestive	Liver cancer	Neoplastic
+HBDIS001765	Digestive	Chronic liver disease	Degenerative, Inflammatory
+HBDIS001770	Digestive	Alcoholic liver disease	Toxic, Inflammatory, Metabolic
+HBDIS001793	Urogenital	Autoimmune kidney disease	Autoimmune, Inflammatory
+HBDIS001603	Ophthalmic	Corneal ectasia	Degenerative, Genetic
+HBDIS001784	Respiratory	Chronic lung disease	Inflammatory, Degenerative, Genetic
+HBDIS001776	Cardiovascular	Cardiac arrhythmia syndromes	Genetic, Congenital, Functional
+HBDIS001810	Neoplastic	Lymphoid malignancy	Neoplastic
+HBDIS001790	Immune	Cutaneous lupus erythematosus	Autoimmune, Inflammatory
+HBDIS001792	Immune	Systemic autoimmune disease	Autoimmune, Inflammatory
+HBDIS001787	Respiratory	Lung cancer	Neoplastic
+HBDIS001779	Musculoskeletal	Spinal pain disorders	Functional, Degenerative, Traumatic
+HBDIS001811	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS001815	Neoplastic	Non-Hodgkin lymphoma	Neoplastic, Inflammatory
+HBDIS001804	Hematologic	Lymphatic obstruction	Vascular, Genetic
+HBDIS001818	Immune	Lymphocyte disorders	Functional, Genetic
+HBDIS001819	Hematologic	Lymphoproliferative disorders	Neoplastic, Genetic, Immune-mediated
+HBDIS001786	Respiratory	Chronic airway disease	Inflammatory, Degenerative
+HBDIS001821	Hematologic	Lymphoplasmacytic lymphoma	Neoplastic, Autoimmune
+HBDIS001847	Neoplastic	Mammary gland cancer	Neoplastic
+HBDIS001835	Infectious	Protozoal infection	Infectious, Inflammatory
+HBDIS001860	Digestive	Peptic ulcer disease	Inflammatory
+HBDIS001848	Neoplastic	Mammary gland cancer	Neoplastic
+HBDIS001880	Neoplastic	Mediastinal neoplasms	Neoplastic
+HBDIS001861	Psychiatric	Substance use disorders	Functional
+HBDIS001888	Psychiatric	Mood disorders	Functional
+HBDIS001899	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS001859	Musculoskeletal	Connective tissue disorders	Genetic, Congenital, Vascular
+HBDIS001901	Nervous	Cognitive disorders	Degenerative, Functional
+HBDIS001908	Nervous	Meningeal tumors	Neoplastic
+HBDIS001911	Nervous	Aseptic meningitis	Inflammatory, Infectious
+HBDIS001921	Nervous	Neural tube defects	Congenital, Genetic
+HBDIS001889	Neoplastic	Skin melanoma	Neoplastic, Genetic
+HBDIS001934	Neoplastic	Mesothelioma	Neoplastic, Inflammatory
+HBDIS001917	Infectious	Bacterial meningococcal disease	Infectious, Inflammatory
+HBDIS001937	Other	Cellular adaptation disorders	Degenerative, Functional
+HBDIS001935	Metabolic	Inborn metabolic disorders	Metabolic, Genetic
+HBDIS001941	Cardiovascular	Diabetic microvascular disease	Metabolic, Vascular, Degenerative
+HBDIS001946	Ophthalmic	Congenital eye malformation	Congenital, Genetic, Developmental
+HBDIS001972	Oral	Oral mucosal disease	Inflammatory, Infectious, Neoplastic
+HBDIS001973	Neoplastic	Oral cavity cancer	Neoplastic
+HBDIS001989	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS001951	Metabolic	Hypercalcemic disorders	Metabolic, Toxic
+HBDIS002001	Musculoskeletal	Neuromuscular atrophy	Degenerative, Genetic
+HBDIS002022	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS002035	Ophthalmic	Refractive eye disorders	Genetic, Degenerative
+HBDIS001991	Other	Critical illness syndrome	Inflammatory, Vascular, Metabolic, Functional
+HBDIS002054	Neoplastic	Nasopharyngeal cancer	Neoplastic
+HBDIS002027	Cardiovascular	Myocardial ischemic injury	Vascular, Inflammatory, Metabolic
+HBDIS002028	Cardiovascular	Inflammatory heart disease	Inflammatory, Infectious, Autoimmune
+HBDIS002059	Neoplastic	Head and neck cancer	Neoplastic
+HBDIS002057	Digestive	Gastrointestinal symptoms	Functional
+HBDIS001844	Digestive	Gastric cancer	Neoplastic, Genetic
+HBDIS002040	Musculoskeletal	Muscular dystrophy	Genetic, Degenerative
+HBDIS002060	Other	Tissue necrosis	Degenerative, Vascular, Toxic
+HBDIS002004	Musculoskeletal	Muscular dystrophy	Genetic, Degenerative
+HBDIS002086	Cardiovascular	Pathologic neovascularization	Vascular, Degenerative
+HBDIS002003	Musculoskeletal	Muscle disorders	Degenerative, Genetic, Metabolic
+HBDIS002070	Neoplastic	Metastatic cancer	Neoplastic, Degenerative
+HBDIS002026	Cardiovascular	Ischemic heart disease	Vascular, Degenerative
+HBDIS002069	Neoplastic	Tumor invasion	Neoplastic, Degenerative
+HBDIS001990	Neoplastic	Plasma cell neoplasm	Neoplastic, Genetic
+HBDIS002077	Neoplastic	Experimental neoplasms	Neoplastic
+HBDIS002095	Urogenital	Glomerular kidney disease	Functional, Genetic
+HBDIS002093	Urogenital	Glomerular kidney disease	Degenerative, Metabolic
+HBDIS002097	Nervous	Neurodegenerative disease	Degenerative, Genetic, Metabolic
+HBDIS002090	Neoplastic	Renal embryonal tumor	Neoplastic, Genetic, Congenital
+HBDIS002098	Nervous	Neurological disorders	Functional, Genetic, Degenerative
+HBDIS002103	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS002127	Hematologic	Neutrophil disorders	Genetic, Autoimmune, Infectious
+HBDIS002119	Nervous	Neuromuscular disorders	Degenerative, Genetic, Autoimmune
+HBDIS002109	Neoplastic	Peripheral nerve tumors	Neoplastic, Genetic
+HBDIS001992	Nervous	Demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS002132	Psychiatric	Substance use disorders	Functional
+HBDIS002106	Neoplastic	Nerve sheath tumor	Neoplastic, Genetic
+HBDIS002092	Urogenital	Chronic kidney disease	Vascular, Degenerative
+HBDIS002152	Skin	Occupational contact dermatitis	Inflammatory, Toxic
+HBDIS002153	Other	Occupational disorders	Toxic, Traumatic, Inflammatory
+HBDIS002073	Neoplastic	Neoplastic disorders	Neoplastic
+HBDIS002155	Nervous	Headache disorders	Functional, Vascular
+HBDIS002224	Musculoskeletal	Bone density disorders	Metabolic, Degenerative
+HBDIS002212	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS002166	Neoplastic	Glioma	Neoplastic, Genetic
+HBDIS002149	Metabolic	Severe obesity	Metabolic, Genetic, Functional
+HBDIS002229	Musculoskeletal	Metabolic bone disease	Metabolic, Degenerative
+HBDIS002228	Musculoskeletal	Metabolic bone disease	Metabolic, Degenerative
+HBDIS002207	Musculoskeletal	Degenerative joint disease	Degenerative, Inflammatory
+HBDIS002249	Otorhinolaryngologic	Middle ear infection	Infectious, Inflammatory
+HBDIS002148	Metabolic	Obesity and overnutrition	Metabolic, Genetic, Functional
+HBDIS002230	Musculoskeletal	Bone sarcoma	Neoplastic, Genetic
+HBDIS002253	Reproductive	Ovarian cancer	Neoplastic, Genetic
+HBDIS002263	Nervous	Nociceptive pain disorders	Functional, Inflammatory
+HBDIS002266	Nervous	Postoperative pain	Functional, Inflammatory
+HBDIS002273	Digestive	Pancreatic disease	Inflammatory, Metabolic, Neoplastic
+HBDIS002270	Skin	Pustular skin disease	Inflammatory, Autoimmune
+HBDIS002276	Digestive	Pancreatic cancer	Neoplastic, Genetic
+HBDIS002286	Neoplastic	Benign epithelial tumors	Neoplastic, Infectious
+HBDIS002227	Musculoskeletal	Bone density disorders	Metabolic, Degenerative
+HBDIS002315	Nervous	Parkinsonian disorders	Degenerative, Vascular, Toxic
+HBDIS002337	Urogenital	Penile cancer	Neoplastic
+HBDIS002189	Oral	Oral fibrotic disorders	Inflammatory, Genetic
+HBDIS002338	Digestive	Peptic ulcer disease	Inflammatory, Degenerative
+HBDIS002313	Nervous	Neurodegenerative movement disorders	Degenerative, Genetic
+HBDIS002356	Oral	Periodontal disease	Inflammatory, Infectious
+HBDIS002358	Oral	Periodontal inflammatory disease	Inflammatory, Infectious
+HBDIS002414	Respiratory	Pleural disorders	Inflammatory, Neoplastic, Infectious, Vascular
+HBDIS002368	Digestive	Peritoneal inflammation	Inflammatory, Infectious
+HBDIS002415	Respiratory	Pleural disease	Inflammatory, Vascular, Neoplastic
+HBDIS002436	Hematologic	Erythrocyte disorders	Genetic, Neoplastic, Functional
+HBDIS002418	Respiratory	Pleural inflammatory disease	Inflammatory, Infectious
+HBDIS002425	Respiratory	Bacterial pneumonia	Infectious, Inflammatory
+HBDIS002013	Infectious	Bacterial infections	Infectious, Inflammatory
+HBDIS002437	Hematologic	Myeloproliferative neoplasms	Neoplastic, Genetic
+HBDIS002423	Respiratory	Lower respiratory infection	Infectious, Inflammatory
+HBDIS002441	Genetic	Chromosomal abnormalities	Genetic, Congenital
+HBDIS002442	Digestive	Hereditary colorectal polyposis	Genetic, Neoplastic
+HBDIS002435	Reproductive	Polycystic ovary syndrome	Endocrine, Metabolic, Genetic
+HBDIS002463	Cardiovascular	Pregnancy cardiovascular disease	Vascular, Functional
+HBDIS002461	Neoplastic	Precancerous lesions	Neoplastic, Genetic
+HBDIS002499	Skin	Pruritic skin disorders	Functional, Inflammatory
+HBDIS002459	Urogenital	Hypertensive pregnancy disorders	Vascular, Inflammatory
+HBDIS002492	Metabolic	Protein-energy malnutrition	Metabolic, Nutritional
+HBDIS002481	Cardiovascular	Cardiomyopathy	Genetic, Degenerative, Functional
+HBDIS002495	Urogenital	Glomerular filtration disorders	Functional, Metabolic
+HBDIS002525	Psychiatric	Substance-induced psychotic disorders	Toxic, Functional
+HBDIS002524	Psychiatric	Substance-induced psychosis	Toxic, Functional
+HBDIS002528	Psychiatric	Psychotic disorders	Functional
+HBDIS002488	Urogenital	Prostate cancer	Neoplastic
+HBDIS002532	Endocrine	Pubertal timing disorders	Functional, Genetic, Metabolic
+HBDIS002536	Cardiovascular	Pulmonary vascular disease	Vascular, Traumatic
+HBDIS002535	Respiratory	Pulmonary fluid accumulation	Vascular, Inflammatory
+HBDIS002510	Infectious	Bacterial infections	Infectious, Inflammatory
+HBDIS002562	Infectious	Zoonotic bacterial infection	Infectious, Inflammatory
+HBDIS002569	Cardiovascular	Peripheral vascular disease	Vascular, Functional
+HBDIS002570	Cardiovascular	Peripheral vascular disease	Vascular, Functional
+HBDIS002554	Infectious	Bloodstream infections	Infectious, Inflammatory
+HBDIS002538	Respiratory	Chronic obstructive pulmonary disease	Degenerative, Inflammatory
+HBDIS002540	Respiratory	Interstitial lung disease	Inflammatory, Degenerative, Genetic
+HBDIS002588	Urogenital	Chronic kidney disease	Functional, Degenerative, Vascular
+HBDIS002598	Respiratory	Allergic airway disease	Inflammatory, Immune-mediated
+HBDIS002604	Respiratory	Respiratory tract disease	Inflammatory, Infectious, Neoplastic, Degenerative, Congenital
+HBDIS002519	Skin	Inflammatory skin disease	Inflammatory, Autoimmune, Genetic
+HBDIS002605	Respiratory	Respiratory tract infections	Infectious, Inflammatory
+HBDIS002592	Cardiovascular	Ischemia-reperfusion injury	Vascular, Inflammatory, Metabolic
+HBDIS002612	Ophthalmic	Retinal degeneration	Degenerative, Genetic
+HBDIS002613	Ophthalmic	Retinal detachment	Degenerative, Traumatic, Vascular
+HBDIS002614	Ophthalmic	Retinal disorders	Degenerative, Vascular, Genetic
+HBDIS002626	Ophthalmic	Retinal vascular disease	Vascular, Developmental
+HBDIS002640	Respiratory	Nasal inflammatory disease	Inflammatory, Infectious
+HBDIS002624	Ophthalmic	Inherited retinal dystrophy	Genetic, Degenerative
+HBDIS002646	Musculoskeletal	Metabolic bone disease	Metabolic, Genetic
+HBDIS002278	Digestive	Pancreatic inflammation	Inflammatory
+HBDIS002625	Neoplastic	Retinal cancer	Neoplastic, Genetic
+HBDIS002641	Immune	Allergic rhinitis	Inflammatory, Autoimmune
+HBDIS002665	Infectious	Bacterial zoonotic infections	Infectious, Inflammatory
+HBDIS002684	Infectious	Helminthic parasitic infections	Infectious, Inflammatory
+HBDIS002685	Psychiatric	Psychotic disorders	Functional, Genetic
+HBDIS002668	Immune	Granulomatous inflammatory disease	Inflammatory, Autoimmune, Genetic
+HBDIS002691	Psychiatric	Psychotic disorders	Functional, Genetic
+HBDIS002675	Neoplastic	Vascular soft tissue sarcoma	Neoplastic, Infectious, Vascular
+HBDIS002630	Nervous	Neurodevelopmental disorders	Genetic, Degenerative, Functional
+HBDIS002682	Infectious	Parasitic helminth infections	Infectious, Inflammatory
+HBDIS002700	Immune	Systemic sclerosis	Autoimmune, Inflammatory, Vascular, Degenerative
+HBDIS002693	Psychiatric	Psychotic disorders	Functional
+HBDIS002695	Musculoskeletal	Skeletal dysplasia syndromes	Genetic, Congenital, Musculoskeletal
+HBDIS002699	Skin	Scleroderma spectrum disorders	Autoimmune, Inflammatory, Genetic
+HBDIS002711	Cardiovascular	Cardiomyopathy	Degenerative, Metabolic, Toxic
+HBDIS002712	Nervous	Epileptic disorders	Functional, Genetic, Metabolic
+HBDIS002760	Otorhinolaryngologic	Sinonasal inflammatory disease	Inflammatory, Infectious
+HBDIS002720	Infectious	Bloodstream infections	Infectious, Inflammatory
+HBDIS002738	Infectious	Septic shock	Infectious, Inflammatory, Vascular
+HBDIS002739	Cardiovascular	Hemorrhagic shock	Vascular, Traumatic
+HBDIS002755	Respiratory	Pneumoconiosis	Inflammatory, Degenerative, Toxic
+HBDIS002771	Neoplastic	Skin cancer	Neoplastic
+HBDIS002765	Skin	Skin disorders	Inflammatory, Autoimmune, Neoplastic, Infectious, Degenerative, Genetic, Congenital
+HBDIS002778	Psychiatric	Sleep disorders	Functional
+HBDIS002791	Nervous	Infantile epileptic encephalopathy	Genetic, Functional, Developmental
+HBDIS002802	Nervous	Spinal cord injury	Traumatic, Vascular, Degenerative
+HBDIS002602	Respiratory	Viral respiratory infection	Infectious, Inflammatory
+HBDIS002784	Neoplastic	Soft tissue tumors	Neoplastic
+HBDIS002818	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS002826	Infectious	Bacterial infections	Infectious, Inflammatory
+HBDIS002832	Nervous	Seizure disorders	Functional, Degenerative
+HBDIS002687	Psychiatric	Psychotic disorders	Functional, Genetic
+HBDIS002817	Musculoskeletal	Inflammatory spondyloarthritis	Autoimmune, Inflammatory, Genetic
+HBDIS002815	Hematologic	Splenic enlargement	Inflammatory, Infectious, Neoplastic, Vascular
+HBDIS002740	Infectious	Severe systemic infection	Infectious, Inflammatory, Vascular
+HBDIS002837	Skin	Severe cutaneous adverse reactions	Inflammatory, Immune-mediated, Toxic
+HBDIS002836	Urogenital	Female infertility	Functional, Genetic, Inflammatory
+HBDIS002855	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS002840	Digestive	Gastric cancer	Neoplastic
+HBDIS002842	Oral	Oral mucosal inflammation	Inflammatory, Infectious
+HBDIS002864	Nervous	Cerebrovascular hemorrhage	Vascular, Traumatic
+HBDIS002870	Psychiatric	Substance withdrawal disorders	Functional, Toxic
+HBDIS002841	Digestive	Peptic ulcer disease	Inflammatory, Degenerative
+HBDIS002898	Cardiovascular	Cardiac arrhythmia	Functional, Vascular
+HBDIS002881	Nervous	Cranial neuralgia	Functional, Inflammatory
+HBDIS002905	Cardiovascular	Large vessel vasculitis	Autoimmune, Inflammatory, Vascular
+HBDIS002939	Cardiovascular	Thrombotic vascular disease	Vascular, Inflammatory
+HBDIS002945	Endocrine	Thyroid gland disorders	Metabolic, Autoimmune, Neoplastic, Congenital
+HBDIS002921	Urogenital	Disorders of sex development	Genetic, Congenital, Functional
+HBDIS002848	Endocrine	Experimental diabetes mellitus	Metabolic, Toxic
+HBDIS002960	Psychiatric	Substance use disorders	Functional
+HBDIS002962	Oral	Oral cavity cancer	Neoplastic
+HBDIS003000	Nervous	Cranial nerve disorders	Functional, Degenerative, Vascular
+HBDIS002946	Endocrine	Thyroid cancer	Neoplastic
+HBDIS003033	Congenital	Sex chromosome anomalies	Genetic, Congenital, Developmental
+HBDIS002935	Hematologic	Myeloproliferative neoplasms	Neoplastic, Genetic
+HBDIS003036	Digestive	Peptic ulcer disease	Inflammatory, Degenerative
+HBDIS003042	Other	Adverse drug reactions	Toxic, Inflammatory
+HBDIS003048	Urogenital	Chronic kidney disease	Metabolic, Degenerative, Functional
+HBDIS003044	Skin	Skin inflammation	Inflammatory, Vascular
+HBDIS003061	Urogenital	Urinary tract infection	Infectious, Inflammatory
+HBDIS003051	Urogenital	Ureteral obstruction	Obstructive, Congenital, Traumatic
+HBDIS003010	Infectious	Mycobacterial infection	Infectious, Inflammatory
+HBDIS003066	Urogenital	Urologic cancer	Neoplastic
+HBDIS002936	Hematologic	Platelet disorders	Functional, Autoimmune, Genetic
+HBDIS003089	Cardiovascular	Vascular disorders	Vascular, Degenerative, Inflammatory
+HBDIS003095	Cardiovascular	Venous circulatory disorder	Vascular, Functional
+HBDIS003107	Nervous	Cranial nerve neuralgia	Functional, Inflammatory
+HBDIS003041	Psychiatric	Mood disorders	Functional
+HBDIS003024	Infectious	Mycobacterial respiratory infection	Infectious, Inflammatory
+HBDIS003032	Developmental	Sex chromosome abnormalities	Genetic, Congenital, Endocrine
+HBDIS003120	Metabolic	Vitamin deficiency disorders	Metabolic, Nutritional
+HBDIS003070	Reproductive	Uterine benign tumors	Neoplastic, Genetic, Metabolic
+HBDIS003117	Metabolic	Vitamin deficiency disorders	Metabolic, Nutritional
+HBDIS003124	Skin	Pigmentation disorders	Autoimmune, Genetic
+HBDIS003131	Digestive	Gastrointestinal symptoms	Functional
+HBDIS003142	Metabolic	Body weight disorder	Metabolic, Functional
+HBDIS003171	Skin	Pigmentation disorders	Genetic, Metabolic
+HBDIS003067	Skin	Allergic skin disease	Inflammatory, Autoimmune
+HBDIS003174	Skin	Pigmentation disorders	Genetic, Metabolic, Congenital
+HBDIS003144	Nervous	Motor neuron disease	Genetic, Degenerative
+HBDIS003172	Skin	Pigmentation disorders	Genetic, Metabolic
+HBDIS003147	Infectious	Arboviral encephalitis	Infectious, Inflammatory
+HBDIS003182	Neoplastic	Soft tissue fibromatosis	Neoplastic, Genetic
+HBDIS003173	Skin	Pigmentation disorders	Genetic, Metabolic
+HBDIS003195	Digestive	Gastric bacterial infections	Infectious, Inflammatory
+HBDIS003204	Hematologic	B-cell lymphoma	Neoplastic
+HBDIS003213	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS003208	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS003214	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS003216	Neoplastic	T-cell lymphoma	Neoplastic
+HBDIS003225	Cardiovascular	Cardiac arrhythmias	Functional, Vascular
+HBDIS003217	Neoplastic	Cutaneous T-cell lymphoma	Neoplastic, Inflammatory
+HBDIS003189	Skin	Inherited epidermolysis bullosa	Genetic, Degenerative
+HBDIS003238	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS003239	Immune	AIDS-related lymphoma	Neoplastic, Infectious
+HBDIS003242	Ophthalmic	Corneal vascular disease	Vascular, Inflammatory
+HBDIS003246	Respiratory	Chronic airway disease	Functional, Inflammatory
+HBDIS003260	Nervous	Cerebral amyloid angiopathy	Degenerative, Vascular, Metabolic
+HBDIS003263	Developmental	Overgrowth syndromes	Genetic, Congenital, Neoplastic
+HBDIS003207	Neoplastic	B-cell lymphoma	Neoplastic
+HBDIS003314	Nervous	Encephalopathy	Degenerative, Metabolic, Toxic, Infectious
+HBDIS003258	Metabolic	Gestational diabetes	Metabolic, Endocrine
+HBDIS003310	Cardiovascular	Hypertensive vascular disease	Vascular, Functional
+HBDIS003319	Digestive	Hepatic failure	Degenerative, Metabolic, Toxic
+HBDIS003373	Respiratory	Interstitial lung disease	Inflammatory, Degenerative, Genetic
+HBDIS003243	Immune	Primary immunodeficiency	Genetic, Immunologic
+HBDIS003384	Psychiatric	Mood disorders	Functional
+HBDIS003372	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS003385	Psychiatric	Mood disorders	Functional
+HBDIS003392	Nervous	Epilepsy syndromes	Functional, Genetic
+HBDIS003388	Psychiatric	Substance withdrawal syndromes	Functional, Toxic
+HBDIS003346	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory
+HBDIS003400	Urogenital	Glomerular disease	Degenerative, Genetic, Functional
+HBDIS003389	Skin	Atopic dermatitis	Inflammatory, Autoimmune, Genetic
+HBDIS003407	Skin	Occupational dermatitis	Inflammatory, Toxic
+HBDIS003409	Skin	Keratinization disorders	Genetic, Degenerative
+HBDIS003397	Digestive	Liver cancer	Neoplastic
+HBDIS003414	Ophthalmic	Lens opacity disorders	Degenerative, Metabolic
+HBDIS003412	Infectious	Protozoal skin infection	Infectious, Inflammatory
+HBDIS003413	Infectious	Cutaneous leishmaniasis	Infectious, Inflammatory
+HBDIS003424	Nervous	Neural tube defects	Congenital, Developmental
+HBDIS003415	Digestive	Liver dysfunction	Metabolic, Toxic, Inflammatory
+HBDIS003428	Musculoskeletal	Degenerative joint disease	Degenerative, Inflammatory
+HBDIS003426	Neoplastic	Benign neoplasms	Neoplastic
+HBDIS003435	Skin	Hair loss disorders	Inflammatory, Degenerative
+HBDIS003441	Musculoskeletal	Juvenile idiopathic arthritis	Autoimmune, Inflammatory
+HBDIS003442	Cardiovascular	Thrombotic vascular disease	Vascular, Inflammatory
+HBDIS003444	Nervous	Toxic encephalopathy	Toxic, Degenerative, Functional
+HBDIS003443	Psychiatric	Substance withdrawal syndrome	Functional, Toxic
+HBDIS003450	Digestive	Chronic pancreatic disease	Inflammatory, Degenerative, Metabolic
+HBDIS003448	Digestive	Chronic viral hepatitis	Inflammatory, Infectious
+HBDIS003478	Oral	Oral mucosal lesions	Inflammatory, Infectious
+HBDIS003499	Cardiovascular	Venous thromboembolism	Vascular, Inflammatory
+HBDIS003471	Cardiovascular	Ventricular hypertrophy	Degenerative, Genetic
+HBDIS003513	Nervous	Primary headache disorders	Functional, Genetic, Vascular
+HBDIS003489	Respiratory	Lung cancer	Neoplastic, Genetic, Toxic
+HBDIS003520	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS003549	Endocrine	Thyroid neoplasms	Neoplastic
+HBDIS003558	Reproductive	Preterm birth	Functional, Congenital
+HBDIS003604	Musculoskeletal	Neuromuscular disorders	Degenerative, Functional
+HBDIS003571	Cardiovascular	Generalized edema	Vascular, Metabolic
+HBDIS003602	Neoplastic	Skin melanoma	Neoplastic, Genetic
+HBDIS003758	Neoplastic	Oral cavity cancer	Neoplastic
+HBDIS003785	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS003763	Neoplastic	Oral cavity cancer	Neoplastic, Genetic
+HBDIS003597	Cardiovascular	Coronary artery disease	Vascular, Degenerative
+HBDIS003511	Respiratory	Lung cancer	Neoplastic
+HBDIS003795	Neoplastic	Splenic cancer	Neoplastic
+HBDIS003788	Digestive	Biliary tract cancer	Neoplastic
+HBDIS003811	Urogenital	Penile cancer	Neoplastic
+HBDIS003831	Digestive	Benign gastric neoplasm	Neoplastic
+HBDIS003816	Neoplastic	Brain cancer	Neoplastic
+HBDIS003854	Metabolic	Lipid metabolism disorders	Metabolic, Genetic
+HBDIS003869	Nervous	Toxic encephalopathy	Toxic, Inflammatory, Degenerative
+HBDIS003810	Urogenital	Testicular cancer	Neoplastic
+HBDIS003646	Respiratory	Lung cancer	Neoplastic, Genetic
+HBDIS003875	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS003840	Digestive	Gastric cancer	Neoplastic
+HBDIS003992	Respiratory	Bacterial pneumonia	Infectious, Inflammatory
+HBDIS003874	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS004112	Hematologic	Nutritional anemia	Metabolic, Functional
+HBDIS004004	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune, Genetic
+HBDIS004089	Endocrine	Neonatal diabetes mellitus	Genetic, Metabolic, Functional
+HBDIS004114	Skin	Contact dermatitis	Inflammatory, Immune
+HBDIS004132	Digestive	Acute liver failure	Degenerative, Toxic, Infectious, Metabolic
+HBDIS004143	Musculoskeletal	Mitochondrial myopathy	Genetic, Metabolic, Degenerative
+HBDIS004147	Nervous	Mitochondrial encephalomyopathy	Genetic, Metabolic, Degenerative
+HBDIS004110	Nervous	Leukodystrophy	Genetic, Metabolic, Degenerative
+HBDIS004148	Nervous	Mitochondrial myopathy	Genetic, Degenerative, Metabolic
+HBDIS004168	Skin	Lichenoid skin eruptions	Inflammatory, Autoimmune
+HBDIS004164	Skin	Skin pigmentation disorders	Metabolic, Genetic, Inflammatory
+HBDIS004145	Musculoskeletal	Mitochondrial myopathy	Genetic, Metabolic, Degenerative
+HBDIS004173	Cardiovascular	Aortic aneurysm	Degenerative, Genetic, Vascular
+HBDIS004201	Hematologic	Bone marrow failure	Genetic, Autoimmune, Functional
+HBDIS004172	Cardiovascular	Aortic aneurysm	Vascular, Degenerative, Genetic
+HBDIS004144	Musculoskeletal	Mitochondrial myopathy	Genetic, Metabolic, Degenerative
+HBDIS004118	Metabolic	Nutritional deficiency disorders	Metabolic, Functional
+HBDIS004207	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS004271	Neoplastic	Adenocarcinoma	Neoplastic
+HBDIS004160	Skin	Allergic contact dermatitis	Inflammatory, Autoimmune
+HBDIS004146	Nervous	Mitochondrial encephalomyopathy	Genetic, Metabolic, Degenerative
+HBDIS004284	Neoplastic	Undifferentiated carcinoma	Neoplastic, Degenerative
+HBDIS004274	Neoplastic	Tubular adenocarcinoma	Neoplastic
+HBDIS004273	Neoplastic	Adenocarcinoma	Neoplastic, Inflammatory
+HBDIS004272	Neoplastic	Adenocarcinoma	Neoplastic
+HBDIS004212	Cardiovascular	Peripheral vascular disease	Vascular, Functional
+HBDIS004270	Neoplastic	Basal cell carcinoma	Neoplastic
+HBDIS004184	Developmental	Chromosomal microdeletion syndromes	Genetic, Congenital, Vascular
+HBDIS004285	Neoplastic	Undifferentiated carcinoma	Neoplastic, Degenerative
+HBDIS004286	Neoplastic	Undifferentiated carcinoma	Neoplastic, Degenerative
+HBDIS004287	Neoplastic	Metastatic carcinoma	Neoplastic
+HBDIS004307	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS004306	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS004293	Endocrine	Autoimmune diabetes	Autoimmune, Metabolic, Genetic
+HBDIS004309	Neoplastic	Meningeal tumors	Neoplastic, Genetic
+HBDIS004319	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS004315	Neoplastic	Squamous cell papilloma	Neoplastic, Infectious
+HBDIS004314	Neoplastic	Squamous cell papilloma	Neoplastic, Infectious
+HBDIS004320	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS004342	Cardiovascular	Myocardial dysfunction	Functional, Vascular
+HBDIS004341	Cardiovascular	Myocardial dysfunction	Functional, Vascular
+HBDIS004416	Neoplastic	Clear cell adenocarcinoma	Neoplastic, Genetic
+HBDIS004452	Neoplastic	Glioma tumors	Neoplastic, Genetic
+HBDIS004421	Neoplastic	Adrenal cortex cancer	Neoplastic, Endocrine
+HBDIS004428	Digestive	Biliary tract cancer	Neoplastic
+HBDIS004381	Neoplastic	Bone sarcoma	Neoplastic, Genetic
+HBDIS004369	Neoplastic	Pediatric liver cancer	Neoplastic, Genetic
+HBDIS004484	Neoplastic	Intraocular melanoma	Neoplastic, Genetic
+HBDIS004555	Hematologic	Hemolytic anemia	Vascular, Degenerative
+HBDIS004321	Neoplastic	Thymic epithelial tumors	Neoplastic, Inflammatory
+HBDIS004561	Metabolic	Lipodystrophy syndromes	Genetic, Metabolic
+HBDIS004650	Endocrine	Pituitary adenoma	Neoplastic, Metabolic
+HBDIS004571	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory
+HBDIS004600	Respiratory	Chronic obstructive pulmonary disease	Degenerative, Inflammatory
+HBDIS004815	Psychiatric	Dissociative disorders	Functional
+HBDIS004832	Nervous	Amnestic disorders	Functional, Degenerative
+HBDIS004343	Musculoskeletal	Congenital myopathy	Genetic, Degenerative
+HBDIS004831	Nervous	Cognitive disorders	Functional, Degenerative
+HBDIS004850	Nervous	Pain disorders	Functional, Inflammatory
+HBDIS004852	Nervous	Pain disorders	Functional, Inflammatory
+HBDIS004858	Nervous	Neuropathic pain	Functional, Traumatic
+HBDIS004525	Metabolic	Lysosomal storage disease	Genetic, Metabolic, Degenerative
+HBDIS004857	Nervous	Neuropathic pain	Functional, Inflammatory
+HBDIS004863	Nervous	Pain disorders	Functional, Inflammatory
+HBDIS004917	Nervous	Postictal neurological deficit	Functional, Vascular
+HBDIS004938	Psychiatric	Cognitive disorders	Degenerative, Functional
+HBDIS004916	Nervous	Epileptic seizures	Functional, Genetic, Metabolic
+HBDIS004945	Nervous	Toxic encephalopathy	Toxic, Degenerative
+HBDIS004663	Digestive	Inherited liver disease	Genetic, Metabolic, Degenerative
+HBDIS004987	Hematologic	Hemolytic anemia	Vascular, Genetic, Autoimmune, Toxic
+HBDIS005031	Digestive	Pancreatic cancer	Neoplastic, Genetic
+HBDIS004986	Cardiovascular	Heart failure	Functional, Vascular, Degenerative
+HBDIS005016	Other	Disease exacerbation	Functional
+HBDIS005039	Nervous	Epilepsy syndromes	Functional, Genetic
+HBDIS005053	Psychiatric	Substance withdrawal disorders	Toxic, Functional
+HBDIS005060	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS005061	Psychiatric	Substance use disorders	Toxic, Functional
+HBDIS005069	Psychiatric	Dissociative disorders	Functional, Psychiatric
+HBDIS005109	Digestive	Cholestatic liver disease	Inflammatory, Degenerative
+HBDIS005135	Digestive	Gastrointestinal stromal tumor	Neoplastic, Genetic
+HBDIS005145	Nervous	Cerebral artery stroke	Vascular, Degenerative
+HBDIS004915	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS005265	Hematologic	Plasma protein disorders	Metabolic, Genetic, Inflammatory
+HBDIS005374	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS005132	Musculoskeletal	Inflammatory myopathy	Inflammatory, Degenerative, Autoimmune
+HBDIS005404	Cardiovascular	Coronary artery disease	Vascular, Degenerative
+HBDIS005183	Neoplastic	Thyroid carcinoma	Neoplastic, Genetic
+HBDIS005410	Metabolic	Lipid metabolism disorders	Metabolic, Genetic
+HBDIS005152	Neoplastic	Nasopharyngeal carcinoma	Neoplastic, Infectious
+HBDIS005414	Urogenital	Male sexual dysfunction	Vascular, Functional
+HBDIS005418	Immune	Systemic autoimmune disease	Autoimmune, Inflammatory
+HBDIS005420	Ophthalmic	Retinal degeneration	Degenerative, Vascular
+HBDIS005423	Nervous	Parkinsonian disorders	Degenerative, Genetic, Functional
+HBDIS005381	Digestive	Autoimmune liver disease	Autoimmune, Inflammatory
+HBDIS005424	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS005433	Infectious	Helminthic intestinal infection	Infectious, Inflammatory
+HBDIS005436	Urogenital	Gonadal dysgenesis	Genetic, Congenital, Developmental
+HBDIS005450	Cardiovascular	Ventricular dysfunction	Functional, Degenerative
+HBDIS005486	Nervous	Meningeal tumors	Neoplastic
+HBDIS005517	Nervous	Amnestic disorders	Functional, Degenerative
+HBDIS005485	Neoplastic	Glioma	Neoplastic, Genetic
+HBDIS005525	Neoplastic	Small cell lung cancer	Neoplastic, Genetic
+HBDIS005400	Respiratory	Respiratory failure	Functional, Vascular
+HBDIS005570	Skin	Localized scleroderma	Autoimmune, Inflammatory, Genetic
+HBDIS005607	Musculoskeletal	Ectopic calcification disorders	Metabolic, Genetic
+HBDIS005623	Musculoskeletal	Autoinflammatory bone disease	Inflammatory, Autoimmune, Genetic
+HBDIS005417	Respiratory	Lung cancer	Neoplastic
+HBDIS005797	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS005632	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory, Genetic
+HBDIS006063	Oral	Periodontal inflammatory disease	Inflammatory, Infectious
+HBDIS005976	Urogenital	Congenital renal tubular disease	Congenital, Genetic, Degenerative
+HBDIS005662	Respiratory	Chronic airway disease	Degenerative, Genetic
+HBDIS005668	Respiratory	Chronic airway disease	Inflammatory, Immune
+HBDIS006256	Digestive	Intrahepatic cholestasis	Metabolic, Genetic, Functional
+HBDIS006090	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune, Genetic
+HBDIS006242	Nervous	Neuronal ceroid lipofuscinosis	Genetic, Degenerative, Metabolic
+HBDIS006452	Nervous	Cerebrovascular hemorrhage	Vascular, Traumatic
+HBDIS004408	Digestive	Benign liver tumors	Neoplastic
+HBDIS006480	Nervous	Neurodegenerative disease	Degenerative, Genetic
+HBDIS006492	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS006432	Urogenital	Endometriosis	Inflammatory, Functional
+HBDIS005614	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory
+HBDIS006507	Nervous	Status epilepticus	Functional, Genetic
+HBDIS006493	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS005472	Infectious	Systemic bacterial infection	Infectious, Inflammatory
+HBDIS006511	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS006609	Endocrine	Precocious puberty	Functional, Genetic
+HBDIS006508	Nervous	Epileptic seizures	Functional
+HBDIS006533	Musculoskeletal	Neuromuscular atrophy	Degenerative, Genetic
+HBDIS006632	Metabolic	Glucose metabolism disorders	Metabolic, Functional
+HBDIS006510	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS006636	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS006635	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS006637	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS006638	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS006641	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS005431	Respiratory	Acute lung injury	Inflammatory, Vascular
+HBDIS006645	Metabolic	Lipodystrophy syndromes	Genetic, Metabolic
+HBDIS006642	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS006791	Other	Heavy metal toxicity	Toxic, Degenerative
+HBDIS006651	Metabolic	Glucose metabolism disorders	Metabolic, Functional
+HBDIS006650	Endocrine	Hypoglycemic disorders	Metabolic, Endocrine
+HBDIS006832	Nervous	Viral encephalitis	Infectious, Inflammatory
+HBDIS006792	Nervous	Toxic encephalopathy	Toxic, Degenerative
+HBDIS007063	Musculoskeletal	Bone cancer	Neoplastic
+HBDIS007054	Neoplastic	Head and neck cancer	Neoplastic
+HBDIS006851	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS007151	Neoplastic	Solid tumors	Neoplastic
+HBDIS007092	Digestive	Esophageal cancer	Neoplastic, Genetic
+HBDIS007239	Psychiatric	Mood disorders	Functional
+HBDIS007121	Urogenital	Renal cell carcinoma	Neoplastic, Genetic
+HBDIS007225	Nervous	Meningeal tumors	Neoplastic
+HBDIS007241	Metabolic	Iron metabolism disorders	Metabolic, Genetic
+HBDIS007246	Neoplastic	Preneoplastic conditions	Neoplastic, Genetic
+HBDIS007094	Digestive	Esophageal cancer	Neoplastic
+HBDIS007321	Metabolic	Central obesity	Metabolic, Functional
+HBDIS007247	Urogenital	Chronic bladder pain	Inflammatory, Functional
+HBDIS007297	Neoplastic	Cervical cancer	Neoplastic, Infectious
+HBDIS007083	Digestive	Liver cancer	Neoplastic
+HBDIS007324	Nervous	Status epilepticus	Functional, Inflammatory
+HBDIS007412	Digestive	Oral mucosal inflammation	Inflammatory
+HBDIS007427	Other	Tissue atrophy	Degenerative
+HBDIS007257	Hematologic	Leukocyte hyperviscosity	Neoplastic, Vascular
+HBDIS007340	Hematologic	Hemolytic anemia	Genetic, Autoimmune, Toxic
+HBDIS007431	Other	Chromosomal instability	Genetic
+HBDIS007396	Cardiovascular	Vascular perfusion disorders	Vascular, Functional
+HBDIS007612	Nervous	Meningeal tumors	Neoplastic
+HBDIS007608	Neoplastic	Glioma	Neoplastic, Degenerative
+HBDIS006784	Respiratory	Acute lung injury	Traumatic, Inflammatory
+HBDIS007333	Other	Heavy metal toxicity	Toxic, Degenerative
+HBDIS007613	Nervous	Meningeal tumors	Neoplastic
+HBDIS007614	Nervous	Meningeal tumors	Neoplastic
+HBDIS007615	Nervous	Meningioma	Neoplastic
+HBDIS007616	Nervous	Meningioma	Neoplastic
+HBDIS007617	Nervous	Meningioma	Neoplastic
+HBDIS007618	Nervous	Meningioma	Neoplastic
+HBDIS007694	Nervous	Cognitive disorders	Functional, Degenerative
+HBDIS007699	Psychiatric	Mood disorders	Functional
+HBDIS007709	Ophthalmic	Thyroid eye disease	Autoimmune, Inflammatory
+HBDIS007696	Psychiatric	Substance-induced mood disorders	Toxic, Functional
+HBDIS007623	Hematologic	Mature B-cell lymphoma	Neoplastic
+HBDIS007756	Ophthalmic	Retinal detachment	Degenerative, Vascular
+HBDIS007748	Ophthalmic	Inherited retinal dystrophy	Genetic, Degenerative
+HBDIS007852	Cardiovascular	Aortic aneurysm	Degenerative, Vascular, Genetic
+HBDIS007813	Cardiovascular	Coronary artery disease	Vascular, Functional
+HBDIS007854	Cardiovascular	Aortic aneurysm	Vascular, Degenerative
+HBDIS007931	Urogenital	Female infertility	Functional, Genetic, Endocrine
+HBDIS007759	Ophthalmic	Optic neuropathy	Degenerative, Genetic
+HBDIS007933	Cardiovascular	Hypertensive pregnancy disorders	Vascular, Functional
+HBDIS007959	Endocrine	Diabetic complications	Metabolic, Vascular, Degenerative
+HBDIS008020	Endocrine	Pubertal timing disorders	Functional, Genetic
+HBDIS008202	Psychiatric	Mood disorders	Functional
+HBDIS007971	Endocrine	Type 1 diabetes	Autoimmune, Metabolic, Genetic
+HBDIS008176	Immune	HIV-associated complications	Infectious, Metabolic
+HBDIS008302	Respiratory	Pleural cancer	Neoplastic, Inflammatory
+HBDIS008291	Digestive	Liver cancer	Neoplastic
+HBDIS005263	Digestive	Chronic liver disease	Inflammatory, Degenerative, Vascular
+HBDIS008389	Digestive	Pancreatic cancer	Neoplastic
+HBDIS008387	Digestive	Intestinal cancer	Neoplastic
+HBDIS008414	Digestive	Pancreatic neoplasm	Neoplastic
+HBDIS008418	Nervous	Meningeal tumors	Neoplastic
+HBDIS008498	Neoplastic	Meningeal tumors	Neoplastic
+HBDIS008332	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS008292	Digestive	Biliary tract cancer	Neoplastic
+HBDIS008556	Ophthalmic	Thyroid eye disease	Autoimmune, Inflammatory
+HBDIS008551	Psychiatric	Anxiety disorders	Functional
+HBDIS008565	Immune	Cutaneous T-cell lymphoma	Neoplastic, Inflammatory
+HBDIS008623	Metabolic	Iron metabolism disorders	Genetic, Metabolic
+HBDIS008564	Psychiatric	Substance use disorders	Functional
+HBDIS008066	Metabolic	Glycogen storage disease	Metabolic, Genetic
+HBDIS008663	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS008575	Genetic	Chromosomal instability	Genetic, Congenital
+HBDIS008573	Infectious	Bacterial bloodstream infection	Infectious, Inflammatory, Toxic
+HBDIS008566	Cardiovascular	Myocardial dysfunction	Functional, Vascular, Metabolic
+HBDIS008701	Nervous	Infantile epileptic encephalopathy	Genetic, Functional
+HBDIS008523	Cardiovascular	Cardiomyopathies	Genetic, Degenerative
+HBDIS008702	Nervous	Epileptic encephalopathy	Genetic, Functional, Degenerative
+HBDIS008724	Nervous	Cranial nerve disorders	Functional, Degenerative
+HBDIS008725	Nervous	Trigeminal neuralgia	Functional, Inflammatory
+HBDIS008710	Nervous	Status epilepticus	Functional, Degenerative
+HBDIS008625	Urogenital	Urinary stone disease	Metabolic, Genetic
+HBDIS008680	Nervous	Movement disorders	Genetic, Degenerative, Functional
+HBDIS009088	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS009028	Immune	Autoimmune connective tissue disease	Autoimmune, Inflammatory
+HBDIS009087	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS009027	Musculoskeletal	Degenerative joint disease	Degenerative, Inflammatory
+HBDIS008732	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS008561	Neoplastic	Prostate cancer	Neoplastic
+HBDIS008864	Digestive	Fatty liver disease	Metabolic, Inflammatory, Degenerative
+HBDIS008802	Hematologic	Autoimmune thrombocytopenia	Autoimmune, Inflammatory
+HBDIS008743	Cardiovascular	Cerebral vascular disease	Vascular, Degenerative
+HBDIS008962	Skin	Drug-induced skin eruption	Inflammatory, Immune-mediated
+HBDIS009089	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS009090	Nervous	Epileptic seizures	Functional
+HBDIS009124	Nervous	Headache disorders	Functional, Vascular
+HBDIS009125	Nervous	Headache disorders	Functional
+HBDIS009133	Nervous	Neuropathic pain	Functional, Inflammatory
+HBDIS009134	Nervous	Peripheral neuropathy	Functional, Inflammatory
+HBDIS009091	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS009309	Nervous	Meningioma	Neoplastic
+HBDIS009282	Cardiovascular	Valvular heart disease	Degenerative, Congenital
+HBDIS007178	Neoplastic	Laryngeal cancer	Neoplastic, Genetic, Toxic
+HBDIS009291	Cardiovascular	Cardiac arrhythmia	Functional, Vascular
+HBDIS009336	Nervous	Cortical malformation disorders	Congenital, Genetic, Developmental
+HBDIS009426	Musculoskeletal	Sclerosing bone dysplasia	Genetic, Degenerative
+HBDIS009459	Developmental	Chromosomal aneuploidy syndromes	Genetic, Congenital
+HBDIS009460	Developmental	Chromosomal aneuploidy syndromes	Genetic, Congenital
+HBDIS009492	Nervous	Movement disorders	Functional, Degenerative
+HBDIS009594	Nervous	Nociceptive pain disorders	Functional, Inflammatory
+HBDIS009575	Nervous	Meningioma	Neoplastic
+HBDIS009595	Nervous	Nociceptive pain disorders	Functional, Inflammatory
+HBDIS009599	Cardiovascular	Cerebrovascular ischemia	Vascular, Functional
+HBDIS009593	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS009602	Nervous	Cerebral edema	Vascular, Inflammatory
+HBDIS009600	Cardiovascular	Cerebrovascular hemorrhage	Vascular, Traumatic
+HBDIS009643	Nervous	Headache disorders	Functional, Vascular
+HBDIS009603	Nervous	Cerebral edema	Toxic, Metabolic, Vascular
+HBDIS009675	Reproductive	Uterine cancer	Neoplastic
+HBDIS009759	Nervous	Brain tumors	Neoplastic
+HBDIS007659	Nervous	Frontotemporal dementia	Degenerative, Genetic
+HBDIS009761	Digestive	Gastric neoplasm	Neoplastic
+HBDIS009738	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS009737	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS009765	Neoplastic	Breast neoplasm	Neoplastic
+HBDIS009775	Nervous	Neurodegenerative dementia	Degenerative, Functional
+HBDIS009762	Neoplastic	Ovarian neoplasm	Neoplastic
+HBDIS009778	Metabolic	Obesity and overweight	Metabolic, Functional
+HBDIS009795	Infectious	Rickettsial infections	Infectious, Inflammatory
+HBDIS009877	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS009799	Digestive	Neonatal intestinal disease	Inflammatory, Infectious, Vascular
+HBDIS009800	Digestive	Chronic hepatitis	Inflammatory, Autoimmune
+HBDIS009850	Other	Soft tissue calcification	Metabolic, Degenerative
+HBDIS009926	Nervous	Motor neuron disorders	Functional, Degenerative
+HBDIS009970	Metabolic	Metabolic syndrome	Metabolic, Vascular, Inflammatory
+HBDIS009969	Digestive	Chronic hepatitis	Inflammatory, Degenerative
+HBDIS009968	Digestive	Alcoholic liver disease	Inflammatory, Toxic
+HBDIS010039	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS009976	Cardiovascular	Pulmonary vascular disease	Vascular, Traumatic
+HBDIS009980	Nervous	Neurodegenerative disorders	Degenerative, Genetic, Functional
+HBDIS010092	Nervous	Infantile epileptic spasms	Functional, Genetic, Metabolic
+HBDIS010040	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS009989	Psychiatric	Mood disorders	Functional
+HBDIS009816	Respiratory	Sleep-related breathing disorders	Functional
+HBDIS010136	Immune	Primary immunodeficiency	Genetic, Immune
+HBDIS010076	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS010150	Nervous	Infantile epileptic spasms	Functional, Genetic, Metabolic
+HBDIS010091	Digestive	Esophageal cancer	Neoplastic
+HBDIS010224	Digestive	Functional gastrointestinal disorders	Functional
+HBDIS010138	Neoplastic	Thyroid cancer	Neoplastic, Genetic
+HBDIS010231	Immune	Food allergy	Inflammatory, Immune
+HBDIS010182	Musculoskeletal	Inflammatory myopathy	Autoimmune, Inflammatory
+HBDIS010190	Neoplastic	Malignant glioma	Neoplastic, Genetic
+HBDIS010254	Digestive	Cholestatic liver disease	Inflammatory, Autoimmune, Genetic
+HBDIS010304	Cardiovascular	Carotid artery disease	Vascular, Degenerative, Inflammatory
+HBDIS010446	Metabolic	Amino acid metabolism disorders	Metabolic, Genetic
+HBDIS010465	Urogenital	Chronic bladder pain syndrome	Inflammatory, Functional
+HBDIS010479	Cardiovascular	Carotid artery disease	Vascular, Degenerative
+HBDIS010481	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS010480	Cardiovascular	Cardiac arrest	Vascular, Functional
+HBDIS010370	Oral	Oral cavity cancer	Neoplastic, Genetic, Inflammatory
+HBDIS010485	Infectious	Bacterial toxin-mediated shock	Infectious, Toxic, Inflammatory
+HBDIS010494	Cardiovascular	Ventricular remodeling	Degenerative, Functional
+HBDIS010488	Psychiatric	Substance use disorders	Functional, Toxic
+HBDIS010491	Nervous	Neurogenic inflammation	Inflammatory, Functional
+HBDIS010510	Neoplastic	Hereditary cancer syndrome	Genetic, Neoplastic
+HBDIS010495	Cardiovascular	Ventricular remodeling	Degenerative, Functional
+HBDIS010496	Nervous	Toxic encephalopathy	Toxic, Degenerative
+HBDIS010531	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune, Genetic
+HBDIS010577	Nervous	Epileptic encephalopathy	Genetic, Functional
+HBDIS010574	Respiratory	Lung cancer	Neoplastic
+HBDIS010664	Digestive	Gastric cancer	Neoplastic, Genetic
+HBDIS010725	Urogenital	Reproductive infertility	Functional, Genetic, Anatomical
+HBDIS010683	Respiratory	Respiratory failure	Functional, Vascular
+HBDIS010796	Metabolic	Purine metabolism disorders	Metabolic
+HBDIS010774	Musculoskeletal	Inherited phosphate-wasting rickets	Genetic, Metabolic, Degenerative
+HBDIS010533	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS010794	Nervous	Cerebral artery stroke	Vascular, Ischemic
+HBDIS010795	Nervous	Cerebral vascular occlusion	Vascular, Degenerative
+HBDIS010789	Cardiovascular	Ischemic stroke	Vascular, Thrombotic
+HBDIS010837	Cardiovascular	Aortic aneurysm	Vascular, Degenerative
+HBDIS010810	Urogenital	Kidney cancer	Neoplastic
+HBDIS010882	Nervous	Spinal cord compression	Traumatic, Vascular, Degenerative
+HBDIS011075	Neoplastic	Adrenal gland cancer	Neoplastic
+HBDIS010974	Neoplastic	Head and neck cancer	Neoplastic
+HBDIS011080	Nervous	Cognitive disorders	Functional, Degenerative
+HBDIS011079	Psychiatric	Amnestic disorders	Functional, Degenerative
+HBDIS011076	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS011107	Nervous	Cerebral edema	Vascular, Inflammatory
+HBDIS011109	Nervous	Brain cancer	Neoplastic
+HBDIS011077	Nervous	Neurodegenerative dementia	Degenerative, Genetic
+HBDIS011108	Nervous	Cerebral edema	Vascular, Toxic, Metabolic
+HBDIS011110	Nervous	Brain cancer	Neoplastic
+HBDIS011112	Cardiovascular	Carotid artery disease	Vascular, Degenerative
+HBDIS011111	Neoplastic	Brain cancer	Neoplastic
+HBDIS011092	Neoplastic	Glioma	Neoplastic, Genetic
+HBDIS011113	Cardiovascular	Carotid artery disease	Vascular, Degenerative
+HBDIS011135	Cardiovascular	Cerebrovascular ischemia	Vascular, Functional
+HBDIS011132	Cardiovascular	Cerebrovascular ischemic disease	Vascular, Functional
+HBDIS011134	Cardiovascular	Cerebrovascular ischemic disease	Vascular, Functional
+HBDIS011133	Cardiovascular	Cerebrovascular ischemic disease	Vascular, Functional
+HBDIS011152	Nervous	Diabetic neuropathy	Metabolic, Degenerative
+HBDIS011145	Nervous	Seizure disorders	Functional, Genetic
+HBDIS011155	Developmental	Chromosomal aneuploidy syndromes	Genetic, Congenital
+HBDIS011161	Nervous	Seizure disorders	Functional, Genetic
+HBDIS010712	Skin	Acneiform skin disorders	Inflammatory, Infectious
+HBDIS011160	Nervous	Seizure disorders	Functional
+HBDIS011162	Nervous	Epilepsy syndromes	Genetic, Functional
+HBDIS011164	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS011163	Nervous	Genetic epilepsy syndromes	Genetic, Functional
+HBDIS011184	Nervous	Orthostatic headache disorders	Vascular, Functional
+HBDIS011167	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS011185	Nervous	Headache disorders	Functional, Vascular
+HBDIS011188	Nervous	Headache disorders	Functional, Vascular
+HBDIS011183	Neoplastic	Head and neck cancer	Neoplastic
+HBDIS011189	Nervous	Primary headache disorders	Functional, Vascular
+HBDIS011187	Nervous	Primary headache disorders	Functional, Vascular
+HBDIS011191	Digestive	Acute liver failure	Metabolic, Toxic, Degenerative
+HBDIS011192	Digestive	Hepatic encephalopathy	Metabolic, Toxic, Functional
+HBDIS011203	Endocrine	Pituitary ACTH hypersecretion	Functional, Neoplastic
+HBDIS011196	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS011197	Nervous	Chronic pain disorders	Functional, Inflammatory
+HBDIS011198	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS011214	Psychiatric	Neurodevelopmental disorders	Functional, Developmental
+HBDIS011215	Psychiatric	Neurodevelopmental disorders	Functional, Developmental
+HBDIS011199	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS011216	Psychiatric	Neurodevelopmental disorders	Functional, Developmental
+HBDIS011226	Nervous	Cognitive disorders	Degenerative, Functional
+HBDIS011030	Immune	Systemic sclerosis	Autoimmune, Inflammatory, Vascular, Degenerative
+HBDIS011227	Nervous	Cognitive memory disorders	Functional, Degenerative
+HBDIS011228	Nervous	Cognitive memory disorders	Functional, Degenerative
+HBDIS011231	Neoplastic	Meningioma	Neoplastic
+HBDIS011229	Nervous	Cognitive disorders	Functional, Degenerative
+HBDIS011232	Nervous	Meningeal tumors	Neoplastic
+HBDIS011233	Nervous	Neural tube defects	Congenital, Degenerative
+HBDIS011234	Nervous	Demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS011267	Nervous	Neuropathic pain	Functional, Inflammatory
+HBDIS011266	Nervous	Peripheral neuropathy	Functional, Inflammatory
+HBDIS011268	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS011281	Nervous	Chronic pain syndrome	Functional, Inflammatory
+HBDIS011286	Nervous	Parkinsonian disorders	Vascular, Degenerative
+HBDIS011282	Nervous	Pain disorders	Functional, Inflammatory
+HBDIS011280	Musculoskeletal	Bone density disorders	Metabolic, Degenerative, Traumatic
+HBDIS011287	Nervous	Vascular parkinsonism	Vascular, Degenerative
+HBDIS011336	Nervous	Sleep-wake disorders	Functional
+HBDIS011327	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS011326	Nervous	Epileptic seizures	Functional, Genetic, Metabolic
+HBDIS011328	Nervous	Epileptic seizures	Functional, Genetic, Metabolic
+HBDIS011338	Nervous	Sleep disorders	Functional, Genetic
+HBDIS011337	Nervous	Sleep-wake disorders	Functional, Genetic
+HBDIS011339	Nervous	Sleep-wake disorders	Functional
+HBDIS011343	Nervous	Seizure disorders	Functional, Genetic, Metabolic
+HBDIS011363	Urogenital	Urinary tract cancer	Neoplastic
+HBDIS011344	Nervous	Status epilepticus	Functional, Genetic, Metabolic
+HBDIS011345	Nervous	Status epilepticus	Functional, Inflammatory
+HBDIS011348	Cardiovascular	Cerebrovascular hemorrhage	Vascular, Traumatic
+HBDIS011436	Nervous	Neurodegenerative disease	Degenerative
+HBDIS011475	Nervous	Cerebral artery stroke	Vascular, Degenerative
+HBDIS011455	Nervous	Progressive myoclonic epilepsy	Genetic, Degenerative, Functional
+HBDIS011476	Cardiovascular	Cerebral artery stroke	Vascular, Degenerative
+HBDIS011474	Cardiovascular	Cerebral vascular occlusion	Vascular, Degenerative
+HBDIS011478	Nervous	Cerebral artery stroke	Vascular, Degenerative
+HBDIS011481	Nervous	Toxic neuropathy	Toxic, Degenerative
+HBDIS011477	Nervous	Cerebral artery stroke	Vascular, Degenerative
+HBDIS011480	Nervous	Toxic encephalopathy	Toxic, Degenerative
+HBDIS011526	Cardiovascular	Cerebrovascular infarction	Vascular, Degenerative
+HBDIS011525	Cardiovascular	Ischemic stroke	Vascular, Degenerative
+HBDIS011528	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS011527	Cardiovascular	Cerebral vascular disease	Vascular, Degenerative
+HBDIS011537	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS011530	Neoplastic	Mature B-cell lymphoma	Neoplastic, Genetic
+HBDIS011539	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS011529	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS011538	Nervous	Parkinsonian disorders	Degenerative, Genetic, Functional
+HBDIS011536	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS011593	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS011540	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS011535	Nervous	Parkinsonian disorders	Degenerative, Genetic
+HBDIS011595	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS011594	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS011596	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS011597	Nervous	Hypoxic-ischemic brain injury	Vascular, Degenerative, Metabolic
+HBDIS011533	Nervous	Demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS011609	Nervous	Cerebrovascular hemorrhage	Vascular, Traumatic
+HBDIS011792	Urogenital	Male infertility	Functional, Genetic, Metabolic
+HBDIS011603	Nervous	Lewy body dementia	Degenerative, Genetic
+HBDIS011904	Cardiovascular	Diabetic cardiomyopathy	Metabolic, Degenerative
+HBDIS011839	Psychiatric	Sleep disorders	Functional
+HBDIS011887	Psychiatric	Mood disorders	Functional
+HBDIS011999	Hematologic	Mature B-cell lymphoma	Neoplastic
+HBDIS011920	Digestive	Appendiceal inflammation	Inflammatory, Infectious
+HBDIS012163	Digestive	Drug-induced liver injury	Toxic, Inflammatory
+HBDIS012110	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS012315	Nervous	Headache disorders	Functional, Vascular
+HBDIS012274	Cardiovascular	Drug-induced cardiotoxicity	Toxic, Functional, Degenerative
+HBDIS012256	Cardiovascular	Inflammatory heart disease	Inflammatory, Infectious, Autoimmune
+HBDIS012357	Digestive	Pancreatic cancer	Neoplastic, Genetic
+HBDIS012363	Musculoskeletal	Muscular dystrophy	Genetic, Degenerative
+HBDIS012361	Neoplastic	Head and neck cancer	Neoplastic, Genetic, Toxic
+HBDIS012326	Cardiovascular	Cardiomyopathy	Genetic, Degenerative, Functional
+HBDIS012360	Respiratory	Lung infection	Infectious, Inflammatory
+HBDIS012365	Urogenital	Female infertility	Functional, Genetic, Congenital
+HBDIS012367	Ophthalmic	Hereditary optic neuropathy	Genetic, Degenerative
+HBDIS012366	Urogenital	Male infertility	Functional, Genetic, Congenital
+HBDIS012371	Psychiatric	Sleep disorders	Functional
+HBDIS012368	Cardiovascular	Cerebrovascular ischemia	Vascular, Degenerative
+HBDIS012373	Cardiovascular	Cerebrovascular ischemia	Vascular, Functional
+HBDIS012434	Metabolic	Insulin resistance disorders	Metabolic, Functional
+HBDIS012386	Reproductive	Ovarian cancer	Neoplastic
+HBDIS012517	Cardiovascular	Coronary artery disease	Inflammatory, Vascular, Functional
+HBDIS012475	Cardiovascular	Acute coronary syndrome	Vascular, Inflammatory
+HBDIS012568	Metabolic	Mitochondrial respiratory chain disease	Genetic, Metabolic, Degenerative
+HBDIS012554	Digestive	Inflammatory bowel disease	Inflammatory, Autoimmune
+HBDIS012569	Metabolic	Mitochondrial respiratory chain disease	Genetic, Metabolic, Degenerative
+HBDIS012570	Metabolic	Mitochondrial oxidative phosphorylation disorders	Genetic, Metabolic, Degenerative
+HBDIS012557	Metabolic	Mitochondrial myopathy	Metabolic, Genetic, Degenerative
+HBDIS012469	Cardiovascular	Cerebrovascular disease	Vascular, Degenerative
+HBDIS012637	Neoplastic	Hereditary colorectal cancer	Neoplastic, Genetic
+HBDIS012575	Musculoskeletal	Inflammatory arthritis	Autoimmune, Inflammatory
+HBDIS012577	Musculoskeletal	Inflammatory arthritis	Inflammatory, Autoimmune
+HBDIS012765	Reproductive	Endometrial cancer	Neoplastic
+HBDIS012682	Neoplastic	Breast cancer	Neoplastic, Invasive
+HBDIS012712	Neoplastic	Ovarian cancer	Neoplastic, Genetic
+HBDIS012801	Neoplastic	Breast cancer	Neoplastic
+HBDIS012817	Neoplastic	Mammary gland cancer	Neoplastic
+HBDIS012819	Metabolic	Glucose metabolism disorders	Metabolic, Genetic
+HBDIS012800	Respiratory	Viral respiratory infection	Infectious, Inflammatory
+HBDIS012821	Endocrine	Hyperinsulinemic hypoglycemia	Metabolic, Functional, Genetic
+HBDIS012795	Neoplastic	Head and neck cancer	Neoplastic, Genetic, Inflammatory
+HBDIS012825	Digestive	Esophageal metaplasia	Metaplastic, Neoplastic
+HBDIS012816	Digestive	Intestinal polyposis	Neoplastic, Genetic
+HBDIS012823	Endocrine	Insulin resistance disorders	Metabolic, Functional
+HBDIS012822	Endocrine	Hyperinsulinemic hypoglycemia	Metabolic, Functional
+HBDIS012818	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS012891	Other	Nutritional status disorders	Metabolic, Functional
+HBDIS012862	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS012906	Psychiatric	Neurodevelopmental disorders	Functional, Genetic
+HBDIS012956	Urogenital	Renal cell carcinoma	Neoplastic, Genetic
+HBDIS012954	Urogenital	Renal cell carcinoma	Neoplastic
+HBDIS012895	Digestive	Drug-induced liver injury	Toxic, Inflammatory
+HBDIS012847	Hematologic	Congenital bone marrow failure	Genetic, Congenital, Functional
+HBDIS013081	Skin	Severe cutaneous adverse reactions	Inflammatory, Immune-mediated, Toxic
+HBDIS012955	Urogenital	Renal cell carcinoma	Neoplastic, Genetic
+HBDIS013161	Psychiatric	Anxiety disorders	Functional
+HBDIS013025	Psychiatric	Mood disorders	Functional
+HBDIS013303	Urogenital	Crystalline nephropathy	Metabolic, Genetic
+HBDIS013438	Digestive	Hepatic insufficiency	Degenerative, Metabolic, Toxic
+HBDIS013449	Urogenital	Renal cell carcinoma	Neoplastic, Genetic
+HBDIS013484	Infectious	Staphylococcal infections	Infectious, Inflammatory
+HBDIS013562	Immune	Lymphoproliferative disorders	Autoimmune, Genetic, Inflammatory
+HBDIS013566	Psychiatric	Neurodevelopmental disorders	Functional, Developmental
+HBDIS013780	Neoplastic	Hereditary colorectal cancer	Neoplastic, Genetic
+HBDIS013805	Neoplastic	Meningioma	Neoplastic
+HBDIS013886	Nervous	Meningioma	Neoplastic
+HBDIS013807	Neoplastic	Meningioma	Neoplastic
+HBDIS014040	Neoplastic	Basal cell carcinoma	Neoplastic
+HBDIS014065	Neoplastic	Soft tissue sarcoma	Neoplastic, Genetic
+HBDIS014084	Nervous	Meningioma	Neoplastic
+HBDIS013492	Digestive	Colorectal cancer	Neoplastic, Genetic
+HBDIS014085	Nervous	Meningioma	Neoplastic
+HBDIS014096	Otorhinolaryngologic	Hearing loss disorders	Degenerative, Genetic, Congenital
+HBDIS014235	Infectious	Rickettsial infections	Infectious, Inflammatory
+HBDIS014250	Digestive	Peritoneal infection	Infectious, Inflammatory
+HBDIS014248	Cardiovascular	Cardiomyopathy	Genetic, Degenerative, Functional
+HBDIS014251	Digestive	Peritoneal infection	Infectious, Inflammatory
+HBDIS014261	Other	Chromosomal instability syndromes	Genetic, Toxic
+HBDIS014082	Cardiovascular	Cardiomyopathy and hypertrophy	Degenerative, Genetic, Metabolic
+HBDIS014262	Other	Genotoxic cellular damage	Toxic, Genetic
+HBDIS014293	Urogenital	Urinary tract calculi	Metabolic, Inflammatory
+HBDIS014309	Endocrine	Precocious puberty	Genetic, Functional
+HBDIS014438	Nervous	Meningioma	Neoplastic
+HBDIS014440	Nervous	Leukodystrophy	Genetic, Metabolic, Degenerative
+HBDIS014433	Neoplastic	Large granular lymphocytic leukemia	Neoplastic, Autoimmune
+HBDIS014437	Urogenital	Gonadal dysgenesis	Genetic, Congenital, Developmental
+HBDIS014446	Nervous	Infantile epileptic spasms	Functional, Genetic, Metabolic
+HBDIS014445	Immune	Allergic hypersensitivity	Inflammatory, Immune-mediated
+HBDIS014302	Neoplastic	Breast cancer	Neoplastic
+HBDIS014444	Respiratory	Chronic airway disease	Inflammatory, Degenerative, Functional
+HBDIS014450	Cardiovascular	Cerebrovascular ischemic disease	Vascular, Functional
+HBDIS014345	Psychiatric	Neurodevelopmental disorders	Genetic, Functional
+HBDIS014448	Nervous	Cerebral edema	Vascular, Metabolic, Inflammatory
+HBDIS014460	Nervous	Infantile epileptic spasms	Functional, Genetic, Metabolic
+HBDIS014451	Immune	Autoimmune connective tissue disease	Autoimmune, Inflammatory
+HBDIS014465	Neoplastic	Brain tumors	Neoplastic
+HBDIS014458	Digestive	Copper metabolism disorders	Metabolic, Genetic, Degenerative
+HBDIS014462	Skin	Localized scleroderma	Autoimmune, Inflammatory, Fibrotic
+HBDIS014549	Urogenital	Chronic kidney disease	Degenerative, Metabolic, Vascular
+HBDIS014469	Developmental	Congenital malformation syndromes	Genetic, Congenital
+HBDIS014578	Endocrine	Thyroid eye disease	Autoimmune, Inflammatory
+HBDIS014591	Urogenital	Chronic kidney disease	Functional, Degenerative, Vascular
+HBDIS014596	Nervous	Meningioma	Neoplastic
+HBDIS014587	Cardiovascular	Atherosclerotic vascular disease	Inflammatory, Vascular, Metabolic
+HBDIS014597	Nervous	Meningioma	Neoplastic
+HBDIS014615	Psychiatric	Psychotic mood disorders	Functional, Degenerative
+HBDIS014592	Urogenital	Acute kidney disease	Vascular, Toxic, Metabolic
+HBDIS014613	Oral	Oral mucosal inflammation	Inflammatory, Toxic
+HBDIS014616	Psychiatric	Psychotic mood disorders	Functional, Degenerative
+HBDIS014663	Neoplastic	Glioma	Neoplastic, Genetic
+HBDIS014696	Musculoskeletal	Infectious arthritis	Infectious, Inflammatory
+HBDIS014670	Digestive	Chronic liver disease	Degenerative, Inflammatory, Vascular
+HBDIS014739	Urogenital	Prostatic hyperplasia	Functional, Genetic
+HBDIS014768	Cardiovascular	Peripheral arterial disease	Vascular, Degenerative, Inflammatory
+HBDIS014758	Urogenital	Glomerular disease	Inflammatory, Autoimmune
+HBDIS014872	Infectious	Severe systemic infection	Infectious, Inflammatory, Vascular
+HBDIS014908	Urogenital	Chronic bladder pain	Inflammatory, Functional
+HBDIS014803	Digestive	Hereditary gastric cancer	Neoplastic, Genetic
+HBDIS014909	Metabolic	Lipodystrophy syndromes	Genetic, Metabolic
+HBDIS014910	Metabolic	Lipodystrophy syndromes	Genetic, Metabolic
+HBDIS014911	Metabolic	Lipodystrophy syndromes	Genetic, Metabolic
+HBDIS015141	Endocrine	Neonatal diabetes mellitus	Genetic, Metabolic, Functional
+HBDIS015269	Infectious	Mycobacterial infection	Infectious, Genetic
+HBDIS016173	Other	Ocular albinism syndromes	Genetic, Congenital, Degenerative
+HBDIS016335	Immune	Lymphoproliferative disorders	Genetic, Autoimmune, Inflammatory
+HBDIS016350	Nervous	Hereditary cerebellar ataxia	Genetic, Degenerative
+HBDIS017822	Cardiovascular	Venous thromboembolism	Vascular, Genetic
+HBDIS017166	Metabolic	Glucose metabolism disorder	Metabolic, Functional
+HBDIS014980	Respiratory	Interstitial lung disease	Degenerative, Inflammatory, Genetic
+HBDIS017991	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS017878	Digestive	Chronic liver disease	Genetic, Metabolic, Degenerative
+HBDIS017993	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS018005	Ophthalmic	Ocular albinism syndromes	Genetic, Congenital, Degenerative
+HBDIS018306	Developmental	Overgrowth syndromes	Genetic, Congenital, Neoplastic
+HBDIS018301	Nervous	Neuronal ceroid lipofuscinosis	Genetic, Degenerative, Metabolic
+HBDIS018467	Nervous	Parkinsonian disorders	Genetic, Degenerative
+HBDIS018473	Neoplastic	Low-grade B-cell neoplasm	Neoplastic, Genetic
+HBDIS018515	Musculoskeletal	Ectopic calcification disorders	Genetic, Metabolic
+HBDIS018506	Digestive	Copper overload cirrhosis	Metabolic, Genetic, Degenerative
+HBDIS018573	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS018575	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS018574	Neoplastic	Follicular lymphoma	Neoplastic, Genetic
+HBDIS018522	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS018581	Cardiovascular	Coronary artery disease	Vascular, Degenerative
+HBDIS018626	Hematologic	Acute lymphoblastic leukemia	Neoplastic, Genetic
+HBDIS018627	Neoplastic	Acute lymphoblastic leukemia	Neoplastic, Genetic
+HBDIS018591	Cardiovascular	Heart failure	Functional, Vascular, Degenerative
+HBDIS018688	Immune	Primary immunodeficiency	Genetic, Immune
+HBDIS019108	Nervous	CNS demyelinating disease	Autoimmune, Inflammatory, Degenerative
+HBDIS018628	Cardiovascular	Heart failure	Functional, Vascular
+HBDIS018998	Digestive	Liver cancer	Neoplastic, Genetic
+HBDIS019127	Respiratory	Chronic airway disease	Degenerative, Inflammatory
+HBDIS019118	Respiratory	Chronic lung disease	Inflammatory, Degenerative
+HBDIS019124	Respiratory	Occupational lung disease	Inflammatory, Toxic
+HBDIS019193	Immune	Allergic airway disease	Inflammatory, Autoimmune
+HBDIS019549	Urogenital	Congenital renal dysplasia	Congenital, Genetic, Developmental
+HBDIS019595	Cardiovascular	Heritable connective tissue disorders	Genetic, Vascular, Congenital
+HBDIS019656	Hematologic	Myelodysplastic syndromes	Neoplastic, Genetic
+HBDIS019231	Urogenital	Acute kidney disease	Vascular, Toxic, Functional
+HBDIS019659	Digestive	Intestinal polyposis	Genetic, Neoplastic
+HBDIS019660	Digestive	Hereditary colorectal polyposis	Genetic, Neoplastic
+HBDIS019636	Digestive	Fatty liver disease	Metabolic, Inflammatory
+HBDIS019684	Digestive	Alcoholic liver disease	Toxic, Inflammatory, Metabolic
+HBDIS019677	Immune	Lymphoproliferative disorders	Genetic, Autoimmune, Inflammatory
+HBDIS020137	Respiratory	Interstitial lung disease	Inflammatory, Degenerative, Toxic
+HBDIS019429	Hematologic	Inherited bone marrow failure	Genetic, Congenital, Degenerative
+HBDIS020177	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS020331	Nervous	Neuronal ceroid lipofuscinosis	Genetic, Degenerative, Metabolic
+HBDIS020178	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS020179	Hematologic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS020428	Nervous	Neuropathic pain disorders	Functional, Inflammatory
+HBDIS020180	Neoplastic	Acute myeloid leukemia	Neoplastic, Genetic
+HBDIS020205	Digestive	Pancreatic cancer	Neoplastic, Genetic
+HBDIS020359	Neoplastic	Head and neck cancer	Neoplastic, Infectious
+HBDIS020411	Cardiovascular	Vascular restenosis	Vascular, Degenerative, Inflammatory
+HBDIS020410	Cardiovascular	Vascular wall remodeling	Vascular, Degenerative, Inflammatory
+HBDIS020301	Urogenital	Prostate cancer	Neoplastic, Genetic
+HBDIS020429	Immune	Primary immunodeficiency	Genetic, Immune
+HBDIS020444	Skin	Scarring hair loss	Inflammatory, Autoimmune, Degenerative
+HBDIS020513	Infectious	Zoonotic bacterial infection	Infectious, Inflammatory
+HBDIS020568	Developmental	Prenatal alcohol exposure disorders	Toxic, Congenital, Developmental
+HBDIS020461	Cardiovascular	Hemorrhagic stroke	Vascular, Traumatic
+HBDIS020916	Nervous	Meningioma	Neoplastic
+HBDIS020531	Developmental	Prenatal teratogenic disorders	Toxic, Congenital, Developmental
+HBDIS020986	Digestive	Fatty liver disease	Metabolic, Inflammatory
+HBDIS021400	Hematologic	Myelodysplastic syndrome	Neoplastic, Genetic
+HBDIS021447	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS021448	Digestive	Intrahepatic cholestasis	Genetic, Metabolic
+HBDIS021512	Musculoskeletal	Inflammatory arthritis	Autoimmune, Inflammatory
+HBDIS021641	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS021650	Musculoskeletal	Muscular dystrophy	Genetic, Degenerative
+HBDIS021924	Skin	Severe cutaneous adverse reactions	Inflammatory, Immune-mediated, Toxic
+HBDIS021526	Nervous	Seizure disorders	Functional, Genetic, Metabolic
+HBDIS021921	Digestive	Drug-induced liver injury	Toxic, Inflammatory
+HBDIS021925	Skin	Severe cutaneous adverse reactions	Inflammatory, Immune-mediated, Toxic
+HBDIS022099	Endocrine	Thyroid hyperfunction disorders	Metabolic, Autoimmune, Functional
+HBDIS022091	Infectious	Microbial infection	Infectious
+HBDIS022114	Musculoskeletal	Juvenile inflammatory arthritis	Autoimmune, Inflammatory
+HBDIS022103	Respiratory	Lung infection	Inflammatory, Infectious
+HBDIS022172	Digestive	Biliary tract cancer	Neoplastic
+HBDIS022545	Reproductive	Pregnancy loss	Genetic, Congenital, Inflammatory
+HBDIS022695	Neoplastic	Head and neck cancer	Neoplastic, Genetic, Inflammatory
+HBDIS022552	Endocrine	Type 1 diabetes	Autoimmune, Metabolic, Genetic
+HBDIS022730	Nervous	Astrocyte proliferation	Degenerative, Inflammatory
+HBDIS022732	Immune	Primary immunodeficiency	Genetic, Immune
+HBDIS022824	Endocrine	Monogenic diabetes	Genetic, Metabolic
+HBDIS022887	Musculoskeletal	Infectious arthritis	Infectious, Inflammatory
+HBDIS025287	Nervous	Sleep-wake disorders	Functional, Genetic
+HBDIS025296	Nervous	Seizure disorders	Functional, Genetic, Metabolic
+HBDIS025938	Cardiovascular	Aortic dissection	Vascular, Degenerative
+HBDIS025940	Digestive	Drug-induced liver injury	Toxic, Inflammatory
+HBDIS025310	Reproductive	Cervical cancer	Neoplastic, Infectious
+HBDIS026406	Infectious	Protozoal intestinal infection	Infectious, Inflammatory
+HBDIS026418	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS026735	Psychiatric	Substance use disorders	Toxic, Functional
+HBDIS025942	Digestive	Drug-induced liver injury	Toxic, Inflammatory
+HBDIS026433	Nervous	Epileptic disorders	Functional, Genetic
+HBDIS026435	Nervous	Epileptic seizures	Functional, Genetic
+HBDIS026739	Infectious	Viral immunodeficiency	Infectious, Immune
+HBDIS026737	Nervous	Generalized epilepsy syndromes	Functional, Genetic
+HBDIS027177	Cardiovascular	Cardiomyopathy	Genetic, Degenerative
+HBDIS027184	Musculoskeletal	Skeletal dysplasia	Genetic, Congenital, Degenerative
+HBDIS027259	Developmental	RASopathy syndromes	Genetic, Congenital, Developmental
+HBDIS025362	Urogenital	Glomerular disease	Degenerative, Genetic, Functional
+HBDIS027270	Hematologic	Familial erythrocytosis	Genetic, Functional
+HBDIS027257	Digestive	Cholestatic liver disease	Autoimmune, Inflammatory, Genetic
+HBDIS027378	Nervous	Motor neuron disease	Degenerative, Genetic
+HBDIS027398	Musculoskeletal	Juvenile idiopathic arthritis	Autoimmune, Inflammatory
+HBDIS027442	Reproductive	Pregnancy loss	Genetic, Functional
+HBDIS027519	Musculoskeletal	Ectopic calcification disorders	Genetic, Metabolic
+HBDIS027485	Endocrine	Type 1 diabetes	Autoimmune, Metabolic, Genetic
+HBDIS027675	Musculoskeletal	Juvenile idiopathic arthritis	Autoimmune, Inflammatory
+HBDIS027766	Nervous	Peripheral neuropathy	Degenerative, Inflammatory, Metabolic
+HBDIS027676	Neoplastic	Breast cancer	Neoplastic, Genetic
+HBDIS027782	Reproductive	Ovarian cancer	Neoplastic, Genetic
+HBDIS027754	Musculoskeletal	Bone resorption disorders	Degenerative, Metabolic
+HBDIS027769	Respiratory	Interstitial lung disease	Inflammatory, Degenerative
+HBDIS027796	Neoplastic	Skin cancer	Neoplastic, Genetic
+HBDIS027802	Musculoskeletal	Connective tissue disorders	Genetic, Congenital, Vascular

@@ -1,48 +1,681 @@
-0	H:Abnormal cellular phenotype
-1	H:Abnormality of blood and blood-forming tissues
-2	H:Abnormality of connective tissue
-3	H:Abnormality of head or neck
-4	H:Abnormality of limbs
-5	H:Abnormality of metabolism/homeostasis
-6	H:Abnormality of prenatal development or birth
-7	H:Abnormality of the breast
-8	H:Abnormality of the cardiovascular system
-9	H:Abnormality of the digestive system
-10	H:Abnormality of the ear
-11	H:Abnormality of the endocrine system
-12	H:Abnormality of the eye
-13	H:Abnormality of the genitourinary system
-14	H:Abnormality of the immune system
-15	H:Abnormality of the integument
-16	H:Abnormality of the musculature
-17	H:Abnormality of the nervous system
-18	H:Abnormality of the respiratory system
-19	H:Abnormality of the skeletal system
-20	H:Constitutional symptom
-21	H:Growth abnormality
-22	H:Neoplasm
-23	Me:Animal Diseases
-24	Me:Behavior and Behavior Mechanisms
-25	Me:Cardiovascular Diseases
-26	Me:Chemically-Induced Disorders
-27	Me:Congenital, Hereditary, and Neonatal Diseases and Abnormalities
-28	Me:Digestive System Diseases
-29	Me:Endocrine System Diseases
-30	Me:Eye Diseases
-31	Me:Female Urogenital Diseases and Pregnancy Complications
-32	Me:Hemic and Lymphatic Diseases
-33	Me:Immune System Diseases
-34	Me:Infections
-35	Me:Male Urogenital Diseases
-36	Me:Mental Disorders
-37	Me:Musculoskeletal Diseases
-38	Me:Neoplasms
-39	Me:Nervous System Diseases
-40	Me:Nutritional and Metabolic Diseases
-41	Me:Occupational Diseases
-42	Me:Otorhinolaryngologic Diseases
-43	Me:Pathological Conditions, Signs and Symptoms
-44	Me:Respiratory Tract Diseases
-45	Me:Skin and Connective Tissue Diseases
-46	Me:Stomatognathic Diseases
-47	Me:Wounds and Injuries
+0	C:AIDS-related lymphoma
+1	C:Abdominal pain
+2	C:Acid-base disorders
+3	C:Acneiform skin disorders
+4	C:Acute confusional states
+5	C:Acute coronary syndrome
+6	C:Acute kidney disease
+7	C:Acute liver failure
+8	C:Acute lung injury
+9	C:Acute lymphoblastic leukemia
+10	C:Acute myeloid leukemia
+11	C:Adenocarcinoma
+12	C:Adrenal cortex cancer
+13	C:Adrenal cortical hyperfunction
+14	C:Adrenal gland cancer
+15	C:Adrenal insufficiency
+16	C:Adverse drug reactions
+17	C:Alcoholic liver disease
+18	C:Allergic airway disease
+19	C:Allergic contact dermatitis
+20	C:Allergic hypersensitivity
+21	C:Allergic rhinitis
+22	C:Allergic skin disease
+23	C:Alveolar bone loss
+24	C:Amino acid metabolism disorders
+25	C:Amnestic disorders
+26	C:Amyloid deposition disorders
+27	C:Anaphylactic hypersensitivity
+28	C:Anxiety disorders
+29	C:Aortic aneurysm
+30	C:Aortic disease
+31	C:Aortic dissection
+32	C:Appendiceal inflammation
+33	C:Arboviral encephalitis
+34	C:Arboviral infections
+35	C:Arterial occlusive disease
+36	C:Aseptic meningitis
+37	C:Astrocyte proliferation
+38	C:Atherosclerotic vascular disease
+39	C:Atopic dermatitis
+40	C:Autism spectrum disorder
+41	C:Autoimmune connective tissue disease
+42	C:Autoimmune demyelinating disease
+43	C:Autoimmune diabetes
+44	C:Autoimmune disorders
+45	C:Autoimmune hair loss
+46	C:Autoimmune kidney disease
+47	C:Autoimmune liver disease
+48	C:Autoimmune thrombocytopenia
+49	C:Autoinflammatory bone disease
+50	C:B-cell lymphoma
+51	C:Bacterial bloodstream infection
+52	C:Bacterial eye infections
+53	C:Bacterial infections
+54	C:Bacterial meningococcal disease
+55	C:Bacterial pneumonia
+56	C:Bacterial skin infection
+57	C:Bacterial toxin-mediated shock
+58	C:Bacterial zoonotic infections
+59	C:Basal cell carcinoma
+60	C:Benign cystic lesions
+61	C:Benign epithelial neoplasm
+62	C:Benign epithelial tumors
+63	C:Benign gastric neoplasm
+64	C:Benign liver tumors
+65	C:Benign neoplasms
+66	C:Biliary obstruction
+67	C:Biliary tract cancer
+68	C:Biliary tract disease
+69	C:Bilirubin metabolism disorder
+70	C:Bladder cancer
+71	C:Bloodstream infections
+72	C:Body weight disorder
+73	C:Bone cancer
+74	C:Bone density disorders
+75	C:Bone disorders
+76	C:Bone marrow failure
+77	C:Bone resorption disorders
+78	C:Bone sarcoma
+79	C:Brain cancer
+80	C:Brain tumors
+81	C:Breast cancer
+82	C:Breast disorders
+83	C:Breast neoplasm
+84	C:CNS demyelinating disease
+85	C:Calcium metabolism disorders
+86	C:Carcinoma
+87	C:Cardiac arrest
+88	C:Cardiac arrhythmia
+89	C:Cardiac arrhythmia syndromes
+90	C:Cardiac arrhythmias
+91	C:Cardiomyopathies
+92	C:Cardiomyopathy
+93	C:Cardiomyopathy and hypertrophy
+94	C:Cardiovascular disorders
+95	C:Carotid artery disease
+96	C:Cellular adaptation disorders
+97	C:Cellular proliferation disorders
+98	C:Central nervous system disease
+99	C:Central obesity
+100	C:Cerebral amyloid angiopathy
+101	C:Cerebral artery stroke
+102	C:Cerebral edema
+103	C:Cerebral fluid imbalance
+104	C:Cerebral vascular disease
+105	C:Cerebral vascular occlusion
+106	C:Cerebrovascular aneurysm
+107	C:Cerebrovascular disease
+108	C:Cerebrovascular hemorrhage
+109	C:Cerebrovascular infarction
+110	C:Cerebrovascular ischemia
+111	C:Cerebrovascular ischemic disease
+112	C:Cervical cancer
+113	C:Chlamydial infections
+114	C:Cholestatic liver disease
+115	C:Chromosomal abnormalities
+116	C:Chromosomal aneuploidy syndromes
+117	C:Chromosomal anomaly syndromes
+118	C:Chromosomal instability
+119	C:Chromosomal instability syndromes
+120	C:Chromosomal microdeletion syndromes
+121	C:Chronic airway disease
+122	C:Chronic bladder pain
+123	C:Chronic bladder pain syndrome
+124	C:Chronic hepatitis
+125	C:Chronic kidney disease
+126	C:Chronic liver disease
+127	C:Chronic lung disease
+128	C:Chronic lymphocytic leukemia
+129	C:Chronic obstructive pulmonary disease
+130	C:Chronic pain disorders
+131	C:Chronic pain syndrome
+132	C:Chronic pancreatic disease
+133	C:Chronic viral hepatitis
+134	C:Clear cell adenocarcinoma
+135	C:Cognitive disorders
+136	C:Cognitive memory disorders
+137	C:Colorectal cancer
+138	C:Congenital bone marrow failure
+139	C:Congenital eye malformation
+140	C:Congenital malformation syndromes
+141	C:Congenital myopathy
+142	C:Congenital renal dysplasia
+143	C:Congenital renal tubular disease
+144	C:Connective tissue disorders
+145	C:Constitutional symptoms
+146	C:Contact dermatitis
+147	C:Copper metabolism disorders
+148	C:Copper overload cirrhosis
+149	C:Corneal ectasia
+150	C:Corneal inflammatory disease
+151	C:Corneal vascular disease
+152	C:Coronary artery disease
+153	C:Cortical malformation disorders
+154	C:Cranial nerve disorders
+155	C:Cranial nerve neuralgia
+156	C:Cranial neuralgia
+157	C:Critical illness syndrome
+158	C:Crystal arthropathy
+159	C:Crystalline nephropathy
+160	C:Cutaneous T-cell lymphoma
+161	C:Cutaneous leishmaniasis
+162	C:Cutaneous lupus erythematosus
+163	C:Degenerative joint disease
+164	C:Demyelinating disease
+165	C:Diabetes mellitus
+166	C:Diabetic cardiomyopathy
+167	C:Diabetic complications
+168	C:Diabetic eye disease
+169	C:Diabetic kidney disease
+170	C:Diabetic microvascular disease
+171	C:Diabetic neuropathy
+172	C:Diabetic vascular disease
+173	C:Diaphragmatic hernia
+174	C:Disease exacerbation
+175	C:Disorders of sex development
+176	C:Dissociative disorders
+177	C:Drug hypersensitivity reactions
+178	C:Drug-induced cardiotoxicity
+179	C:Drug-induced liver injury
+180	C:Drug-induced skin eruption
+181	C:Drug-induced skin reactions
+182	C:Eating behavior disorders
+183	C:Eating disorders
+184	C:Ectopic calcification disorders
+185	C:Eczematous dermatitis
+186	C:Electrolyte disorders
+187	C:Encephalitis
+188	C:Encephalopathy
+189	C:Endometrial cancer
+190	C:Endometrial disorders
+191	C:Endometriosis
+192	C:Enterovirus infections
+193	C:Eosinophilic disorders
+194	C:Eosinophilic lung disease
+195	C:Epilepsy syndromes
+196	C:Epileptic disorders
+197	C:Epileptic encephalopathy
+198	C:Epileptic seizures
+199	C:Erythrocyte disorders
+200	C:Esophageal cancer
+201	C:Esophageal inflammatory disease
+202	C:Esophageal metaplasia
+203	C:Esophageal neoplastic disease
+204	C:Experimental diabetes mellitus
+205	C:Experimental neoplasms
+206	C:Eye disorders
+207	C:Familial combined hyperlipidemia
+208	C:Familial erythrocytosis
+209	C:Familial hypercholesterolemia
+210	C:Fatty liver disease
+211	C:Female infertility
+212	C:Female reproductive disorders
+213	C:Fetal growth restriction
+214	C:Fluid overload disorders
+215	C:Follicular lymphoma
+216	C:Food allergy
+217	C:Frontotemporal dementia
+218	C:Functional bowel disorder
+219	C:Functional gastrointestinal disorders
+220	C:Fungal respiratory infection
+221	C:Gastric bacterial infections
+222	C:Gastric cancer
+223	C:Gastric neoplasm
+224	C:Gastrointestinal stromal tumor
+225	C:Gastrointestinal symptoms
+226	C:Generalized edema
+227	C:Generalized epilepsy
+228	C:Generalized epilepsy syndromes
+229	C:Genetic epilepsy syndromes
+230	C:Genotoxic cellular damage
+231	C:Gestational diabetes
+232	C:Glioma
+233	C:Glioma tumors
+234	C:Glomerular disease
+235	C:Glomerular filtration disorder
+236	C:Glomerular filtration disorders
+237	C:Glomerular kidney disease
+238	C:Glucose metabolism disorder
+239	C:Glucose metabolism disorders
+240	C:Gluten-sensitive enteropathy
+241	C:Glycogen storage disease
+242	C:Gonadal dysgenesis
+243	C:Granulomatous inflammatory disease
+244	C:HIV infection
+245	C:HIV-associated complications
+246	C:Hair loss disorders
+247	C:Head and neck cancer
+248	C:Headache disorders
+249	C:Hearing loss
+250	C:Hearing loss disorders
+251	C:Heart failure
+252	C:Heavy metal toxicity
+253	C:Helminthic intestinal infection
+254	C:Helminthic parasitic infections
+255	C:Hematologic malignancy
+256	C:Hemodynamic disorders
+257	C:Hemoglobin disorders
+258	C:Hemoglobinopathies
+259	C:Hemolytic anemia
+260	C:Hemorrhagic shock
+261	C:Hemorrhagic stroke
+262	C:Hepatic encephalopathy
+263	C:Hepatic failure
+264	C:Hepatic insufficiency
+265	C:Hepatorenal syndrome
+266	C:Hereditary bullous dermatoses
+267	C:Hereditary bullous disease
+268	C:Hereditary cancer syndrome
+269	C:Hereditary cerebellar ataxia
+270	C:Hereditary colorectal cancer
+271	C:Hereditary colorectal polyposis
+272	C:Hereditary gastric cancer
+273	C:Hereditary optic neuropathy
+274	C:Heritable connective tissue disorders
+275	C:Herpesvirus infections
+276	C:Hypercalcemic disorders
+277	C:Hyperinsulinemic hypoglycemia
+278	C:Hypertensive disease
+279	C:Hypertensive pregnancy disorders
+280	C:Hypertensive vascular disease
+281	C:Hypoglycemic disorders
+282	C:Hypoxic-ischemic brain injury
+283	C:IgE-mediated hypersensitivity
+284	C:Immunodeficiency disorders
+285	C:Inborn lipid metabolism errors
+286	C:Inborn metabolic disorders
+287	C:Infantile epileptic encephalopathy
+288	C:Infantile epileptic spasms
+289	C:Infectious arthritis
+290	C:Inflammatory arthritis
+291	C:Inflammatory bowel disease
+292	C:Inflammatory heart disease
+293	C:Inflammatory myopathy
+294	C:Inflammatory skin disease
+295	C:Inflammatory spondyloarthritis
+296	C:Inherited airway disease
+297	C:Inherited bone marrow failure
+298	C:Inherited epidermolysis bullosa
+299	C:Inherited keratinization disorders
+300	C:Inherited liver disease
+301	C:Inherited phosphate-wasting rickets
+302	C:Inherited retinal dystrophy
+303	C:Insulin resistance disorders
+304	C:Insulin secretion disorders
+305	C:Interstitial lung disease
+306	C:Intestinal cancer
+307	C:Intestinal disorders
+308	C:Intestinal inflammation
+309	C:Intestinal motility disorders
+310	C:Intestinal obstruction
+311	C:Intestinal polyposis
+312	C:Intestinal polyps
+313	C:Intrahepatic cholestasis
+314	C:Intraocular melanoma
+315	C:Iron metabolism disorders
+316	C:Ischemia-reperfusion injury
+317	C:Ischemic heart disease
+318	C:Ischemic stroke
+319	C:Ischemic vascular disease
+320	C:Joint arthropathy
+321	C:Joint pain
+322	C:Juvenile idiopathic arthritis
+323	C:Juvenile inflammatory arthritis
+324	C:Keratinization disorders
+325	C:Kidney cancer
+326	C:Language disorders
+327	C:Large granular lymphocytic leukemia
+328	C:Large vessel vasculitis
+329	C:Laryngeal cancer
+330	C:Lens opacity disorders
+331	C:Leukocyte hyperviscosity
+332	C:Leukodystrophy
+333	C:Lewy body dementia
+334	C:Lichenoid skin eruptions
+335	C:Lipid metabolism disorders
+336	C:Lipodystrophic diabetes
+337	C:Lipodystrophy syndromes
+338	C:Liver cancer
+339	C:Liver dysfunction
+340	C:Liver enlargement
+341	C:Localized scleroderma
+342	C:Low-grade B-cell neoplasm
+343	C:Lower respiratory infection
+344	C:Lung cancer
+345	C:Lung infection
+346	C:Lymphatic obstruction
+347	C:Lymphocyte disorders
+348	C:Lymphoid malignancy
+349	C:Lymphoplasmacytic lymphoma
+350	C:Lymphoproliferative disorders
+351	C:Lysosomal storage disease
+352	C:Male infertility
+353	C:Male infertility disorders
+354	C:Male reproductive failure
+355	C:Male sexual dysfunction
+356	C:Malignant glioma
+357	C:Malignant neoplasms
+358	C:Mammary gland cancer
+359	C:Mature B-cell lymphoma
+360	C:Mediastinal neoplasms
+361	C:Meningeal tumors
+362	C:Meningioma
+363	C:Menstrual pain disorders
+364	C:Mental disorders
+365	C:Mesothelioma
+366	C:Metabolic bone disease
+367	C:Metabolic syndrome
+368	C:Metastatic cancer
+369	C:Metastatic carcinoma
+370	C:Microangiopathic hemolytic anemia
+371	C:Microbial infection
+372	C:Middle ear infection
+373	C:Mitochondrial encephalomyopathy
+374	C:Mitochondrial myopathy
+375	C:Mitochondrial oxidative phosphorylation disorders
+376	C:Mitochondrial respiratory chain disease
+377	C:Mixed malignant tumors
+378	C:Monogenic diabetes
+379	C:Mood disorders
+380	C:Motor neuron disease
+381	C:Motor neuron disorders
+382	C:Movement disorders
+383	C:Multiple congenital anomalies
+384	C:Muscle disorders
+385	C:Muscular dystrophy
+386	C:Mycobacterial infection
+387	C:Mycobacterial respiratory infection
+388	C:Mycoplasma infections
+389	C:Myelodysplastic syndrome
+390	C:Myelodysplastic syndromes
+391	C:Myeloid leukemia
+392	C:Myeloproliferative neoplasms
+393	C:Myocardial dysfunction
+394	C:Myocardial ischemic injury
+395	C:Nasal bleeding disorders
+396	C:Nasal inflammatory disease
+397	C:Nasopharyngeal cancer
+398	C:Nasopharyngeal carcinoma
+399	C:Neonatal chronic lung disease
+400	C:Neonatal diabetes mellitus
+401	C:Neonatal intestinal disease
+402	C:Neonatal respiratory disorders
+403	C:Neoplastic cell transformation
+404	C:Neoplastic disorders
+405	C:Nerve sheath tumor
+406	C:Neural tube defects
+407	C:Neurodegenerative dementia
+408	C:Neurodegenerative disease
+409	C:Neurodegenerative disorders
+410	C:Neurodegenerative movement disorders
+411	C:Neurodevelopmental disorders
+412	C:Neurogenic inflammation
+413	C:Neurological disorders
+414	C:Neurological symptoms
+415	C:Neuromuscular atrophy
+416	C:Neuromuscular disorders
+417	C:Neuronal ceroid lipofuscinosis
+418	C:Neuropathic pain
+419	C:Neuropathic pain disorders
+420	C:Neutropenic disorders
+421	C:Neutrophil disorders
+422	C:Nociceptive pain disorders
+423	C:Non-Hodgkin lymphoma
+424	C:Non-small cell lung cancer
+425	C:Nutritional anemia
+426	C:Nutritional deficiency disorders
+427	C:Nutritional status disorders
+428	C:Obesity and overnutrition
+429	C:Obesity and overweight
+430	C:Occupational contact dermatitis
+431	C:Occupational dermatitis
+432	C:Occupational disorders
+433	C:Occupational lung disease
+434	C:Ocular albinism syndromes
+435	C:Ocular surface disease
+436	C:Optic neuropathy
+437	C:Oral cavity cancer
+438	C:Oral fibrotic disorders
+439	C:Oral fungal infection
+440	C:Oral mucosal disease
+441	C:Oral mucosal inflammation
+442	C:Oral mucosal lesions
+443	C:Orthostatic headache disorders
+444	C:Ovarian cancer
+445	C:Ovarian neoplasm
+446	C:Overgrowth syndromes
+447	C:Ovulatory dysfunction
+448	C:Pain disorders
+449	C:Pancreatic cancer
+450	C:Pancreatic disease
+451	C:Pancreatic inflammation
+452	C:Pancreatic neoplasm
+453	C:Parasitic helminth infections
+454	C:Parathyroid disorders
+455	C:Parkinsonian disorders
+456	C:Pathologic neovascularization
+457	C:Pediatric liver cancer
+458	C:Penile cancer
+459	C:Peptic ulcer disease
+460	C:Periodontal disease
+461	C:Periodontal inflammatory disease
+462	C:Peripheral arterial disease
+463	C:Peripheral nerve entrapment
+464	C:Peripheral nerve tumors
+465	C:Peripheral neuropathy
+466	C:Peripheral vascular disease
+467	C:Peritoneal infection
+468	C:Peritoneal inflammation
+469	C:Pigmentation disorders
+470	C:Pituitary ACTH hypersecretion
+471	C:Pituitary adenoma
+472	C:Plasma cell neoplasm
+473	C:Plasma protein disorders
+474	C:Platelet disorders
+475	C:Pleural cancer
+476	C:Pleural disease
+477	C:Pleural disorders
+478	C:Pleural inflammatory disease
+479	C:Pneumoconiosis
+480	C:Polycystic ovary syndrome
+481	C:Portal hypertension
+482	C:Postictal neurological deficit
+483	C:Postoperative pain
+484	C:Precancerous lesions
+485	C:Precocious puberty
+486	C:Pregnancy cardiovascular disease
+487	C:Pregnancy loss
+488	C:Prenatal alcohol exposure disorders
+489	C:Prenatal teratogenic disorders
+490	C:Preneoplastic conditions
+491	C:Preterm birth
+492	C:Preterm labor
+493	C:Primary headache disorders
+494	C:Primary immunodeficiency
+495	C:Progressive myoclonic epilepsy
+496	C:Prostate cancer
+497	C:Prostatic hyperplasia
+498	C:Protein-energy malnutrition
+499	C:Protozoal infection
+500	C:Protozoal intestinal infection
+501	C:Protozoal parasitic infection
+502	C:Protozoal skin infection
+503	C:Pruritic skin disorders
+504	C:Psychotic disorders
+505	C:Psychotic mood disorders
+506	C:Pubertal timing disorders
+507	C:Pulmonary fluid accumulation
+508	C:Pulmonary vascular disease
+509	C:Purine metabolism disorders
+510	C:Pustular skin disease
+511	C:RASopathy syndromes
+512	C:Rare genetic disease
+513	C:Rare genetic syndrome
+514	C:Reactive skin eruptions
+515	C:Red blood cell disorders
+516	C:Refractive eye disorders
+517	C:Renal cell carcinoma
+518	C:Renal embryonal tumor
+519	C:Renal metabolic stone disease
+520	C:Reproductive infertility
+521	C:Respiratory failure
+522	C:Respiratory symptoms
+523	C:Respiratory tract disease
+524	C:Respiratory tract infections
+525	C:Retinal cancer
+526	C:Retinal degeneration
+527	C:Retinal detachment
+528	C:Retinal disorders
+529	C:Retinal vascular disease
+530	C:Rickettsial infections
+531	C:Salivary gland cancer
+532	C:Scarring hair loss
+533	C:Scleroderma spectrum disorders
+534	C:Sclerosing bone dysplasia
+535	C:Sclerosing cholangitis
+536	C:Seizure disorders
+537	C:Septic shock
+538	C:Severe cutaneous adverse reactions
+539	C:Severe obesity
+540	C:Severe systemic infection
+541	C:Severe viral hemorrhagic fever
+542	C:Sex chromosome abnormalities
+543	C:Sex chromosome anomalies
+544	C:Sexual dysfunction disorders
+545	C:Sinonasal inflammatory disease
+546	C:Skeletal dysplasia
+547	C:Skeletal dysplasia syndromes
+548	C:Skin cancer
+549	C:Skin carcinoma in situ
+550	C:Skin disorders
+551	C:Skin inflammation
+552	C:Skin melanoma
+553	C:Skin pigmentation disorders
+554	C:Sleep disorders
+555	C:Sleep-related breathing disorders
+556	C:Sleep-wake disorders
+557	C:Small cell lung cancer
+558	C:Soft tissue calcification
+559	C:Soft tissue fibromatosis
+560	C:Soft tissue sarcoma
+561	C:Soft tissue tumors
+562	C:Solid tumors
+563	C:Spinal cord compression
+564	C:Spinal cord injury
+565	C:Spinal pain disorders
+566	C:Splenic cancer
+567	C:Splenic enlargement
+568	C:Squamous cell carcinoma
+569	C:Squamous cell papilloma
+570	C:Staphylococcal infections
+571	C:Status epilepticus
+572	C:Substance use disorders
+573	C:Substance withdrawal disorders
+574	C:Substance withdrawal syndrome
+575	C:Substance withdrawal syndromes
+576	C:Substance-induced mood disorders
+577	C:Substance-induced psychosis
+578	C:Substance-induced psychotic disorders
+579	C:Sudden cardiac death
+580	C:Systemic autoimmune disease
+581	C:Systemic bacterial infection
+582	C:Systemic inflammatory response
+583	C:Systemic sclerosis
+584	C:Systemic vasculitis
+585	C:T-cell lymphoma
+586	C:Temperature regulation disorders
+587	C:Testicular cancer
+588	C:Thrombotic vascular disease
+589	C:Thymic epithelial tumors
+590	C:Thyroid cancer
+591	C:Thyroid carcinoma
+592	C:Thyroid eye disease
+593	C:Thyroid gland disorders
+594	C:Thyroid hyperfunction disorders
+595	C:Thyroid neoplasms
+596	C:Tissue atrophy
+597	C:Tissue necrosis
+598	C:Tissue overgrowth
+599	C:Toxic encephalopathy
+600	C:Toxic liver injury
+601	C:Toxic neuropathy
+602	C:Trigeminal neuralgia
+603	C:Tubular adenocarcinoma
+604	C:Tumor invasion
+605	C:Type 1 diabetes
+606	C:Type 2 diabetes
+607	C:Unclassified disease
+608	C:Undifferentiated carcinoma
+609	C:Ureteral obstruction
+610	C:Urinary bladder infection
+611	C:Urinary stone disease
+612	C:Urinary tract calculi
+613	C:Urinary tract cancer
+614	C:Urinary tract infection
+615	C:Urologic cancer
+616	C:Urothelial carcinoma
+617	C:Uterine benign tumors
+618	C:Uterine cancer
+619	C:Valvular heart disease
+620	C:Vascular disorders
+621	C:Vascular parkinsonism
+622	C:Vascular perfusion disorders
+623	C:Vascular restenosis
+624	C:Vascular soft tissue sarcoma
+625	C:Vascular wall remodeling
+626	C:Venous circulatory disorder
+627	C:Venous thromboembolism
+628	C:Ventricular dysfunction
+629	C:Ventricular hypertrophy
+630	C:Ventricular remodeling
+631	C:Viral encephalitis
+632	C:Viral hepatitis
+633	C:Viral immunodeficiency
+634	C:Viral respiratory infection
+635	C:Vitamin deficiency disorders
+636	C:Wasting syndrome
+637	C:Zoonotic bacterial infection
+638	N:Allergic
+639	N:Anatomical
+640	N:Autoimmune
+641	N:Congenital
+642	N:Developmental
+643	N:Endocrine
+644	N:Fibrotic
+645	N:Immune
+646	N:Immune-mediated
+647	N:Immunologic
+648	N:Infectious
+649	N:Invasive
+650	N:Ischemic
+651	N:Mechanical
+652	N:Metaplastic
+653	N:Musculoskeletal
+654	N:Necrotizing
+655	N:Nutritional
+656	N:Obstructive
+657	N:Psychiatric
+658	N:Thrombotic
+659	N:Toxic
+660	N:Traumatic
+661	N:Viral
+662	S:Cardiovascular
+663	S:Congenital
+664	S:Developmental
+665	S:Endocrine
+666	S:Genetic
+667	S:Hematologic
+668	S:Immune
+669	S:Infectious
+670	S:Metabolic
+671	S:Musculoskeletal
+672	S:Ophthalmic
+673	S:Oral
+674	S:Other
+675	S:Otorhinolaryngologic
+676	S:Psychiatric
+677	S:Reproductive
+678	S:Respiratory
+679	S:Skin
+680	S:Urogenital
