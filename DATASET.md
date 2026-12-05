@@ -177,6 +177,28 @@ for all six fields. LLM-completed content is model prior knowledge, used
 only as auxiliary features/similarity priors, never as labels. Used by
 `HGHDA_cold_llm.conf` / `HGHDA_cold_llmsim.conf`.
 
+### Disease-side attribute data (three generations)
+
+Disease index order = `P_D.txt` column-1 first appearance (1329 diseases).
+All versions share the filename `disease_attr_incidence.txt` (overwritten per
+generation; each rebuildable from committed raw data):
+
+1. **Coarse Western (MeSH/HPO)**: `tools/fetch_disease_classes.py` crawls the
+   HERB disease `summary` curated classes -> `disease_classes_raw.tsv`;
+   `tools/build_disease_incidence.py` -> 1329×48 (mean 61 diseases/label).
+2. **Fine Western (LLM three-level)**: `tools/llm_type_diseases.py` (DeepSeek;
+   System/Category/Nature) -> `disease_types_llm.tsv` (638 categories);
+   `tools/build_disease_incidence_llm.py` -> 1329×681 (mean 3.9/label,
+   >10% giant-edge fuse).
+3. **TCM-native (LLM 病名/病机/脏腑)**: `tools/llm_type_diseases_tcm.py`
+   -> `disease_tcm_types.tsv` (341 distinct TCM disease names with pinyin,
+   standard pathomechanism phrases, zangfu attribution; raw responses cached
+   in `disease_llm_tcm_cache.json`); `tools/build_disease_incidence_tcm.py`
+   -> 1329×1185 labels (B:/J:/Z: prefixes, giant-edge fuse).
+
+LLM-typed content is model prior knowledge used only as channel structure /
+features, never as labels.
+
 ## 4. Negative samples
 
 All known H-D pairs are positives (rating 1). At training time
