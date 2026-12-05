@@ -1,0 +1,26 @@
+0	C:Wind
+1	C:Cold
+2	C:Heat
+3	C:Damp
+4	C:Dry
+5	C:Phlegm
+6	C:Stasis
+7	C:Toxin
+8	C:Qi
+9	C:Blood
+10	C:Yin
+11	C:Yang
+12	C:Deficiency
+13	C:Essence
+14	O:Lung
+15	O:Heart
+16	O:Spleen
+17	O:Stomach
+18	O:Liver
+19	O:Gallbladder
+20	O:Kidney
+21	O:Bladder
+22	O:Large Intestine
+23	O:Small Intestine
+24	O:Pericardium
+25	O:Triple Energizer

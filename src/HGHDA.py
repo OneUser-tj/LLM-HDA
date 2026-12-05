@@ -71,6 +71,23 @@ class HGHDA(herbRecommender):
             assert self.dis_incidence.shape[0] == self.num_diseases, \
                 'disease incidence rows %d != num_diseases %d' % (self.dis_incidence.shape[0], self.num_diseases)
             print('Loaded disease incidence %s from %s' % (self.dis_incidence.shape, path))
+        self.use_shared = False
+        self.shared_hfile = 'herb_shared_incidence.txt'
+        self.shared_dfile = 'disease_shared_incidence.txt'
+        if self.config.contains('shared.channel.setup'):
+            opt = OptionConf(self.config['shared.channel.setup'])
+            self.use_shared = opt.isMainOn()
+            if opt.contains('-herbfile'):
+                self.shared_hfile = opt['-herbfile']
+            if opt.contains('-disfile'):
+                self.shared_dfile = opt['-disfile']
+        if self.use_shared:
+            self.shared_h = np.loadtxt(os.path.join(dataDir(self.config), self.shared_hfile), dtype=np.float32)
+            self.shared_d = np.loadtxt(os.path.join(dataDir(self.config), self.shared_dfile), dtype=np.float32)
+            assert self.shared_h.shape[0] == self.num_herbs, 'shared herb rows %d != %d' % (self.shared_h.shape[0], self.num_herbs)
+            assert self.shared_d.shape[0] == self.num_diseases, 'shared disease rows %d != %d' % (self.shared_d.shape[0], self.num_diseases)
+            assert self.shared_h.shape[1] == self.shared_d.shape[1], 'shared vocab mismatch'
+            print('Loaded shared space herb %s disease %s' % (self.shared_h.shape, self.shared_d.shape))
 
     def buildAdjacencyMatrix(self):
         row, col, entries = [], [], []
@@ -304,6 +321,22 @@ class HGHDA(herbRecommender):
             self.weights['dis_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                       name='dis_ch_proj')
             self.dis_beta = tf.Variable(1.0, dtype=tf.float32, name='dis_beta')
+        if self.use_shared:
+            Hs, Ds = self.shared_h, self.shared_d
+            h_deg = np.maximum(Hs.sum(axis=1, keepdims=True), 1e-8)
+            h_ldeg = np.maximum(Hs.sum(axis=0, keepdims=True), 1e-8)
+            d_deg = np.maximum(Ds.sum(axis=1, keepdims=True), 1e-8)
+            d_ldeg = np.maximum(Ds.sum(axis=0, keepdims=True), 1e-8)
+            self.dense_Hs_e = tf.constant((Hs / h_deg).astype(np.float32))
+            self.dense_Hs_n = tf.constant((Hs / h_ldeg).transpose().astype(np.float32))
+            self.dense_Ds_e = tf.constant((Ds / d_deg).astype(np.float32))
+            self.dense_Ds_n = tf.constant((Ds / d_ldeg).transpose().astype(np.float32))
+            self.shared_emb = tf.Variable(initializer([Hs.shape[1], self.emb_size]),
+                                          name='shared_emb')
+            self.weights['shared_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
+                                                      name='shared_proj')
+            self.shared_beta_h = tf.Variable(1.0, dtype=tf.float32, name='shared_beta_h')
+            self.shared_beta_d = tf.Variable(1.0, dtype=tf.float32, name='shared_beta_d')
 
         def self_gating(em,channel):
             return tf.multiply(em,tf.nn.sigmoid(tf.matmul(em,self.weights['gating%d' % channel])+self.weights['gating_bias%d' %channel]))
@@ -324,6 +357,7 @@ class HGHDA(herbRecommender):
         dense_P_n=tf.sparse_tensor_to_dense(P_n,validate_indices=False)
         attr_node_emb = self.attr_node_emb if self.use_attrch else None
         dis_node_emb = self.dis_node_emb if self.use_disch else None
+        shared_emb = self.shared_emb if self.use_shared else None
         for i in range(self.n_layer):
 
 
@@ -345,6 +379,15 @@ class HGHDA(herbRecommender):
                 dis_node_emb = tf.nn.leaky_relu(tf.matmul(new_dis_node, self.weights['dis_ch_proj'])) + dis_node_emb
                 dis_node_emb = tf.math.l2_normalize(dis_node_emb, axis=1)
                 new_pd_edge = new_pd_edge + self.dis_beta * new_dis_edge
+            if self.use_shared:
+                new_h_agg = tf.matmul(self.dense_Hs_e, shared_emb, a_is_sparse=True)
+                new_d_agg = tf.matmul(self.dense_Ds_e, shared_emb, a_is_sparse=True)
+                shared_node = tf.matmul(self.dense_Hs_n, new_h_agg, a_is_sparse=True) \
+                    + tf.matmul(self.dense_Ds_n, new_d_agg, a_is_sparse=True)
+                shared_emb = tf.nn.leaky_relu(tf.matmul(shared_node, self.weights['shared_proj'])) + shared_emb
+                shared_emb = tf.math.l2_normalize(shared_emb, axis=1)
+                new_hc_edge = new_hc_edge + self.shared_beta_h * tf.math.l2_normalize(new_h_agg, axis=1)
+                new_pd_edge = new_pd_edge + self.shared_beta_d * tf.math.l2_normalize(new_d_agg, axis=1)
 
             compound_embeddings =tf.nn.leaky_relu(tf.matmul(new_compound_embeddings,self.weights['layer_%d' %(i+1)])+ compound_embeddings)
 
@@ -391,11 +434,11 @@ class HGHDA(herbRecommender):
         #y=tf.reduce_sum(tf.multiply(self.neg_disease_embedding,tf.log(sigmoid_output))+tf.multiply((1-self.neg_disease_embedding),tf.log(1-sigmoid_output)),1)
 
 	#jiaochashang
-        sigmoid_output=tf.sigmoid(tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1))
+        logits=tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1)
         #print("loss compute")
-        #print(sigmoid_output)
+        #print(logits)
         #print(self.neg_disease_embedding)
-        y=tf.reduce_sum(tf.multiply(self.neg_disease_embedding,tf.log(sigmoid_output))+tf.multiply((1-self.neg_disease_embedding),tf.log(1-sigmoid_output)),0)
+        y=tf.nn.sigmoid_cross_entropy_with_logits(labels=self.neg_disease_embedding, logits=logits)
 
 
         reg_loss = 0
@@ -403,7 +446,7 @@ class HGHDA(herbRecommender):
             reg_loss += 0.001*tf.nn.l2_loss(self.weights[key])
         reg_loss += self.regU * (tf.nn.l2_loss(self.final_hcedge) + tf.nn.l2_loss(self.final_pdedge))
 
-        loss = -tf.reduce_sum(y)+reg_loss
+        loss = tf.reduce_sum(y)+reg_loss
         opt = tf.train.AdamOptimizer(self.lRate)
         train = opt.minimize(loss)
         init = tf.global_variables_initializer()
