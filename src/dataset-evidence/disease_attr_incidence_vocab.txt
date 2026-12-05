@@ -1,681 +1,1185 @@
-0	C:AIDS-related lymphoma
-1	C:Abdominal pain
-2	C:Acid-base disorders
-3	C:Acneiform skin disorders
-4	C:Acute confusional states
-5	C:Acute coronary syndrome
-6	C:Acute kidney disease
-7	C:Acute liver failure
-8	C:Acute lung injury
-9	C:Acute lymphoblastic leukemia
-10	C:Acute myeloid leukemia
-11	C:Adenocarcinoma
-12	C:Adrenal cortex cancer
-13	C:Adrenal cortical hyperfunction
-14	C:Adrenal gland cancer
-15	C:Adrenal insufficiency
-16	C:Adverse drug reactions
-17	C:Alcoholic liver disease
-18	C:Allergic airway disease
-19	C:Allergic contact dermatitis
-20	C:Allergic hypersensitivity
-21	C:Allergic rhinitis
-22	C:Allergic skin disease
-23	C:Alveolar bone loss
-24	C:Amino acid metabolism disorders
-25	C:Amnestic disorders
-26	C:Amyloid deposition disorders
-27	C:Anaphylactic hypersensitivity
-28	C:Anxiety disorders
-29	C:Aortic aneurysm
-30	C:Aortic disease
-31	C:Aortic dissection
-32	C:Appendiceal inflammation
-33	C:Arboviral encephalitis
-34	C:Arboviral infections
-35	C:Arterial occlusive disease
-36	C:Aseptic meningitis
-37	C:Astrocyte proliferation
-38	C:Atherosclerotic vascular disease
-39	C:Atopic dermatitis
-40	C:Autism spectrum disorder
-41	C:Autoimmune connective tissue disease
-42	C:Autoimmune demyelinating disease
-43	C:Autoimmune diabetes
-44	C:Autoimmune disorders
-45	C:Autoimmune hair loss
-46	C:Autoimmune kidney disease
-47	C:Autoimmune liver disease
-48	C:Autoimmune thrombocytopenia
-49	C:Autoinflammatory bone disease
-50	C:B-cell lymphoma
-51	C:Bacterial bloodstream infection
-52	C:Bacterial eye infections
-53	C:Bacterial infections
-54	C:Bacterial meningococcal disease
-55	C:Bacterial pneumonia
-56	C:Bacterial skin infection
-57	C:Bacterial toxin-mediated shock
-58	C:Bacterial zoonotic infections
-59	C:Basal cell carcinoma
-60	C:Benign cystic lesions
-61	C:Benign epithelial neoplasm
-62	C:Benign epithelial tumors
-63	C:Benign gastric neoplasm
-64	C:Benign liver tumors
-65	C:Benign neoplasms
-66	C:Biliary obstruction
-67	C:Biliary tract cancer
-68	C:Biliary tract disease
-69	C:Bilirubin metabolism disorder
-70	C:Bladder cancer
-71	C:Bloodstream infections
-72	C:Body weight disorder
-73	C:Bone cancer
-74	C:Bone density disorders
-75	C:Bone disorders
-76	C:Bone marrow failure
-77	C:Bone resorption disorders
-78	C:Bone sarcoma
-79	C:Brain cancer
-80	C:Brain tumors
-81	C:Breast cancer
-82	C:Breast disorders
-83	C:Breast neoplasm
-84	C:CNS demyelinating disease
-85	C:Calcium metabolism disorders
-86	C:Carcinoma
-87	C:Cardiac arrest
-88	C:Cardiac arrhythmia
-89	C:Cardiac arrhythmia syndromes
-90	C:Cardiac arrhythmias
-91	C:Cardiomyopathies
-92	C:Cardiomyopathy
-93	C:Cardiomyopathy and hypertrophy
-94	C:Cardiovascular disorders
-95	C:Carotid artery disease
-96	C:Cellular adaptation disorders
-97	C:Cellular proliferation disorders
-98	C:Central nervous system disease
-99	C:Central obesity
-100	C:Cerebral amyloid angiopathy
-101	C:Cerebral artery stroke
-102	C:Cerebral edema
-103	C:Cerebral fluid imbalance
-104	C:Cerebral vascular disease
-105	C:Cerebral vascular occlusion
-106	C:Cerebrovascular aneurysm
-107	C:Cerebrovascular disease
-108	C:Cerebrovascular hemorrhage
-109	C:Cerebrovascular infarction
-110	C:Cerebrovascular ischemia
-111	C:Cerebrovascular ischemic disease
-112	C:Cervical cancer
-113	C:Chlamydial infections
-114	C:Cholestatic liver disease
-115	C:Chromosomal abnormalities
-116	C:Chromosomal aneuploidy syndromes
-117	C:Chromosomal anomaly syndromes
-118	C:Chromosomal instability
-119	C:Chromosomal instability syndromes
-120	C:Chromosomal microdeletion syndromes
-121	C:Chronic airway disease
-122	C:Chronic bladder pain
-123	C:Chronic bladder pain syndrome
-124	C:Chronic hepatitis
-125	C:Chronic kidney disease
-126	C:Chronic liver disease
-127	C:Chronic lung disease
-128	C:Chronic lymphocytic leukemia
-129	C:Chronic obstructive pulmonary disease
-130	C:Chronic pain disorders
-131	C:Chronic pain syndrome
-132	C:Chronic pancreatic disease
-133	C:Chronic viral hepatitis
-134	C:Clear cell adenocarcinoma
-135	C:Cognitive disorders
-136	C:Cognitive memory disorders
-137	C:Colorectal cancer
-138	C:Congenital bone marrow failure
-139	C:Congenital eye malformation
-140	C:Congenital malformation syndromes
-141	C:Congenital myopathy
-142	C:Congenital renal dysplasia
-143	C:Congenital renal tubular disease
-144	C:Connective tissue disorders
-145	C:Constitutional symptoms
-146	C:Contact dermatitis
-147	C:Copper metabolism disorders
-148	C:Copper overload cirrhosis
-149	C:Corneal ectasia
-150	C:Corneal inflammatory disease
-151	C:Corneal vascular disease
-152	C:Coronary artery disease
-153	C:Cortical malformation disorders
-154	C:Cranial nerve disorders
-155	C:Cranial nerve neuralgia
-156	C:Cranial neuralgia
-157	C:Critical illness syndrome
-158	C:Crystal arthropathy
-159	C:Crystalline nephropathy
-160	C:Cutaneous T-cell lymphoma
-161	C:Cutaneous leishmaniasis
-162	C:Cutaneous lupus erythematosus
-163	C:Degenerative joint disease
-164	C:Demyelinating disease
-165	C:Diabetes mellitus
-166	C:Diabetic cardiomyopathy
-167	C:Diabetic complications
-168	C:Diabetic eye disease
-169	C:Diabetic kidney disease
-170	C:Diabetic microvascular disease
-171	C:Diabetic neuropathy
-172	C:Diabetic vascular disease
-173	C:Diaphragmatic hernia
-174	C:Disease exacerbation
-175	C:Disorders of sex development
-176	C:Dissociative disorders
-177	C:Drug hypersensitivity reactions
-178	C:Drug-induced cardiotoxicity
-179	C:Drug-induced liver injury
-180	C:Drug-induced skin eruption
-181	C:Drug-induced skin reactions
-182	C:Eating behavior disorders
-183	C:Eating disorders
-184	C:Ectopic calcification disorders
-185	C:Eczematous dermatitis
-186	C:Electrolyte disorders
-187	C:Encephalitis
-188	C:Encephalopathy
-189	C:Endometrial cancer
-190	C:Endometrial disorders
-191	C:Endometriosis
-192	C:Enterovirus infections
-193	C:Eosinophilic disorders
-194	C:Eosinophilic lung disease
-195	C:Epilepsy syndromes
-196	C:Epileptic disorders
-197	C:Epileptic encephalopathy
-198	C:Epileptic seizures
-199	C:Erythrocyte disorders
-200	C:Esophageal cancer
-201	C:Esophageal inflammatory disease
-202	C:Esophageal metaplasia
-203	C:Esophageal neoplastic disease
-204	C:Experimental diabetes mellitus
-205	C:Experimental neoplasms
-206	C:Eye disorders
-207	C:Familial combined hyperlipidemia
-208	C:Familial erythrocytosis
-209	C:Familial hypercholesterolemia
-210	C:Fatty liver disease
-211	C:Female infertility
-212	C:Female reproductive disorders
-213	C:Fetal growth restriction
-214	C:Fluid overload disorders
-215	C:Follicular lymphoma
-216	C:Food allergy
-217	C:Frontotemporal dementia
-218	C:Functional bowel disorder
-219	C:Functional gastrointestinal disorders
-220	C:Fungal respiratory infection
-221	C:Gastric bacterial infections
-222	C:Gastric cancer
-223	C:Gastric neoplasm
-224	C:Gastrointestinal stromal tumor
-225	C:Gastrointestinal symptoms
-226	C:Generalized edema
-227	C:Generalized epilepsy
-228	C:Generalized epilepsy syndromes
-229	C:Genetic epilepsy syndromes
-230	C:Genotoxic cellular damage
-231	C:Gestational diabetes
-232	C:Glioma
-233	C:Glioma tumors
-234	C:Glomerular disease
-235	C:Glomerular filtration disorder
-236	C:Glomerular filtration disorders
-237	C:Glomerular kidney disease
-238	C:Glucose metabolism disorder
-239	C:Glucose metabolism disorders
-240	C:Gluten-sensitive enteropathy
-241	C:Glycogen storage disease
-242	C:Gonadal dysgenesis
-243	C:Granulomatous inflammatory disease
-244	C:HIV infection
-245	C:HIV-associated complications
-246	C:Hair loss disorders
-247	C:Head and neck cancer
-248	C:Headache disorders
-249	C:Hearing loss
-250	C:Hearing loss disorders
-251	C:Heart failure
-252	C:Heavy metal toxicity
-253	C:Helminthic intestinal infection
-254	C:Helminthic parasitic infections
-255	C:Hematologic malignancy
-256	C:Hemodynamic disorders
-257	C:Hemoglobin disorders
-258	C:Hemoglobinopathies
-259	C:Hemolytic anemia
-260	C:Hemorrhagic shock
-261	C:Hemorrhagic stroke
-262	C:Hepatic encephalopathy
-263	C:Hepatic failure
-264	C:Hepatic insufficiency
-265	C:Hepatorenal syndrome
-266	C:Hereditary bullous dermatoses
-267	C:Hereditary bullous disease
-268	C:Hereditary cancer syndrome
-269	C:Hereditary cerebellar ataxia
-270	C:Hereditary colorectal cancer
-271	C:Hereditary colorectal polyposis
-272	C:Hereditary gastric cancer
-273	C:Hereditary optic neuropathy
-274	C:Heritable connective tissue disorders
-275	C:Herpesvirus infections
-276	C:Hypercalcemic disorders
-277	C:Hyperinsulinemic hypoglycemia
-278	C:Hypertensive disease
-279	C:Hypertensive pregnancy disorders
-280	C:Hypertensive vascular disease
-281	C:Hypoglycemic disorders
-282	C:Hypoxic-ischemic brain injury
-283	C:IgE-mediated hypersensitivity
-284	C:Immunodeficiency disorders
-285	C:Inborn lipid metabolism errors
-286	C:Inborn metabolic disorders
-287	C:Infantile epileptic encephalopathy
-288	C:Infantile epileptic spasms
-289	C:Infectious arthritis
-290	C:Inflammatory arthritis
-291	C:Inflammatory bowel disease
-292	C:Inflammatory heart disease
-293	C:Inflammatory myopathy
-294	C:Inflammatory skin disease
-295	C:Inflammatory spondyloarthritis
-296	C:Inherited airway disease
-297	C:Inherited bone marrow failure
-298	C:Inherited epidermolysis bullosa
-299	C:Inherited keratinization disorders
-300	C:Inherited liver disease
-301	C:Inherited phosphate-wasting rickets
-302	C:Inherited retinal dystrophy
-303	C:Insulin resistance disorders
-304	C:Insulin secretion disorders
-305	C:Interstitial lung disease
-306	C:Intestinal cancer
-307	C:Intestinal disorders
-308	C:Intestinal inflammation
-309	C:Intestinal motility disorders
-310	C:Intestinal obstruction
-311	C:Intestinal polyposis
-312	C:Intestinal polyps
-313	C:Intrahepatic cholestasis
-314	C:Intraocular melanoma
-315	C:Iron metabolism disorders
-316	C:Ischemia-reperfusion injury
-317	C:Ischemic heart disease
-318	C:Ischemic stroke
-319	C:Ischemic vascular disease
-320	C:Joint arthropathy
-321	C:Joint pain
-322	C:Juvenile idiopathic arthritis
-323	C:Juvenile inflammatory arthritis
-324	C:Keratinization disorders
-325	C:Kidney cancer
-326	C:Language disorders
-327	C:Large granular lymphocytic leukemia
-328	C:Large vessel vasculitis
-329	C:Laryngeal cancer
-330	C:Lens opacity disorders
-331	C:Leukocyte hyperviscosity
-332	C:Leukodystrophy
-333	C:Lewy body dementia
-334	C:Lichenoid skin eruptions
-335	C:Lipid metabolism disorders
-336	C:Lipodystrophic diabetes
-337	C:Lipodystrophy syndromes
-338	C:Liver cancer
-339	C:Liver dysfunction
-340	C:Liver enlargement
-341	C:Localized scleroderma
-342	C:Low-grade B-cell neoplasm
-343	C:Lower respiratory infection
-344	C:Lung cancer
-345	C:Lung infection
-346	C:Lymphatic obstruction
-347	C:Lymphocyte disorders
-348	C:Lymphoid malignancy
-349	C:Lymphoplasmacytic lymphoma
-350	C:Lymphoproliferative disorders
-351	C:Lysosomal storage disease
-352	C:Male infertility
-353	C:Male infertility disorders
-354	C:Male reproductive failure
-355	C:Male sexual dysfunction
-356	C:Malignant glioma
-357	C:Malignant neoplasms
-358	C:Mammary gland cancer
-359	C:Mature B-cell lymphoma
-360	C:Mediastinal neoplasms
-361	C:Meningeal tumors
-362	C:Meningioma
-363	C:Menstrual pain disorders
-364	C:Mental disorders
-365	C:Mesothelioma
-366	C:Metabolic bone disease
-367	C:Metabolic syndrome
-368	C:Metastatic cancer
-369	C:Metastatic carcinoma
-370	C:Microangiopathic hemolytic anemia
-371	C:Microbial infection
-372	C:Middle ear infection
-373	C:Mitochondrial encephalomyopathy
-374	C:Mitochondrial myopathy
-375	C:Mitochondrial oxidative phosphorylation disorders
-376	C:Mitochondrial respiratory chain disease
-377	C:Mixed malignant tumors
-378	C:Monogenic diabetes
-379	C:Mood disorders
-380	C:Motor neuron disease
-381	C:Motor neuron disorders
-382	C:Movement disorders
-383	C:Multiple congenital anomalies
-384	C:Muscle disorders
-385	C:Muscular dystrophy
-386	C:Mycobacterial infection
-387	C:Mycobacterial respiratory infection
-388	C:Mycoplasma infections
-389	C:Myelodysplastic syndrome
-390	C:Myelodysplastic syndromes
-391	C:Myeloid leukemia
-392	C:Myeloproliferative neoplasms
-393	C:Myocardial dysfunction
-394	C:Myocardial ischemic injury
-395	C:Nasal bleeding disorders
-396	C:Nasal inflammatory disease
-397	C:Nasopharyngeal cancer
-398	C:Nasopharyngeal carcinoma
-399	C:Neonatal chronic lung disease
-400	C:Neonatal diabetes mellitus
-401	C:Neonatal intestinal disease
-402	C:Neonatal respiratory disorders
-403	C:Neoplastic cell transformation
-404	C:Neoplastic disorders
-405	C:Nerve sheath tumor
-406	C:Neural tube defects
-407	C:Neurodegenerative dementia
-408	C:Neurodegenerative disease
-409	C:Neurodegenerative disorders
-410	C:Neurodegenerative movement disorders
-411	C:Neurodevelopmental disorders
-412	C:Neurogenic inflammation
-413	C:Neurological disorders
-414	C:Neurological symptoms
-415	C:Neuromuscular atrophy
-416	C:Neuromuscular disorders
-417	C:Neuronal ceroid lipofuscinosis
-418	C:Neuropathic pain
-419	C:Neuropathic pain disorders
-420	C:Neutropenic disorders
-421	C:Neutrophil disorders
-422	C:Nociceptive pain disorders
-423	C:Non-Hodgkin lymphoma
-424	C:Non-small cell lung cancer
-425	C:Nutritional anemia
-426	C:Nutritional deficiency disorders
-427	C:Nutritional status disorders
-428	C:Obesity and overnutrition
-429	C:Obesity and overweight
-430	C:Occupational contact dermatitis
-431	C:Occupational dermatitis
-432	C:Occupational disorders
-433	C:Occupational lung disease
-434	C:Ocular albinism syndromes
-435	C:Ocular surface disease
-436	C:Optic neuropathy
-437	C:Oral cavity cancer
-438	C:Oral fibrotic disorders
-439	C:Oral fungal infection
-440	C:Oral mucosal disease
-441	C:Oral mucosal inflammation
-442	C:Oral mucosal lesions
-443	C:Orthostatic headache disorders
-444	C:Ovarian cancer
-445	C:Ovarian neoplasm
-446	C:Overgrowth syndromes
-447	C:Ovulatory dysfunction
-448	C:Pain disorders
-449	C:Pancreatic cancer
-450	C:Pancreatic disease
-451	C:Pancreatic inflammation
-452	C:Pancreatic neoplasm
-453	C:Parasitic helminth infections
-454	C:Parathyroid disorders
-455	C:Parkinsonian disorders
-456	C:Pathologic neovascularization
-457	C:Pediatric liver cancer
-458	C:Penile cancer
-459	C:Peptic ulcer disease
-460	C:Periodontal disease
-461	C:Periodontal inflammatory disease
-462	C:Peripheral arterial disease
-463	C:Peripheral nerve entrapment
-464	C:Peripheral nerve tumors
-465	C:Peripheral neuropathy
-466	C:Peripheral vascular disease
-467	C:Peritoneal infection
-468	C:Peritoneal inflammation
-469	C:Pigmentation disorders
-470	C:Pituitary ACTH hypersecretion
-471	C:Pituitary adenoma
-472	C:Plasma cell neoplasm
-473	C:Plasma protein disorders
-474	C:Platelet disorders
-475	C:Pleural cancer
-476	C:Pleural disease
-477	C:Pleural disorders
-478	C:Pleural inflammatory disease
-479	C:Pneumoconiosis
-480	C:Polycystic ovary syndrome
-481	C:Portal hypertension
-482	C:Postictal neurological deficit
-483	C:Postoperative pain
-484	C:Precancerous lesions
-485	C:Precocious puberty
-486	C:Pregnancy cardiovascular disease
-487	C:Pregnancy loss
-488	C:Prenatal alcohol exposure disorders
-489	C:Prenatal teratogenic disorders
-490	C:Preneoplastic conditions
-491	C:Preterm birth
-492	C:Preterm labor
-493	C:Primary headache disorders
-494	C:Primary immunodeficiency
-495	C:Progressive myoclonic epilepsy
-496	C:Prostate cancer
-497	C:Prostatic hyperplasia
-498	C:Protein-energy malnutrition
-499	C:Protozoal infection
-500	C:Protozoal intestinal infection
-501	C:Protozoal parasitic infection
-502	C:Protozoal skin infection
-503	C:Pruritic skin disorders
-504	C:Psychotic disorders
-505	C:Psychotic mood disorders
-506	C:Pubertal timing disorders
-507	C:Pulmonary fluid accumulation
-508	C:Pulmonary vascular disease
-509	C:Purine metabolism disorders
-510	C:Pustular skin disease
-511	C:RASopathy syndromes
-512	C:Rare genetic disease
-513	C:Rare genetic syndrome
-514	C:Reactive skin eruptions
-515	C:Red blood cell disorders
-516	C:Refractive eye disorders
-517	C:Renal cell carcinoma
-518	C:Renal embryonal tumor
-519	C:Renal metabolic stone disease
-520	C:Reproductive infertility
-521	C:Respiratory failure
-522	C:Respiratory symptoms
-523	C:Respiratory tract disease
-524	C:Respiratory tract infections
-525	C:Retinal cancer
-526	C:Retinal degeneration
-527	C:Retinal detachment
-528	C:Retinal disorders
-529	C:Retinal vascular disease
-530	C:Rickettsial infections
-531	C:Salivary gland cancer
-532	C:Scarring hair loss
-533	C:Scleroderma spectrum disorders
-534	C:Sclerosing bone dysplasia
-535	C:Sclerosing cholangitis
-536	C:Seizure disorders
-537	C:Septic shock
-538	C:Severe cutaneous adverse reactions
-539	C:Severe obesity
-540	C:Severe systemic infection
-541	C:Severe viral hemorrhagic fever
-542	C:Sex chromosome abnormalities
-543	C:Sex chromosome anomalies
-544	C:Sexual dysfunction disorders
-545	C:Sinonasal inflammatory disease
-546	C:Skeletal dysplasia
-547	C:Skeletal dysplasia syndromes
-548	C:Skin cancer
-549	C:Skin carcinoma in situ
-550	C:Skin disorders
-551	C:Skin inflammation
-552	C:Skin melanoma
-553	C:Skin pigmentation disorders
-554	C:Sleep disorders
-555	C:Sleep-related breathing disorders
-556	C:Sleep-wake disorders
-557	C:Small cell lung cancer
-558	C:Soft tissue calcification
-559	C:Soft tissue fibromatosis
-560	C:Soft tissue sarcoma
-561	C:Soft tissue tumors
-562	C:Solid tumors
-563	C:Spinal cord compression
-564	C:Spinal cord injury
-565	C:Spinal pain disorders
-566	C:Splenic cancer
-567	C:Splenic enlargement
-568	C:Squamous cell carcinoma
-569	C:Squamous cell papilloma
-570	C:Staphylococcal infections
-571	C:Status epilepticus
-572	C:Substance use disorders
-573	C:Substance withdrawal disorders
-574	C:Substance withdrawal syndrome
-575	C:Substance withdrawal syndromes
-576	C:Substance-induced mood disorders
-577	C:Substance-induced psychosis
-578	C:Substance-induced psychotic disorders
-579	C:Sudden cardiac death
-580	C:Systemic autoimmune disease
-581	C:Systemic bacterial infection
-582	C:Systemic inflammatory response
-583	C:Systemic sclerosis
-584	C:Systemic vasculitis
-585	C:T-cell lymphoma
-586	C:Temperature regulation disorders
-587	C:Testicular cancer
-588	C:Thrombotic vascular disease
-589	C:Thymic epithelial tumors
-590	C:Thyroid cancer
-591	C:Thyroid carcinoma
-592	C:Thyroid eye disease
-593	C:Thyroid gland disorders
-594	C:Thyroid hyperfunction disorders
-595	C:Thyroid neoplasms
-596	C:Tissue atrophy
-597	C:Tissue necrosis
-598	C:Tissue overgrowth
-599	C:Toxic encephalopathy
-600	C:Toxic liver injury
-601	C:Toxic neuropathy
-602	C:Trigeminal neuralgia
-603	C:Tubular adenocarcinoma
-604	C:Tumor invasion
-605	C:Type 1 diabetes
-606	C:Type 2 diabetes
-607	C:Unclassified disease
-608	C:Undifferentiated carcinoma
-609	C:Ureteral obstruction
-610	C:Urinary bladder infection
-611	C:Urinary stone disease
-612	C:Urinary tract calculi
-613	C:Urinary tract cancer
-614	C:Urinary tract infection
-615	C:Urologic cancer
-616	C:Urothelial carcinoma
-617	C:Uterine benign tumors
-618	C:Uterine cancer
-619	C:Valvular heart disease
-620	C:Vascular disorders
-621	C:Vascular parkinsonism
-622	C:Vascular perfusion disorders
-623	C:Vascular restenosis
-624	C:Vascular soft tissue sarcoma
-625	C:Vascular wall remodeling
-626	C:Venous circulatory disorder
-627	C:Venous thromboembolism
-628	C:Ventricular dysfunction
-629	C:Ventricular hypertrophy
-630	C:Ventricular remodeling
-631	C:Viral encephalitis
-632	C:Viral hepatitis
-633	C:Viral immunodeficiency
-634	C:Viral respiratory infection
-635	C:Vitamin deficiency disorders
-636	C:Wasting syndrome
-637	C:Zoonotic bacterial infection
-638	N:Allergic
-639	N:Anatomical
-640	N:Autoimmune
-641	N:Congenital
-642	N:Developmental
-643	N:Endocrine
-644	N:Fibrotic
-645	N:Immune
-646	N:Immune-mediated
-647	N:Immunologic
-648	N:Infectious
-649	N:Invasive
-650	N:Ischemic
-651	N:Mechanical
-652	N:Metaplastic
-653	N:Musculoskeletal
-654	N:Necrotizing
-655	N:Nutritional
-656	N:Obstructive
-657	N:Psychiatric
-658	N:Thrombotic
-659	N:Toxic
-660	N:Traumatic
-661	N:Viral
-662	S:Cardiovascular
-663	S:Congenital
-664	S:Developmental
-665	S:Endocrine
-666	S:Genetic
-667	S:Hematologic
-668	S:Immune
-669	S:Infectious
-670	S:Metabolic
-671	S:Musculoskeletal
-672	S:Ophthalmic
-673	S:Oral
-674	S:Other
-675	S:Otorhinolaryngologic
-676	S:Psychiatric
-677	S:Reproductive
-678	S:Respiratory
-679	S:Skin
-680	S:Urogenital
+0	B:Abandoning-addiction disease (Duan Yin Zheng)
+1	B:Abandonment syndrome (Tuo Ying Zheng)
+2	B:Abdominal distension (Gu Zhang)
+3	B:Abdominal mass (Fu Ji)
+4	B:Abdominal mass (Ji Ju)
+5	B:Abdominal mass (Zheng Jia)
+6	B:Abdominal pain (Fu Tong)
+7	B:Abortion (Duo Tai)
+8	B:Accumulation (Ji Ju)
+9	B:Accumulation and Gathering (Ji Ju)
+10	B:Accumulation and gathering (Ji Ju)
+11	B:Acne (Fen Ci)
+12	B:Acute heat-toxin collapse (Ji Xing Re Du Jue Tuo)
+13	B:Addiction (Yin Zheng)
+14	B:Alcohol accumulation (Jiu Pi)
+15	B:Alcohol addiction (Jiu Yin)
+16	B:Alcohol disease (Jiu Bing)
+17	B:Allergic reaction (Guo Min)
+18	B:Allergic rhinitis (Bi Qiu)
+19	B:Alopecia (Tuo Fa)
+20	B:Amnesia (Jian Wang)
+21	B:Anorexia (Yan Shi)
+22	B:Anxiety (Jiao Lü)
+23	B:Anxiety (Xin Ji)
+24	B:Aortic aneurysm (Mai Liu)
+25	B:Aphasia (Shi Yu)
+26	B:Apoplexy (Zhong Feng)
+27	B:Atrophy (Wei Zheng)
+28	B:Atrophy and flaccidity (Wei Zheng)
+29	B:Atrophy disease (Wei Zheng)
+30	B:Atrophy of the gums and teeth (Ya Yin Wei Ruo / Gu Wei)
+31	B:Attention deficit hyperactivity disorder (Duo Dong Zheng)
+32	B:Bi impediment (Bi Zheng)
+33	B:Blistering skin disease (Pi Fu Shui Pao)
+34	B:Blood disease (Xue Zheng)
+35	B:Blood impediment (Xue Bi)
+36	B:Blood stasis (Xue Yu)
+37	B:Blood stasis syndrome (Xue Yu Zheng)
+38	B:Blood strangury (Xue Lin)
+39	B:Blood tumor (Xue Liu)
+40	B:Blood urine (Niao Xue)
+41	B:Bone Bi impediment (Gu Bi)
+42	B:Bone atrophy (Gu Wei)
+43	B:Bone flaccidity (Gu Wei)
+44	B:Bone impediment (Gu Bi)
+45	B:Bone tumor (Gu Liu)
+46	B:Brain disease (Nao Bing)
+47	B:Brain tumor (Nao Liu)
+48	B:Breast abscess (Ru Yong)
+49	B:Breast mass (Ru Pi)
+50	B:Breast nodule (Ru Pi)
+51	B:Breast rock (Ru Yan)
+52	B:Bulging eye (Tu Mu)
+53	B:Butterfly erythema (Hu Die Ban)
+54	B:Cancer (Ai Zheng)
+55	B:Chest Bi (Xiong Bi)
+56	B:Chest Bi impediment (Xiong Bi)
+57	B:Chest bind (Xiong Bi)
+58	B:Chest impediment (Xiong Bi)
+59	B:Closed disorder (Bi Zheng)
+60	B:Cold damage (Shang Han)
+61	B:Cold fingers and toes (Han Zhi Bing)
+62	B:Cold limbs (Han Jue)
+63	B:Collapse (Jue Tuo)
+64	B:Collapse (Tuo Zheng)
+65	B:Coma (Hun Mi)
+66	B:Congenital deafness and visual dimness (Xian Tian Xing Long Mu Hun)
+67	B:Congenital insufficiency (Xian Tian Bu Zu)
+68	B:Congenital night blindness (Xian Tian Que Mu)
+69	B:Congenital visual impairment with deafness (Xian Tian Shi Ming Jian Er Long)
+70	B:Constipation (Bian Mi)
+71	B:Consumption (Fei Lao)
+72	B:Consumptive disease (Xu Lao)
+73	B:Contact dermatitis (Jie Chu Xing Pi Yan)
+74	B:Contact dermatitis (Pi Yan)
+75	B:Contact dermatitis (Qi Zhi Xing Pi Yan)
+76	B:Convulsion (Jing Feng)
+77	B:Convulsion (Jing Zheng)
+78	B:Convulsions (Jing Feng)
+79	B:Corneal opacity (Hei Jing Hun Zhuo)
+80	B:Cough (Ke Sou)
+81	B:Cough with copious phlegm (Ke Sou)
+82	B:Cough with dyspnea (Ke Chuan)
+83	B:Dampness impediment (Shi Bi)
+84	B:Dampness sore (Shi Zhen)
+85	B:Darkened face (Li Hei Gan)
+86	B:Deafness (Er Long)
+87	B:Deficiency taxation (Xu Lao)
+88	B:Delayed menstruation (Yue Jing Hou Qi)
+89	B:Dementia (Chi Dai)
+90	B:Depression (Yu Zheng)
+91	B:Depressive disorder (Yu Zheng)
+92	B:Diaphragmatic hernia (Ge Shan)
+93	B:Diarrhea (Xie Xie)
+94	B:Dimness of vision (Mu Hun)
+95	B:Disease exacerbation (Bing Qing Jia Zhong)
+96	B:Dizziness (Xuan Yun)
+97	B:Dizziness and Headache (Xuan Yun Tou Tong)
+98	B:Dizziness in pregnancy (Zi Xuan)
+99	B:Drug Eruption (Yao Zhen)
+100	B:Drug eruption (Yao Zhen)
+101	B:Drug poisoning (Yao Wu Zhong Du)
+102	B:Drug toxicity (Yao Du)
+103	B:Dryness of skin (Pi Fu Gan Zao)
+104	B:Dryness of the eyes (Mu Gan Zao)
+105	B:Dryness syndrome (Zao Zheng)
+106	B:Dysentery (Li Ji)
+107	B:Dysphagia (Ge Sai)
+108	B:Dysphagia (Ye Ge)
+109	B:Dystrophy (Wei Zheng)
+110	B:Ear suppuration (Nong Er)
+111	B:Eczema (Shi Zhen)
+112	B:Edema (Shui Zhong)
+113	B:Eosinophilia (Shi Suan Xing Li Xi Bao Zeng Duo Zheng)
+114	B:Epilepsy (Dian Xian)
+115	B:Epilepsy (Xian Bing)
+116	B:Epilepsy (Xian Zheng)
+117	B:Erysipelas (Dan Du)
+118	B:Erythema (Hong Ban)
+119	B:Esophageal cancer (Shi Guan Ai)
+120	B:Esophageal obstruction (Shi Ge)
+121	B:Esophageal pain (Shi Guan Tong)
+122	B:Eye disease (Mu Bing)
+123	B:Eye pain (Mu Tong)
+124	B:Eye protrusion (Mu Tu)
+125	B:Eye tumor (Yan Liu)
+126	B:Facial pain (Mian Tong)
+127	B:Fatigue (Pi Lao)
+128	B:Fatigue (Xu Lao)
+129	B:Fetal leakage (Tai Lou)
+130	B:Fetal malnutrition (Tai Wei Bu Zhang)
+131	B:Fetal weakness (Tai Ruo)
+132	B:Fever (Fa Re)
+133	B:Five Delays (Wu Chi)
+134	B:Five Delays (Wu Ruan / Wu Chi)
+135	B:Five Flaccidity (Wu Ruan)
+136	B:Five delays (Wu Chi)
+137	B:Five delays (Wu Ruan)
+138	B:Five-delay (Wu Chi)
+139	B:Five-softness (Wu Ruan)
+140	B:Flaccidity (Wei Zheng)
+141	B:Flaccidity disease (Wei Zheng)
+142	B:Flaccidity syndrome (Wei Zheng)
+143	B:Fluid retention in the chest (Xuan Yin)
+144	B:Food allergy (Shi Wu Guo Min)
+145	B:Forgetfulness (Jian Wang)
+146	B:Gallbladder distention (Dan Zhang)
+147	B:Gallbladder tumor (Dan Liu)
+148	B:Gangrene (Tuo Ju)
+149	B:Genetic defect (Tai Bing)
+150	B:Goiter (Ying Bing)
+151	B:Goiter (Ying Liu)
+152	B:Gout (Tong Feng)
+153	B:Green wind (Qing Feng)
+154	B:Hair Loss (Tuo Fa)
+155	B:Hair loss (Tuo Fa)
+156	B:Head wind (Tou Feng)
+157	B:Headache (Tou Tong)
+158	B:Heart pain (Xin Tong)
+159	B:Heart palpitations (Xin Ji)
+160	B:Heart palpitations with edema (Xin Ji Shui Zhong)
+161	B:Heart water (Xin Shui)
+162	B:Hypochondriac pain (Xie Tong)
+163	B:Impotence (Yang Wei)
+164	B:Inborn small eye (Tian Sheng Xiao Yan)
+165	B:Infantile Convulsion (Jing Feng)
+166	B:Infantile Convulsion (Xiao Er Jing Feng)
+167	B:Infantile Convulsion (Ying Er Jing Feng)
+168	B:Infantile Dementia (Ying Er Chi Dai)
+169	B:Infantile Eczema (Ying Er Shi Zhen)
+170	B:Infantile Flaccidity (Ying Er Wei Ruan)
+171	B:Infantile abdominal distention (Ying Er Fu Zhang)
+172	B:Infantile flaccidity (Wu Ruan)
+173	B:Infantile malnutrition (Gan Zheng)
+174	B:Infertility (Bu Yun)
+175	B:Inflammation (Yan Zheng)
+176	B:Insomnia (Bu Mei)
+177	B:Internal obstruction of the eye (Nei Zhang Yan Bing)
+178	B:Internal obstruction of the eye (Nei Zhang)
+179	B:Internal obstruction of the eyes (Mu Nei Zhang)
+180	B:Internal obstruction of the eyes (Nei Zhang)
+181	B:Intestinal abscess (Chang Yong)
+182	B:Intestinal accumulation (Chang Ji)
+183	B:Intestinal mass (Chang Ji)
+184	B:Intestinal mass (Chang Pi)
+185	B:Intestinal obstruction (Chang Jie)
+186	B:Intestinal polyp (Chang Xi Rou)
+187	B:Irregular menstruation (Yue Jing Bu Tiao)
+188	B:Jaundice (Huang Dan)
+189	B:Kidney cancer (Shen Ai)
+190	B:Kidney tumor (Shen Ai)
+191	B:Latent Qi (Fu Qi)
+192	B:Lichenoid Eruptions (Zi Dian)
+193	B:Lin syndrome (Lin Zheng)
+194	B:Liver accumulation (Gan Ji)
+195	B:Liver cancer (Gan Ai)
+196	B:Liver distention (Gan Pi)
+197	B:Liver qi stagnation (Gan Qi Yu Jie)
+198	B:Liver qi stagnation and blood stasis (Gan Qi Yu Jie Xue Yu)
+199	B:Liver qi stagnation with toxin accumulation (Gan Qi Yu Jie Jia Du Xie)
+200	B:Liver wind (Gan Feng)
+201	B:Low back pain (Yao Tong)
+202	B:Lung atrophy (Fei Wei)
+203	B:Lung cancer (Fei Ai)
+204	B:Lung consumption (Fei Lao)
+205	B:Lung distension (Fei Zhang)
+206	B:Lung injury (Fei Sun)
+207	B:Malaria (Nüe Ji)
+208	B:Male infertility (Nan Xing Bu Yu)
+209	B:Male infertility (Nan Zi Bu Yu)
+210	B:Mania (Kuang Zheng)
+211	B:Mania-depression (Dian Kuang)
+212	B:Manic-depressive disorder (Dian Kuang)
+213	B:Mass (Zheng Jia)
+214	B:Mass in the uterus (Zheng Jia)
+215	B:Menstrual pain (Tong Jing)
+216	B:Miscarriage (Hua Tai)
+217	B:Mouth Bi impediment (Kou Bi Zheng)
+218	B:Mouth Gan (Kou Gan)
+219	B:Mouth Sore (Kou Chuang)
+220	B:Mouth Sores (Kou Chuang)
+221	B:Muscle weakness and atrophy (Wei Zheng)
+222	B:Nasal congestion (Bi Yuan)
+223	B:Nasopharyngeal carcinoma (Bi Yan Ai)
+224	B:Neonatal suffocation (Chu Sheng Bu Ru)
+225	B:Night blindness (Que Mu)
+226	B:Nosebleed (Bi Nü)
+227	B:Obesity (Fei Pang)
+228	B:Occupational diseases (Zhi Ye Bing)
+229	B:Oil-wind alopecia (You Feng)
+230	B:Oral Sores (Kou Gan)
+231	B:Oral cancer (Kou Gan Ai)
+232	B:Oral cancer (Kou Yan)
+233	B:Pain (Tong Zheng)
+234	B:Pain impediment (Tong Bi)
+235	B:Painful impediment (Tong Bi)
+236	B:Painful obstruction (Bi Zheng)
+237	B:Painful obstruction syndrome (Bi Zheng)
+238	B:Painful obstruction syndrome (Tong Bi)
+239	B:Palpitation (Xin Ji)
+240	B:Palpitations (Xin Ji)
+241	B:Paralysis (Tan Huan)
+242	B:Phlegm nodule (Tan He)
+243	B:Phlegm nodule (Tan He) / Stone goiter (Ying Liu)
+244	B:Phlegm-fluid retention (Tan Yin)
+245	B:Phlegm-nodule (Tan He)
+246	B:Phlegm-turbidity (Tan Zhuo)
+247	B:Pleural fluid retention (Xuan Yin)
+248	B:Precocious puberty (Xing Zao Shu)
+249	B:Psoriasis (Bai Bi)
+250	B:Qi deficiency (Qi Xu)
+251	B:Rectal carcinoma (Zhi Ai)
+252	B:Recurrent sores (Fu Chuang)
+253	B:Restless fetus (Tai Dong Bu An)
+254	B:Rickets (Wu Ruan)
+255	B:Scleroderma (Ying Pi Bing)
+256	B:Scrofula (Luo Li)
+257	B:Scrofula (Ying Liu)
+258	B:Scrotal swelling (Zi Zhong)
+259	B:Seasonal epidemic disease (Shi Xing Gan Mao)
+260	B:Seasonal febrile disease (Wen Bing)
+261	B:Seminal deficiency (Jing Shao)
+262	B:Sexual precocity (Xing Zao Shu)
+263	B:Sinusitis (Bi Yuan)
+264	B:Skin bi impediment (Pi Bi)
+265	B:Skin cancer (Pi Ai)
+266	B:Skin disease (Pi Fu Bing)
+267	B:Skin impediment (Pi Bi)
+268	B:Skin lichen (Pi Xuan)
+269	B:Skin scaling and thickening (Pi Fu Lin Xie Zheng)
+270	B:Skin sore (Chuang Yang)
+271	B:Skin tumor (Pi Ai)
+272	B:Snoring (Da Han)
+273	B:Soft tissue mass (Rou Liu)
+274	B:Somnolence (Duo Mei)
+275	B:Sore and Ulcer (Chuang Yang)
+276	B:Sores (Chuang Yang)
+277	B:Sores and abscesses (Chuang Yang)
+278	B:Spasm (Jing Zheng)
+279	B:Stomach pain (Wei Tong)
+280	B:Strangury (Lin Zheng)
+281	B:Stroke (Zhong Feng)
+282	B:Stroke precursor (Zhong Feng Xian Zhao)
+283	B:Sudden Collapse (Jue Tuo)
+284	B:Sudden Heart Pain (Bao Tong)
+285	B:Sudden Heart Pain (Xin Tong)
+286	B:Sudden Heart Pain (Zu Xin Tong)
+287	B:Sudden Yellowing (Ji Huang)
+288	B:Sudden blindness (Bao Mang)
+289	B:Sudden chest pain (Zu Xin Tong)
+290	B:Sudden collapse (Jue Zheng)
+291	B:Sudden death (Zu Si)
+292	B:Sudden headache (Tou Tong)
+293	B:Summerheat-warmth (Shu Wen)
+294	B:Syncope (Jue Zheng)
+295	B:Systemic lupus erythematosus (Hong Ban Lang Chuang)
+296	B:Throat cancer (Hou Ai)
+297	B:Throat impediment (Hou Bi)
+298	B:Thrush (E Kou Chuang)
+299	B:Thyroid cancer (Ying Liu)
+300	B:Tobacco addiction (Yan Yin)
+301	B:Tongue cancer (She Ai)
+302	B:Tooth floating (Ya Xuan)
+303	B:Tooth loosening (Ya Xuan)
+304	B:Toxic encephalopathy (Du Nao Bing)
+305	B:Toxicosis (Zhong Du)
+306	B:Toxin addiction (Du Yin)
+307	B:Toxin attack (Du Xie)
+308	B:Toxin damage (Du Xie)
+309	B:Toxin-induced impediment (Du Xie Bi Zheng)
+310	B:Tremor (Chan Zheng)
+311	B:Tremor syndrome (Chan Zheng)
+312	B:True heart pain (Zhen Xin Tong)
+313	B:Turbid strangury (Zhuo Lin)
+314	B:Turbid urine (Niao Zhuo)
+315	B:Urinary retention (Long Bi)
+316	B:Urticaria (Yin Zhen)
+317	B:Uterine mass (Zheng Jia)
+318	B:Vessel impediment (Mai Bi)
+319	B:Vision dimness (Mu Hun)
+320	B:Vision loss (Qing Mang)
+321	B:Vitiligo (Bai Dian Feng)
+322	B:Vomiting (Ou Tu)
+323	B:Warm disease (Wen Bing)
+324	B:Warm epidemic (Wen Yi)
+325	B:Warm epidemic with bleeding (Wen Yi Ban Xue)
+326	B:Warm febrile disease (Wen Bing)
+327	B:Warm-toxin (Wen Du)
+328	B:Wasting (Xu Lao)
+329	B:Wasting-thirst (Xiao Ke)
+330	B:Wasting-thirst with Bi impediment (Xiao Ke Bi Zheng)
+331	B:Wasting-thirst with Bi impediment (Xiao Ke Jian Bi Zheng)
+332	B:Wasting-thirst with atrophy (Xiao Ke Wei Zheng)
+333	B:Wheezing (Xiao Chuan)
+334	B:Wind pruritus (Feng Yang)
+335	B:Wind-heat eye inflammation (Feng Re Yan)
+336	B:Wind-itch (Feng Sao)
+337	B:Wind-stroke (Zhong Feng)
+338	B:Worm accumulation (Chong Zheng)
+339	B:Yellowing (Huang Dan)
+340	B:Yin flaccidity (Yin Wei)
+341	J:Accumulation of damp-heat and toxin
+342	J:Accumulation of dampness, heat, and toxin
+343	J:Alcohol toxin damaging the Spleen
+344	J:Blood deficiency
+345	J:Blood deficiency failing to nourish hair
+346	J:Blood deficiency failing to nourish sinews
+347	J:Blood deficiency failing to nourish skin
+348	J:Blood deficiency generating wind
+349	J:Blood deficiency with dryness
+350	J:Blood deficiency with heat
+351	J:Blood deficiency with wind-dryness
+352	J:Blood heat
+353	J:Blood heat causing reckless bleeding
+354	J:Blood heat damaging the collaterals
+355	J:Blood heat generating wind
+356	J:Blood heat stirring internally
+357	J:Blood heat stirring wind
+358	J:Blood heat with dampness
+359	J:Blood heat with dryness
+360	J:Blood heat with stasis
+361	J:Blood heat with toxic stagnation
+362	J:Blood heat with toxicity
+363	J:Blood heat with toxin accumulation
+364	J:Blood heat with toxin effusion
+365	J:Blood heat with wind-damp
+366	J:Blood heat with wind-dryness
+367	J:Blood heat with yin damage
+368	J:Blood stasis
+369	J:Blood stasis and phlegm accumulation
+370	J:Blood stasis and phlegm binding
+371	J:Blood stasis and phlegm turbidity
+372	J:Blood stasis and phlegm turbidity binding
+373	J:Blood stasis and phlegm-dampness
+374	J:Blood stasis and phlegm-turbidity
+375	J:Blood stasis and pus formation
+376	J:Blood stasis and toxin accumulation
+377	J:Blood stasis and toxin binding
+378	J:Blood stasis blocking collaterals
+379	J:Blood stasis blocking the brain collaterals
+380	J:Blood stasis blocking the channels
+381	J:Blood stasis blocking the collaterals
+382	J:Blood stasis blocking the meridians
+383	J:Blood stasis blocking the network vessels
+384	J:Blood stasis in the intestinal collaterals
+385	J:Blood stasis obstructing hair follicles
+386	J:Blood stasis obstructing the brain collaterals
+387	J:Blood stasis obstructing the collaterals
+388	J:Blood stasis obstructing the meridians
+389	J:Blood stasis obstructing the uterine vessels
+390	J:Blood stasis obstructing the uterus
+391	J:Blood stasis obstructing vessels
+392	J:Bone maldevelopment
+393	J:Bone malnutrition
+394	J:Bone marrow depletion
+395	J:Brain marrow depletion
+396	J:Chong and Ren disharmony
+397	J:Chong and Ren vessel depletion
+398	J:Chong and Ren vessels disharmony
+399	J:Chong and Ren vessels insecurity
+400	J:Chronic toxicity damaging yin and qi
+401	J:Clear yang not ascending
+402	J:Cold accumulation in the middle
+403	J:Cold coagulation and qi stagnation
+404	J:Cold coagulation and vessel obstruction
+405	J:Cold coagulation causing vessel obstruction
+406	J:Cold coagulation qi stagnation
+407	J:Cold congealing blood vessels
+408	J:Cold pathogen invading the interior
+409	J:Cold-coagulation and blood stasis
+410	J:Cold-dampness obstructing collaterals
+411	J:Cold-dampness obstructing the uterus
+412	J:Congenital deficiency of kidney essence
+413	J:Congenital essence deficiency
+414	J:Congenital essence insufficiency
+415	J:Congenital kidney qi insufficiency
+416	J:Damp-heat
+417	J:Damp-heat accumulating and binding
+418	J:Damp-heat accumulating in liver and gallbladder
+419	J:Damp-heat accumulating in the Liver and Gallbladder
+420	J:Damp-heat accumulating in the abdomen
+421	J:Damp-heat accumulating in the bladder
+422	J:Damp-heat accumulating in the interior
+423	J:Damp-heat accumulating in the intestines
+424	J:Damp-heat accumulating in the large intestine
+425	J:Damp-heat accumulating in the lower jiao
+426	J:Damp-heat accumulating in the middle
+427	J:Damp-heat accumulating in the middle burner
+428	J:Damp-heat accumulating in the middle jiao
+429	J:Damp-heat accumulating in the muscles
+430	J:Damp-heat accumulating in the skin
+431	J:Damp-heat accumulating in the spleen and stomach
+432	J:Damp-heat accumulating in the stomach and intestines
+433	J:Damp-heat accumulation
+434	J:Damp-heat and blood stasis accumulating in the intestines
+435	J:Damp-heat and blood stasis obstructing the intestines
+436	J:Damp-heat and phlegm-turbidity
+437	J:Damp-heat and stasis binding
+438	J:Damp-heat and toxin accumulating in the skin
+439	J:Damp-heat and toxin accumulation
+440	J:Damp-heat and toxin binding
+441	J:Damp-heat brewing and binding
+442	J:Damp-heat brewing in the Liver and Gallbladder
+443	J:Damp-heat brewing in the interior
+444	J:Damp-heat brewing in the liver and gallbladder
+445	J:Damp-heat brewing in the lower jiao
+446	J:Damp-heat brewing in the middle
+447	J:Damp-heat brewing in the qi and nutrient levels
+448	J:Damp-heat brewing in the vessels
+449	J:Damp-heat brewing internally
+450	J:Damp-heat damaging fluids
+451	J:Damp-heat damaging sinews
+452	J:Damp-heat damaging sinews and vessels
+453	J:Damp-heat in liver and gallbladder
+454	J:Damp-heat in the Spleen and Stomach
+455	J:Damp-heat in the Stomach and Intestines
+456	J:Damp-heat in the interior
+457	J:Damp-heat in the liver and gallbladder
+458	J:Damp-heat in the lower jiao
+459	J:Damp-heat in the middle
+460	J:Damp-heat in the middle burner
+461	J:Damp-heat in the middle jiao
+462	J:Damp-heat in the muscles
+463	J:Damp-heat in the nutrient and blood levels
+464	J:Damp-heat in the stomach
+465	J:Damp-heat in the stomach and intestines
+466	J:Damp-heat obstructing collaterals
+467	J:Damp-heat obstructing the collaterals
+468	J:Damp-heat obstructing the interior
+469	J:Damp-heat obstructing the middle
+470	J:Damp-heat or phlegm-turbidity clouding the clear orifices
+471	J:Damp-heat or phlegm-turbidity obstructing collaterals
+472	J:Damp-heat or phlegm-turbidity obstructing the collaterals
+473	J:Damp-heat pouring downward
+474	J:Damp-heat pouring into the joints
+475	J:Damp-heat pouring into the skin
+476	J:Damp-heat soaking into the muscles
+477	J:Damp-heat soaking into the sinews
+478	J:Damp-heat soaking muscles and sinews
+479	J:Damp-heat soaking the sinews
+480	J:Damp-heat transforming into fire
+481	J:Damp-toxin invading the body
+482	J:Damp-turbidity obstructing the collaterals
+483	J:Damp-turbidity obstructing the interior
+484	J:Damp-turbidity obstructing the lower jiao
+485	J:Damp-turbidity obstructing the middle
+486	J:Damp-turbidity pouring downward
+487	J:Dampness
+488	J:Dampness and blood stasis
+489	J:Dampness and blood stasis obstructing collaterals
+490	J:Dampness and phlegm obstructing collaterals
+491	J:Dampness and phlegm obstructing the network vessels
+492	J:Dampness encumbering the Spleen
+493	J:Dampness encumbering the spleen
+494	J:Dampness obstructing collaterals
+495	J:Dampness retention
+496	J:Dampness-heat accumulating in the intestines
+497	J:Dampness-heat damaging sinews
+498	J:Dampness-heat damaging tendons and vessels
+499	J:Dampness-turbidity disturbing the middle
+500	J:Dampness-turbidity obstructing the interior
+501	J:Defensive qi insecurity
+502	J:Defensive qi insufficiency
+503	J:Defensive qi weakness with recurrent external contraction
+504	J:Deficiency of healthy qi
+505	J:Deficiency of healthy qi with pathogenic excess
+506	J:Deficiency of healthy qi with toxic pathogen retention
+507	J:Deficiency of lung and kidney yin
+508	J:Deficient fire stirring internally
+509	J:Deficient fluid failing to nourish the eyes
+510	J:Depletion of healthy qi
+511	J:Depletion of kidney essence
+512	J:Depletion of lung and spleen qi
+513	J:Depletion of qi and yin
+514	J:Depletion of yin and blood
+515	J:Depletion of yin and body fluids
+516	J:Depletion of yin and consumption of qi
+517	J:Depletion of yin and essence
+518	J:Depletion of yin fluids
+519	J:Depletion of yin with exuberant heat
+520	J:Disharmony between Liver and Stomach
+521	J:Disharmony of liver and stomach
+522	J:Disharmony of stomach and spleen
+523	J:Dust obstructing lung collaterals
+524	J:Epidemic toxin invading lung
+525	J:Epidemic toxin invading the exterior
+526	J:Epidemic toxin invading the interior
+527	J:Essence and marrow depletion
+528	J:Essence-blood depletion
+529	J:Essence-blood depletion failing to nourish sinews and bones
+530	J:Essence-blood depletion failing to nourish the eyes
+531	J:Essence-blood depletion failing to nourish the lens
+532	J:Essence-blood failing to nourish the eyes
+533	J:Fire in the Heart and Spleen
+534	J:Fluid deficiency
+535	J:Fluid retention and qi stagnation
+536	J:Fluid retention in the chest
+537	J:Fluid retention in the lung
+538	J:Food accumulation transforming into heat
+539	J:Food stagnation
+540	J:Food stagnation impairing transformation and transportation
+541	J:Food stagnation transforming into heat
+542	J:Gallbladder damp-heat
+543	J:Gallbladder heat fumigating the brain
+544	J:Gallbladder heat steaming the ear
+545	J:Gallbladder qi deficiency
+546	J:Healthy qi and pathogenic factors contending
+547	J:Healthy qi deficiency
+548	J:Healthy qi deficiency with lingering toxin
+549	J:Healthy qi deficiency with lingering toxins
+550	J:Healthy qi deficiency with pathogenic excess
+551	J:Healthy qi deficiency with toxic pathogen retention
+552	J:Healthy qi deficiency with toxin retention
+553	J:Heart and spleen deficiency
+554	J:Heart and spleen qi deficiency
+555	J:Heart blood deficiency
+556	J:Heart blood deficiency failing to nourish the spirit
+557	J:Heart blood insufficiency
+558	J:Heart fire hyperactivity
+559	J:Heart qi and blood deficiency
+560	J:Heart qi and blood insufficiency
+561	J:Heart qi and yang deficiency
+562	J:Heart qi and yin deficiency
+563	J:Heart qi deficiency
+564	J:Heart spirit disturbance
+565	J:Heart spirit disturbed by toxin
+566	J:Heart spirit malnourishment
+567	J:Heart spirit restlessness
+568	J:Heart yang deficiency
+569	J:Heart-blood insufficiency
+570	J:Heart-kidney disharmony
+571	J:Heart-kidney non-interaction
+572	J:Heart-kidney noninteraction
+573	J:Heart-shen disturbance
+574	J:Heart-spirit malnourishment
+575	J:Heart-spleen deficiency
+576	J:Heart-spleen heat
+577	J:Heart-spleen heat accumulation
+578	J:Heat accumulating in the intestines
+579	J:Heat blazing in qi and blood
+580	J:Heat consuming yin and stirring blood
+581	J:Heat entering the blood aspect
+582	J:Heat entering the pericardium
+583	J:Heat in blood causing reckless movement
+584	J:Heat in blood causing reckless movement of blood
+585	J:Heat in the blood stirring
+586	J:Heat stirring liver wind
+587	J:Heat toxin accumulating and obstructing vessels
+588	J:Heat toxin accumulating and stagnating
+589	J:Heat toxin accumulating in the skin
+590	J:Heat toxin blazing
+591	J:Heat toxin damaging blood collaterals
+592	J:Heat toxin obstructing interior
+593	J:Heat toxin obstructing the interior
+594	J:Heat toxin transforming into pus
+595	J:Heat toxins blazing
+596	J:Heat toxins damaging the collaterals
+597	J:Heat toxins damaging the nutritive and blood levels
+598	J:Heat toxins obstructing the qi level
+599	J:Heat-toxin accumulating and binding
+600	J:Heat-toxin accumulation
+601	J:Heat-toxin attacking the interior
+602	J:Heat-toxin binding
+603	J:Heat-toxin blazing
+604	J:Heat-toxin blazing in qi and nutrient phases
+605	J:Heat-toxin damaging marrow
+606	J:Heat-toxin invading the pericardium
+607	J:Heat-toxin lodging in the heart and lung
+608	J:Heat-toxin lodging in the qi and nutrient levels
+609	J:Heat-toxin pouring into the joints
+610	J:Heat-toxin pouring into the pericardium
+611	J:Hyperactive fire due to yin deficiency
+612	J:Impaired nourishment of skin
+613	J:Intermingled deficiency and excess
+614	J:Kidney and Liver deficiency
+615	J:Kidney and liver essence deficiency
+616	J:Kidney and spleen deficiency with cold-damp
+617	J:Kidney deficiency
+618	J:Kidney deficiency with blood stasis
+619	J:Kidney essence deficiency
+620	J:Kidney essence deficiency failing to fill marrow
+621	J:Kidney essence deficiency failing to fill the brain
+622	J:Kidney essence deficiency failing to nourish the brain
+623	J:Kidney essence depletion
+624	J:Kidney essence insufficiency
+625	J:Kidney qi deficiency
+626	J:Kidney qi deficiency failing to consolidate
+627	J:Kidney qi deficiency failing to grasp qi
+628	J:Kidney qi deficiency failing to transform fluids
+629	J:Kidney qi failing to grasp qi
+630	J:Kidney qi insufficiency
+631	J:Kidney qi not grasping qi
+632	J:Kidney yang deficiency
+633	J:Kidney yang deficiency failing to transform water
+634	J:Kidney yang deficiency with water flooding
+635	J:Kidney yang deficiency with water retention
+636	J:Kidney yin and yang deficiency
+637	J:Kidney yin deficiency
+638	J:Kidney yin deficiency with fire flaring
+639	J:Kidney yin deficiency with hyperactivity of kidney fire
+640	J:Kidney yin deficiency with hyperactivity of ministerial fire
+641	J:Large intestine传导失司
+642	J:Liver and Kidney deficiency
+643	J:Liver and Kidney depletion
+644	J:Liver and Kidney yin deficiency
+645	J:Liver and Kidney yin deficiency with hyperactive yang
+646	J:Liver and Kidney yin deficiency with wind stirring
+647	J:Liver and Kidney yin deficiency with yang hyperactivity
+648	J:Liver and gallbladder fire
+649	J:Liver and kidney deficiency
+650	J:Liver and kidney essence depletion
+651	J:Liver and kidney yin deficiency
+652	J:Liver and kidney yin deficiency with hyperactive yang
+653	J:Liver and kidney yin deficiency with yang hyperactivity
+654	J:Liver blood deficiency
+655	J:Liver blood insufficiency
+656	J:Liver blood insufficiency failing to nourish the eyes
+657	J:Liver fire attacking the eyes
+658	J:Liver fire blazing
+659	J:Liver fire blazing upward
+660	J:Liver fire flaring upward
+661	J:Liver qi stagnation
+662	J:Liver qi stagnation and blood stasis
+663	J:Liver qi stagnation transforming into fire
+664	J:Liver qi stagnation with blood stasis
+665	J:Liver wind stirring internally
+666	J:Liver yang hyperactivity
+667	J:Liver yang rising
+668	J:Liver yang rising with blood stasis
+669	J:Liver yang rising with internal wind
+670	J:Liver yang rising with qi and blood counterflow
+671	J:Liver yang rising with qi and blood rebellion
+672	J:Liver yang rising with wind
+673	J:Liver yang rising with wind-phlegm
+674	J:Liver yang transforming into wind
+675	J:Liver yin deficiency
+676	J:Liver-gallbladder fire
+677	J:Liver-kidney deficiency
+678	J:Liver-kidney essence depletion
+679	J:Liver-kidney yin deficiency
+680	J:Liver-kidney yin deficiency with marrow depletion
+681	J:Liver-kidney yin deficiency with wind-phlegm
+682	J:Liver-kidney yin deficiency with wind-phlegm stirring upward
+683	J:Lung and Spleen qi deficiency
+684	J:Lung and stomach heat
+685	J:Lung failing to govern qi
+686	J:Lung heat
+687	J:Lung heat stirring blood
+688	J:Lung qi and yin deficiency
+689	J:Lung qi deficiency
+690	J:Lung qi deficiency with lingering pathogens
+691	J:Lung qi deficiency with wind-cold invading the nose
+692	J:Lung qi dysfunction
+693	J:Lung qi failing to descend
+694	J:Lung qi failing to diffuse
+695	J:Lung qi failing to disseminate
+696	J:Lung qi failing to regulate water passages
+697	J:Lung qi obstruction
+698	J:Lung yin deficiency
+699	J:Lung yin deficiency with deficient fire
+700	J:Lung-spleen qi deficiency
+701	J:Malnourishment of the heart and spirit
+702	J:Malnutrition of sinews and vessels
+703	J:Malnutrition of tendons and vessels
+704	J:Marrow and brain malnutrition
+705	J:Marrow and essence insufficiency
+706	J:Marrow depletion
+707	J:Marrow depletion and brain emptiness
+708	J:Marrow depletion and essence deficiency
+709	J:Marrow depletion and vessel obstruction
+710	J:Marrow sea emptiness
+711	J:Marrow sea insufficiency
+712	J:Marrow-sea emptiness
+713	J:Marrow-sea insufficiency
+714	J:Meridian obstruction
+715	J:Meridian obstruction by blood stasis
+716	J:Middle qi deficiency with organ prolapse
+717	J:Muscle and tendon malnourishment
+718	J:Obstruction of collaterals by blood stasis
+719	J:Obstruction of meridians
+720	J:Obstruction of meridians and collaterals
+721	J:Orifice malnourishment
+722	J:Orifice malnutrition
+723	J:Orifices blocked by stasis
+724	J:Pathogenic factors lurking
+725	J:Pathogenic heat invading the exterior
+726	J:Pathogenic heat invading the heart
+727	J:Pathogenic qi excess
+728	J:Pestilential qi invading the exterior
+729	J:Phlegm and blood stasis binding the skin
+730	J:Phlegm and blood stasis blocking collaterals
+731	J:Phlegm and blood stasis blocking joints
+732	J:Phlegm and blood stasis blocking the joints
+733	J:Phlegm and blood stasis forming masses
+734	J:Phlegm and blood stasis mutually binding
+735	J:Phlegm and blood stasis obstructing collaterals
+736	J:Phlegm and blood stasis obstructing the collaterals
+737	J:Phlegm and blood stasis obstructing the lung collaterals
+738	J:Phlegm and dampness accumulating
+739	J:Phlegm and stasis binding
+740	J:Phlegm and stasis obstructing collaterals
+741	J:Phlegm confounding the clear orifices
+742	J:Phlegm confounding the mind
+743	J:Phlegm misting the heart orifices
+744	J:Phlegm misting the mind
+745	J:Phlegm obstructing lung
+746	J:Phlegm obstructing lung qi
+747	J:Phlegm obstructing the airway
+748	J:Phlegm obstructing the airways
+749	J:Phlegm obstructing the collaterals
+750	J:Phlegm obstructing the mind
+751	J:Phlegm obstructing the orifices
+752	J:Phlegm turbidity obstructing the lung
+753	J:Phlegm turbidity obstructing the orifices
+754	J:Phlegm-clouding the clear orifices
+755	J:Phlegm-clouding the orifices
+756	J:Phlegm-damp accumulation
+757	J:Phlegm-damp and toxin accumulation
+758	J:Phlegm-damp coagulating in the intestines
+759	J:Phlegm-damp obstructing collaterals
+760	J:Phlegm-damp obstructing lung
+761	J:Phlegm-damp obstructing the chest
+762	J:Phlegm-damp obstructing the collaterals
+763	J:Phlegm-damp obstructing the meridians
+764	J:Phlegm-damp obstructing the middle
+765	J:Phlegm-damp obstructing the uterus
+766	J:Phlegm-damp obstruction
+767	J:Phlegm-damp transforming into heat
+768	J:Phlegm-dampness accumulating
+769	J:Phlegm-dampness accumulating and binding
+770	J:Phlegm-dampness accumulating and binding in the head
+771	J:Phlegm-dampness accumulating and disturbing the thoroughfare and conception vessels
+772	J:Phlegm-dampness accumulating and forming masses
+773	J:Phlegm-dampness accumulating and forming nodules
+774	J:Phlegm-dampness accumulating and obstructing the clear orifices
+775	J:Phlegm-dampness accumulating and stirring up fire
+776	J:Phlegm-dampness accumulating in bones
+777	J:Phlegm-dampness accumulating in the intestines
+778	J:Phlegm-dampness accumulating in the lung
+779	J:Phlegm-dampness accumulating internally
+780	J:Phlegm-dampness accumulation
+781	J:Phlegm-dampness and blood stasis obstructing collaterals
+782	J:Phlegm-dampness and heat-toxin accumulation
+783	J:Phlegm-dampness and qi stagnation
+784	J:Phlegm-dampness and toxin accumulation
+785	J:Phlegm-dampness congealing
+786	J:Phlegm-dampness congealing and binding
+787	J:Phlegm-dampness obstructing collaterals
+788	J:Phlegm-dampness obstructing the airway
+789	J:Phlegm-dampness obstructing the clear orifices
+790	J:Phlegm-dampness obstructing the collaterals
+791	J:Phlegm-dampness obstructing the lung
+792	J:Phlegm-dampness obstructing the middle
+793	J:Phlegm-dampness obstructing the network vessels
+794	J:Phlegm-dampness obstructing the uterus
+795	J:Phlegm-dampness obstruction
+796	J:Phlegm-fire accumulating and binding
+797	J:Phlegm-fire clouding the mind
+798	J:Phlegm-fire disturbing the heart
+799	J:Phlegm-fire disturbing the mind
+800	J:Phlegm-fire harassing the heart
+801	J:Phlegm-fire harassing the interior
+802	J:Phlegm-fire obstructing the collaterals
+803	J:Phlegm-fire obstructing the orifices
+804	J:Phlegm-fire stirring internally
+805	J:Phlegm-fluid obstructing the lung
+806	J:Phlegm-fluid retention
+807	J:Phlegm-heat accumulating and obstructing
+808	J:Phlegm-heat accumulating and obstructing the nasal orifices
+809	J:Phlegm-heat accumulation
+810	J:Phlegm-heat clouding the mind
+811	J:Phlegm-heat clouding the orifices
+812	J:Phlegm-heat disturbing the heart
+813	J:Phlegm-heat disturbing the interior
+814	J:Phlegm-heat harassing the heart
+815	J:Phlegm-heat harassing the mind
+816	J:Phlegm-heat harassing the upper body
+817	J:Phlegm-heat obstructing collaterals
+818	J:Phlegm-heat obstructing lung
+819	J:Phlegm-heat obstructing the collaterals
+820	J:Phlegm-heat obstructing the esophagus
+821	J:Phlegm-heat obstructing the lung
+822	J:Phlegm-heat obstructing the middle
+823	J:Phlegm-heat obstructing the orifices
+824	J:Phlegm-heat stirring wind
+825	J:Phlegm-stasis blocking collaterals
+826	J:Phlegm-stasis obstructing collaterals
+827	J:Phlegm-toxin accumulation
+828	J:Phlegm-toxin and blood stasis congealing in bone
+829	J:Phlegm-turbidity
+830	J:Phlegm-turbidity accumulating and binding
+831	J:Phlegm-turbidity accumulation
+832	J:Phlegm-turbidity and blood stasis
+833	J:Phlegm-turbidity and blood stasis mutually binding
+834	J:Phlegm-turbidity and blood stasis obstructing collaterals
+835	J:Phlegm-turbidity and toxin accumulation
+836	J:Phlegm-turbidity binding in the lung
+837	J:Phlegm-turbidity blocking the collaterals
+838	J:Phlegm-turbidity blocking vessels
+839	J:Phlegm-turbidity clouding the clear orifices
+840	J:Phlegm-turbidity clouding the heart orifices
+841	J:Phlegm-turbidity clouding the mind
+842	J:Phlegm-turbidity clouding the orifices
+843	J:Phlegm-turbidity congealing and binding
+844	J:Phlegm-turbidity disturbing the clear orifices
+845	J:Phlegm-turbidity disturbing the heart
+846	J:Phlegm-turbidity intermingling with stasis
+847	J:Phlegm-turbidity obstructing collaterals
+848	J:Phlegm-turbidity obstructing lung
+849	J:Phlegm-turbidity obstructing orifices
+850	J:Phlegm-turbidity obstructing the chest
+851	J:Phlegm-turbidity obstructing the collaterals
+852	J:Phlegm-turbidity obstructing the heart
+853	J:Phlegm-turbidity obstructing the heart vessels
+854	J:Phlegm-turbidity obstructing the interior
+855	J:Phlegm-turbidity obstructing the lung
+856	J:Phlegm-turbidity obstructing the orifices
+857	J:Phlegm-turbidity obstructing vessels
+858	J:Qi and blood chaos
+859	J:Qi and blood chaotic movement
+860	J:Qi and blood consumption
+861	J:Qi and blood deficiency
+862	J:Qi and blood deficiency failing to nourish sinews
+863	J:Qi and blood deficiency failing to nourish the brain
+864	J:Qi and blood deficiency failing to nourish the fetus
+865	J:Qi and blood deficiency with phlegm obstruction
+866	J:Qi and blood deficiency with phlegm-damp accumulation
+867	J:Qi and blood deficiency with toxin retention
+868	J:Qi and blood depletion
+869	J:Qi and blood depletion failing to moisten
+870	J:Qi and blood depletion failing to nourish skin and vessels
+871	J:Qi and blood depletion failing to nourish the eyes
+872	J:Qi and blood depletion leading to collapse
+873	J:Qi and blood disharmony
+874	J:Qi and blood insufficiency
+875	J:Qi and blood insufficiency failing to nourish the eyes
+876	J:Qi and blood insufficiency failing to nourish the gums and bone
+877	J:Qi and blood stagnating
+878	J:Qi and blood stagnation
+879	J:Qi and blood stagnation in the head
+880	J:Qi and blood stasis
+881	J:Qi and blood stasis blocking the meridians
+882	J:Qi and blood stasis obstructing the hair orifices
+883	J:Qi and nutrient phases affected
+884	J:Qi and yin deficiency
+885	J:Qi and yin deficiency of lung
+886	J:Qi and yin deficiency of the lung
+887	J:Qi and yin deficiency with blood stasis
+888	J:Qi and yin deficiency with dryness-heat
+889	J:Qi and yin deficiency with lingering pathogen
+890	J:Qi and yin depletion
+891	J:Qi and yin depletion with collapse of yang
+892	J:Qi and ying/nutrient aspect involvement
+893	J:Qi and ying/nutrient phases affected
+894	J:Qi deficiency
+895	J:Qi deficiency and blood stasis
+896	J:Qi deficiency and toxic heat
+897	J:Qi deficiency failing to contain blood
+898	J:Qi deficiency failing to control blood
+899	J:Qi deficiency failing to move blood
+900	J:Qi deficiency of heart and spleen
+901	J:Qi deficiency with blood stasis
+902	J:Qi failing to govern respiration
+903	J:Qi stagnation
+904	J:Qi stagnation and blood stasis forming masses
+905	J:Qi stagnation and blood stasis obstructing collaterals
+906	J:Qi stagnation and blood stasis obstructing the diaphragm
+907	J:Qi stagnation and phlegm accumulation
+908	J:Qi stagnation and phlegm coagulation
+909	J:Qi stagnation and phlegm obstruction
+910	J:Qi stagnation leading to blood stasis
+911	J:Qi stagnation transforming into fire
+912	J:Qi stagnation with blood stasis
+913	J:Qi transformation dysfunction of the bladder
+914	J:Qi transformation failing
+915	J:Qi-blood insufficiency
+916	J:Rebellious stomach qi
+917	J:Sha qi or pestilential qi invading the shaoyang
+918	J:Sinew and vessel malnourishment
+919	J:Sinews and vessels malnourished
+920	J:Spirit and essence exhaustion
+921	J:Spirit not anchored
+922	J:Spirit qi collapse
+923	J:Spleen and Kidney qi deficiency
+924	J:Spleen and Kidney yang deficiency
+925	J:Spleen and Stomach qi deficiency
+926	J:Spleen and kidney deficiency
+927	J:Spleen and kidney qi deficiency
+928	J:Spleen and kidney yang deficiency
+929	J:Spleen and stomach dysfunction
+930	J:Spleen and stomach qi deficiency
+931	J:Spleen deficiency failing to transform dampness
+932	J:Spleen deficiency generating dampness
+933	J:Spleen deficiency with dampness
+934	J:Spleen deficiency with dampness accumulation
+935	J:Spleen deficiency with dampness retention
+936	J:Spleen deficiency with phlegm accumulation
+937	J:Spleen deficiency with phlegm-turbidity
+938	J:Spleen deficiency with stirring of wind
+939	J:Spleen qi and blood deficiency
+940	J:Spleen qi deficiency
+941	J:Spleen qi deficiency failing to govern
+942	J:Spleen qi deficiency failing to nourish bone
+943	J:Spleen qi deficiency failing to nourish bones
+944	J:Spleen qi deficiency failing to nourish muscles and bones
+945	J:Spleen qi deficiency failing to nourish the limbs
+946	J:Spleen qi deficiency failing to transform
+947	J:Spleen qi deficiency failing to transform and transport
+948	J:Spleen qi deficiency failing to transport
+949	J:Spleen qi deficiency with clear yang failing to rise
+950	J:Spleen qi deficiency with dampness
+951	J:Spleen qi deficiency with dampness accumulation
+952	J:Spleen qi deficiency with dampness encumbering
+953	J:Spleen qi deficiency with dampness obstructing the nasal orifice
+954	J:Spleen qi deficiency with dampness retention
+955	J:Spleen qi deficiency with dampness-turbidity
+956	J:Spleen qi deficiency with phlegm coagulation
+957	J:Spleen qi deficiency with phlegm turbidity
+958	J:Spleen qi deficiency with phlegm-dampness
+959	J:Spleen qi deficiency with phlegm-turbidity
+960	J:Spleen qi deficiency with phlegm-turbidity clouding the mind
+961	J:Spleen qi deficiency with phlegm-turbidity clouding the orifices
+962	J:Spleen qi deficiency with phlegm-turbidity obstructing the orifices
+963	J:Spleen qi failing to govern
+964	J:Spleen qi weakness
+965	J:Spleen yang deficiency failing to transform water
+966	J:Spleen yang deficiency failing to transport
+967	J:Spleen yang deficiency with dampness
+968	J:Spleen yang deficiency with dampness retention
+969	J:Spleen yang deficiency with water-dampness retention
+970	J:Spleen-Kidney yang deficiency
+971	J:Spleen-kidney qi deficiency
+972	J:Spleen-kidney yang deficiency
+973	J:Spleen-kidney yang deficiency with water retention
+974	J:Spleen-stomach qi deficiency
+975	J:Spleen-stomach qi deficiency failing to nourish limbs
+976	J:Spleen-stomach qi deficiency failing to nourish muscles
+977	J:Spleen-stomach qi deficiency failing to nourish the limbs
+978	J:Spleen-stomach weakness
+979	J:Spleen-stomach weakness failing to transform and generate blood
+980	J:Stomach fire blazing
+981	J:Stomach fire flaming upward
+982	J:Stomach heat
+983	J:Stomach heat accumulation
+984	J:Stomach heat blazing
+985	J:Stomach heat exuberance
+986	J:Stomach heat with qi counterflow
+987	J:Stomach heat with yin damage
+988	J:Stomach heat with yin depletion
+989	J:Stomach qi deficiency
+990	J:Stomach qi failing to descend
+991	J:Stomach qi rebellion
+992	J:Stomach yin deficiency
+993	J:Stone obstruction in the urinary tract
+994	J:Summer-heat and dampness invading the exterior
+995	J:Summerheat-dampness obstructing the clear orifices
+996	J:Summerheat-heat invading the exterior
+997	J:Summerheat-warmth invading the exterior
+998	J:Toxic heat
+999	J:Toxic heat accumulating
+1000	J:Toxic heat accumulating and forming masses
+1001	J:Toxic heat accumulating in bone
+1002	J:Toxic heat accumulating in the blood
+1003	J:Toxic heat accumulating in the interior
+1004	J:Toxic heat accumulating in the marrow
+1005	J:Toxic heat accumulating in the nutritive level
+1006	J:Toxic heat accumulating in the skin
+1007	J:Toxic heat accumulating internally
+1008	J:Toxic heat and deficiency of vital qi
+1009	J:Toxic heat and phlegm stasis
+1010	J:Toxic heat attacking the blood
+1011	J:Toxic heat binding
+1012	J:Toxic heat binding in the skin
+1013	J:Toxic heat binding in the throat
+1014	J:Toxic heat binding the collaterals
+1015	J:Toxic heat binding the skin
+1016	J:Toxic heat congealing
+1017	J:Toxic heat consuming yin
+1018	J:Toxic heat damaging blood
+1019	J:Toxic heat damaging marrow
+1020	J:Toxic heat damaging the marrow
+1021	J:Toxic heat damaging vessels
+1022	J:Toxic heat damaging yin and blood
+1023	J:Toxic heat in the marrow
+1024	J:Toxic heat invading the pericardium
+1025	J:Toxic heat obstructing interior
+1026	J:Toxic pathogen invading collaterals
+1027	J:Toxic pathogen invading the Liver
+1028	J:Toxic pathogen invading the body
+1029	J:Toxic pathogen invading the interior
+1030	J:Toxic pathogen invading the liver
+1031	J:Toxic pathogen invading the liver and gallbladder
+1032	J:Toxic pathogens damaging the heart
+1033	J:Toxic pathogens invading the interior
+1034	J:Toxic-heat accumulating in the skin
+1035	J:Toxin accumulation
+1036	J:Toxin accumulation and qi-blood depletion
+1037	J:Toxin accumulation in the collaterals
+1038	J:Toxin accumulation with Zheng qi deficiency
+1039	J:Toxin accumulation with yin deficiency
+1040	J:Toxin and stasis accumulating
+1041	J:Toxin attacking the pericardium
+1042	J:Toxin binding and collateral obstruction
+1043	J:Toxin binding and stagnation
+1044	J:Toxin binding forming masses
+1045	J:Toxin binding in the collaterals
+1046	J:Toxin damaging lung collaterals
+1047	J:Toxin damaging the intestinal collaterals
+1048	J:Toxin invading the body
+1049	J:Toxin invading the collaterals
+1050	J:Toxin invading the interior
+1051	J:Toxin-heat accumulating in the nutrient and blood levels
+1052	J:Toxin-heat binding
+1053	J:Toxin-heat obstructing the collaterals
+1054	J:Turbid dampness obstructing the collaterals
+1055	J:Turbid dampness transforming into heat
+1056	J:Turbid phlegm clouding the clear orifices
+1057	J:Turbid phlegm obstructing the orifices
+1058	J:Turbid toxin harassing the interior
+1059	J:Turbid toxin internal accumulation
+1060	J:Turbid toxin internally harassing
+1061	J:Turbid toxins obstructing the middle
+1062	J:Vessel obstruction
+1063	J:Vital qi deficiency
+1064	J:Vital qi deficiency with lingering toxins
+1065	J:Vital qi deficiency with pathogenic excess
+1066	J:Vital qi deficiency with pathogenic factors retained
+1067	J:Water dampness retention
+1068	J:Water qi attacking the heart
+1069	J:Water qi harassing the heart
+1070	J:Water retention
+1071	J:Water retention and qi stagnation
+1072	J:Water-dampness diffusing to the skin
+1073	J:Water-dampness overflowing the exterior
+1074	J:Water-dampness retention
+1075	J:Wind stirring due to blood deficiency
+1076	J:Wind stirring due to yin deficiency
+1077	J:Wind stirring internally
+1078	J:Wind-cold invading the exterior
+1079	J:Wind-cold invading the lung
+1080	J:Wind-cold invading the nose
+1081	J:Wind-cold or wind-heat invading the exterior
+1082	J:Wind-cold-damp obstructing collaterals
+1083	J:Wind-cold-dampness invading the joints
+1084	J:Wind-cold-dampness obstructing collaterals
+1085	J:Wind-cold-dampness obstructing the collaterals
+1086	J:Wind-damp invading the skin
+1087	J:Wind-damp-heat invading the joints
+1088	J:Wind-damp-heat obstructing the collaterals
+1089	J:Wind-fire stirring internally
+1090	J:Wind-heat attacking the exterior
+1091	J:Wind-heat in the exterior
+1092	J:Wind-heat invading the exterior
+1093	J:Wind-heat invading the eye
+1094	J:Wind-heat invading the facial collaterals
+1095	J:Wind-heat invading the lung
+1096	J:Wind-heat stirring in the blood
+1097	J:Wind-heat stirring internal wind
+1098	J:Wind-heat stirring internally
+1099	J:Wind-phlegm disturbing the upper body
+1100	J:Wind-phlegm obstructing collaterals
+1101	J:Wind-phlegm obstructing the collaterals
+1102	J:Wind-phlegm stirring internally
+1103	J:Wind-water invading the lung
+1104	J:Worm toxins accumulating in the interior
+1105	J:Yang collapse
+1106	J:Yang deficiency failing to transform fluids
+1107	J:Yang deficiency failing to transform water
+1108	J:Yang deficiency of Spleen and Kidney
+1109	J:Yang deficiency of heart and kidney
+1110	J:Yang deficiency of heart and kidney with water retention
+1111	J:Yang deficiency of spleen and kidney
+1112	J:Yang deficiency with cold coagulation
+1113	J:Yang deficiency with phlegm-turbidity obstructing the collaterals
+1114	J:Yang deficiency with water retention
+1115	J:Yang deficiency with water-fluid retention
+1116	J:Yang qi collapse
+1117	J:Yang qi collapsing
+1118	J:Yang qi deficiency
+1119	J:Yang qi deficiency failing to warm and circulate
+1120	J:Yang qi deficiency of the heart
+1121	J:Yang qi deficiency with cold coagulation
+1122	J:Yang qi deficiency with failure to warm the body
+1123	J:Yang qi deficiency with water dampness flooding upward
+1124	J:Yang qi deficiency with water dampness retention
+1125	J:Yang qi deficiency with water retention
+1126	J:Yang qi deficiency with wind-cold-dampness obstructing collaterals
+1127	J:Yang qi depletion
+1128	J:Yang qi exhaustion
+1129	J:Yang qi sudden collapse
+1130	J:Yin and yang collapse
+1131	J:Yin collapse
+1132	J:Yin collapse and yang exhaustion
+1133	J:Yin deficiency affecting kidney
+1134	J:Yin deficiency and toxic heat
+1135	J:Yin deficiency of liver and kidney
+1136	J:Yin deficiency of lung
+1137	J:Yin deficiency with blazing fire
+1138	J:Yin deficiency with blood heat
+1139	J:Yin deficiency with blood stasis
+1140	J:Yin deficiency with dampness
+1141	J:Yin deficiency with dry heat
+1142	J:Yin deficiency with dry-heat
+1143	J:Yin deficiency with dryness
+1144	J:Yin deficiency with dryness-heat
+1145	J:Yin deficiency with empty fire
+1146	J:Yin deficiency with empty-fire
+1147	J:Yin deficiency with empty-fire stirring blood
+1148	J:Yin deficiency with excess heat
+1149	J:Yin deficiency with excessive fire
+1150	J:Yin deficiency with excessive heat
+1151	J:Yin deficiency with exuberant fire
+1152	J:Yin deficiency with fire
+1153	J:Yin deficiency with fire flaring
+1154	J:Yin deficiency with fire hyperactivity
+1155	J:Yin deficiency with fluid depletion
+1156	J:Yin deficiency with heat
+1157	J:Yin deficiency with heat effulgence
+1158	J:Yin deficiency with heat effusion
+1159	J:Yin deficiency with hyperactive yang
+1160	J:Yin deficiency with hyperactivity of fire
+1161	J:Yin deficiency with internal heat
+1162	J:Yin deficiency with lingering heat
+1163	J:Yin deficiency with lingering toxin
+1164	J:Yin deficiency with residual toxin
+1165	J:Yin deficiency with stirring wind
+1166	J:Yin deficiency with toxic heat
+1167	J:Yin deficiency with yang hyperactivity
+1168	J:Yin depletion
+1169	J:Yin depletion with collapse of yang
+1170	J:Yin depletion with yang exhaustion
+1171	J:Yin fluid depletion
+1172	J:Yin-blood depletion
+1173	J:Yin-cold congealing and binding
+1174	J:Yin-fluid exhaustion
+1175	J:Yin-yang imbalance
+1176	J:Zangfu dysfunction
+1177	J:Zangfu qi dysfunction
+1178	J:Zangfu qi stagnation
+1179	J:Zheng qi deficiency
+1180	Z:Bladder
+1181	Z:Esophagus
+1182	Z:Gallbladder
+1183	Z:Large Intestine
+1184	Z:Pericardium
