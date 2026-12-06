@@ -46,6 +46,7 @@ class HGHDA(herbRecommender):
                 'herb sim shape %s != (%d, %d)' % (self.sim_matrix.shape, self.num_herbs, self.num_herbs)
             print('Loaded herb similarity %s from %s' % (self.sim_matrix.shape, path))
         self.use_attrch = False
+        self.use_att = False
         self.attrch_file = 'herb_attr_incidence.txt'
         if self.config.contains('herb.attrchannel.setup'):
             opt = OptionConf(self.config['herb.attrchannel.setup'])
@@ -57,7 +58,8 @@ class HGHDA(herbRecommender):
             self.attr_incidence = np.loadtxt(path, dtype=np.float32)
             assert self.attr_incidence.shape[0] == self.num_herbs, \
                 'attr incidence rows %d != num_herbs %d' % (self.attr_incidence.shape[0], self.num_herbs)
-            print('Loaded attribute incidence %s from %s' % (self.attr_incidence.shape, path))
+            self.use_att = opt.contains('-att')
+            print('Loaded attribute incidence %s from %s (attention: %s)' % (self.attr_incidence.shape, path, self.use_att))
         self.use_disch = False
         self.disch_file = 'disease_attr_incidence.txt'
         if self.config.contains('disease.attrchannel.setup'):
@@ -310,6 +312,11 @@ class HGHDA(herbRecommender):
             self.weights['attr_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                        name='attr_ch_proj')
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
+            if self.use_att:
+                self.weights['att_q'] = tf.Variable(initializer([self.emb_size, self.emb_size]), name='att_q')
+                self.weights['att_k'] = tf.Variable(initializer([self.emb_size, self.emb_size]), name='att_k')
+                self.weights['att_v'] = tf.Variable(initializer([self.emb_size, self.emb_size]), name='att_v')
+                self.attr_incidence_const = tf.constant(self.attr_incidence, dtype=tf.float32)
         if self.use_disch:
             D_inc = self.dis_incidence
             deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
@@ -366,7 +373,17 @@ class HGHDA(herbRecommender):
             if self.use_sim:
                 new_hc_edge = new_hc_edge + self.sim_alpha * tf.matmul(self.sim_matrix_const, new_hc_edge)
             if self.use_attrch:
-                new_attr_edge = tf.matmul(self.dense_A_e, attr_node_emb, a_is_sparse=True)
+                if self.use_att:
+                    q = tf.matmul(new_hc_edge, self.weights['att_q'])
+                    k = tf.matmul(attr_node_emb, self.weights['att_k'])
+                    att_scores = tf.matmul(q, k, transpose_b=True) * 0.125
+                    att_scores = att_scores * self.attr_incidence_const \
+                        + (self.attr_incidence_const - 1.0) * 1e9
+                    self.attn_alpha = tf.nn.softmax(att_scores, axis=1)
+                    new_attr_edge = tf.matmul(self.attn_alpha,
+                                              tf.matmul(attr_node_emb, self.weights['att_v']))
+                else:
+                    new_attr_edge = tf.matmul(self.dense_A_e, attr_node_emb, a_is_sparse=True)
                 new_attr_node = tf.matmul(self.dense_A_n, new_attr_edge, a_is_sparse=True)
                 attr_node_emb = tf.nn.leaky_relu(tf.matmul(new_attr_node, self.weights['attr_ch_proj'])) + attr_node_emb
                 attr_node_emb = tf.math.l2_normalize(attr_node_emb, axis=1)
@@ -458,6 +475,11 @@ class HGHDA(herbRecommender):
                                 feed_dict={self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx,self.isTraining:1})
                 print('training:', epoch + 1, 'batch', n, 'loss:', l)
         self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
+        if self.use_att:
+            attn = self.sess.run(self.attn_alpha)
+            attnTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
+            np.savetxt('./results/herb_attribute_attention'+attnTime+'.txt', attn)
+            print('saved attribute attention %s' % (attn.shape,))
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)

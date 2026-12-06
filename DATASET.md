@@ -177,6 +177,13 @@ for all six fields. LLM-completed content is model prior knowledge, used
 only as auxiliary features/similarity priors, never as labels. Used by
 `HGHDA_cold_llm.conf` / `HGHDA_cold_llmsim.conf`.
 
+`herb_attr_incidence.txt` (568 × 207): herb↔attribute incidence for the
+attribute hypergraph channel — the four categorical fields (Property /
+Meridian / Medicinal part / Toxicity) parsed from the LLM-completed text by
+`tools/build_herb_attr_incidence.py` (mean 7.2 labels/herb, 1 empty herb).
+Used by `HGHDA_cold_attrch.conf` / `HGHDA_cold_both.conf` /
+`HGHDA_cold_attratt.conf` (attention variant).
+
 ### Disease-side attribute data (three generations)
 
 Disease index order = `P_D.txt` column-1 first appearance (1329 diseases).
