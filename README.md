@@ -186,6 +186,28 @@ Eˡ ← Eˡ + β · new_attr_edge          # 结构来自"共享属性"，无相
 
 zero-shot LLM 直预测基线：全量 62,994 测试对 AUROC **0.5583**（80.3% 对打 0 分）——模型 0.7472 的增益为图结构与属性对齐的真实贡献；LLM pair 分数以 `logit += w·s` 融合后三次均值 0.7471，与双通道无差异（learned w≈1.03，保留但不放大），证明 LLM 知识的有效载体是结构化属性而非关联记忆。
 
+### 🏆 最终模型与基线（复现指南）
+
+**最优模型 = 药属性节点超图通道 + 疾病中医病机通道**（`HGHDA_cold_both.conf`）：
+
+```bash
+cd src && python main.py ./HGHDA_cold_both.conf
+```
+
+- 结构：HGHDA 基座 + `herb.attrchannel.setup`（568×207 药性标签）+ `disease.attrchannel.setup`（1329×1185 中医病名/病机/脏腑标签，由 `build_disease_incidence_tcm.py` 生成）
+- 成绩（negseed 43，5 折冷启动）：**AUROC 0.7481 ± 0.002（n=4：0.7464/0.7459/0.7492/0.7509）**，AUPRC 0.7089
+
+**基线对照**：
+
+| 基线 | AUROC | 说明 |
+|---|---|---|
+| HGHDA 原版（无属性） | 0.7263 ± 0.005（n=6） | `HGHDA_cold.conf`，同折同负样本 |
+| zero-shot LLM v1（"治不治"口径） | 0.5583（全量 62,994 对） | `tools/llm_zeroshot_baseline.py` |
+| **zero-shot LLM v2（HERB 关联定义口径）** | **0.5746**（5000 对配对评估） | `PROMPT_VERSION=v2`，对齐 HERB 证据+靶点富集+传统用途的宽口径，见下方说明 |
+| **最优模型 vs 最强基线** | **+0.022 / +0.17** | vs HGHDA / vs LLM v2 |
+
+zero-shot v2 prompt 与 HERB 2.0 的关联判定逐条对齐（文献/临床/实验证据、成分-疾病靶点富集、传统用途；明确不要求治疗效应），v1→v2 提升 +0.019 但 80% 零分率不变——LLM 的瓶颈是记忆覆盖而非提问方式。
+
 结论：文本注入稳定优于基线（AUPRC +0.019，两次运行差 <0.002）；相似度
 通道依赖向量可区分性——纯属性文本相似度分布过平且 110 味无属性药孤立，
 通道跌破基线；含名字向量建图效果最好但引入分类学相似。LLM（DeepSeek）
