@@ -88,19 +88,6 @@ class HGHDA(herbRecommender):
             assert self.shared_d.shape[0] == self.num_diseases, 'shared disease rows %d != %d' % (self.shared_d.shape[0], self.num_diseases)
             assert self.shared_h.shape[1] == self.shared_d.shape[1], 'shared vocab mismatch'
             print('Loaded shared space herb %s disease %s' % (self.shared_h.shape, self.shared_d.shape))
-        self.use_llmsc = False
-        self.llmsc_file = 'llm_score_matrix.txt'
-        if self.config.contains('llm.score.setup'):
-            opt = OptionConf(self.config['llm.score.setup'])
-            self.use_llmsc = opt.isMainOn()
-            if opt.contains('-file'):
-                self.llmsc_file = opt['-file']
-        if self.use_llmsc:
-            path = os.path.join(dataDir(self.config), self.llmsc_file)
-            self.llm_matrix = np.loadtxt(path, dtype=np.float32)
-            assert self.llm_matrix.shape == (self.num_herbs, self.num_diseases), \
-                'llm score matrix %s != (%d, %d)' % (self.llm_matrix.shape, self.num_herbs, self.num_diseases)
-            print('Loaded LLM pair-score matrix %s from %s' % (self.llm_matrix.shape, path))
 
     def buildAdjacencyMatrix(self):
         row, col, entries = [], [], []
@@ -350,9 +337,6 @@ class HGHDA(herbRecommender):
                                                       name='shared_proj')
             self.shared_beta_h = tf.Variable(1.0, dtype=tf.float32, name='shared_beta_h')
             self.shared_beta_d = tf.Variable(1.0, dtype=tf.float32, name='shared_beta_d')
-        if self.use_llmsc:
-            self.llm_mat_const = tf.constant(self.llm_matrix, dtype=tf.float32)
-            self.llm_w = tf.Variable(1.0, dtype=tf.float32, name='llm_w')
 
         def self_gating(em,channel):
             return tf.multiply(em,tf.nn.sigmoid(tf.matmul(em,self.weights['gating%d' % channel])+self.weights['gating_bias%d' %channel]))
@@ -441,9 +425,6 @@ class HGHDA(herbRecommender):
 
         self.u_embedding = tf.nn.embedding_lookup(self.final_hcedge, self.u_idx)
         self.v_embedding = tf.nn.embedding_lookup(self.final_pdedge, self.v_idx)
-        if self.use_llmsc:
-            self.llm_pair_score = tf.gather_nd(self.llm_mat_const,
-                                               tf.stack([self.u_idx, self.v_idx], axis=1))
         #self.v_embedding = self.final_pdedge
 
     def trainModel(self):
@@ -454,8 +435,6 @@ class HGHDA(herbRecommender):
 
 	#jiaochashang
         logits=tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1)
-        if self.use_llmsc:
-            logits = logits + self.llm_w * self.llm_pair_score
         #print("loss compute")
         #print(logits)
         #print(self.neg_disease_embedding)
@@ -479,9 +458,6 @@ class HGHDA(herbRecommender):
                                 feed_dict={self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx,self.isTraining:1})
                 print('training:', epoch + 1, 'batch', n, 'loss:', l)
         self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
-        if self.use_llmsc:
-            self.llm_w_val = float(self.sess.run(self.llm_w))
-            print('learned llm_w: %.4f' % self.llm_w_val)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)
@@ -491,7 +467,4 @@ class HGHDA(herbRecommender):
         print('Session closed and graph reset for fold %s' % self.foldInfo)
     def predictForRanking(self):
         print('hghdapredict----------------------------------------------------------------------------')
-        scores = self.u.dot(self.i.transpose())
-        if self.use_llmsc:
-            scores = scores + self.llm_w_val * self.llm_matrix
-        return scores
+        return self.u.dot(self.i.transpose())
