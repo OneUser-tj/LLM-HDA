@@ -26,16 +26,32 @@ from sklearn.metrics import roc_auc_score, average_precision_score
 
 DATASET = 'src/dataset-evidence'
 CV_DIR = 'results/cv'
-CACHE = os.path.join(DATASET, 'llm_zeroshot_cache.json')
 
 BASE_URL = os.environ.get('LLM_BASE_URL', 'https://api.deepseek.com/v1')
 MODEL = os.environ.get('LLM_MODEL', 'deepseek-chat')
 KEY = os.environ.get('LLM_API_KEY', '')
 PER_FOLD = int(os.environ.get('SAMPLE_PER_FOLD', '1000'))
 
-PROMPT = """In traditional Chinese medicine, is the herb "{herb}" used to treat or alleviate "{disease}"?
+PROMPT_V1 = """In traditional Chinese medicine, is the herb "{herb}" used to treat or alleviate "{disease}"?
 Rate the strength of this association from 0 to 10 (0 = no known relation, 5 = possible/indirect, 10 = well-established clinical use).
 Output ONLY the integer."""
+
+# v2: mirrors HERB 2.0's H-D association definition — evidence-based records
+# (literature/clinical/experimental) OR statistical target-enrichment
+# (ingredient targets vs disease targets, Fisher FDR<0.01), direction-agnostic.
+PROMPT_V2 = """Evaluate the association between the traditional Chinese medicine herb "{herb}" and the disease "{disease}".
+An association EXISTS if any of the following holds:
+1. Literature, clinical trials, or experiments link this herb (or its ingredients) to this disease;
+2. The herb's active ingredients act on targets or pathways related to this disease (target overlap/enrichment);
+3. The herb is traditionally or clinically used for this disease in any way.
+Note: association does NOT require proven treatment effect — any documented or mechanistic link counts.
+Rate the strength of the association from 0 to 10 (0 = no known association, 5 = weak/indirect, 10 = strong documented association).
+Output ONLY the integer."""
+
+PROMPT_VERSION = os.environ.get('PROMPT_VERSION', 'v1')
+PROMPT = PROMPT_V2 if PROMPT_VERSION == 'v2' else PROMPT_V1
+_SUFFIX = '' if PROMPT_VERSION == 'v1' else '_' + PROMPT_VERSION
+CACHE = os.path.join(DATASET, 'llm_zeroshot_cache%s.json' % _SUFFIX)
 
 
 def call_llm(prompt, retries=3):
@@ -140,7 +156,7 @@ def main():
     print('=== POOLED: n=%d AUROC=%.4f AUPRC=%.4f ==='
           % (len(all_y), roc_auc_score(all_y, all_s), average_precision_score(all_y, all_s)))
     print('score distribution:', np.bincount([int(x * 10) for x in all_s], minlength=11).tolist())
-    out_pred = os.path.join(DATASET, 'llm_zeroshot_predictions.tsv')
+    out_pred = os.path.join(DATASET, 'llm_zeroshot_predictions%s.tsv' % _SUFFIX)
     with open(out_pred, 'w', encoding='utf-8', newline='') as f:
         f.write('herb\tdisease\tlabel\tllm_score\n')
         for h, d, lb, sc in pred_rows:
