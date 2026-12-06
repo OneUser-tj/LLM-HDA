@@ -562,6 +562,11 @@ class HGHDA(herbRecommender):
             if self.use_disch:
                 gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last))), 4)
             print('gate means (higher = keep main channel):', gm)
+            gateTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
+            if self.use_attrch:
+                np.savetxt('./results/gate_herb'+gateTime+'.txt', self.sess.run(self.gate_h_last))
+            if self.use_disch:
+                np.savetxt('./results/gate_disease'+gateTime+'.txt', self.sess.run(self.gate_d_last))
         if self.use_typegate:
             tb = {}
             if self.use_attrch:
