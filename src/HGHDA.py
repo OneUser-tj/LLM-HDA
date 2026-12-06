@@ -71,6 +71,12 @@ class HGHDA(herbRecommender):
             assert self.dis_incidence.shape[0] == self.num_diseases, \
                 'disease incidence rows %d != num_diseases %d' % (self.dis_incidence.shape[0], self.num_diseases)
             print('Loaded disease incidence %s from %s' % (self.dis_incidence.shape, path))
+        self.use_gate = False
+        if self.config.contains('gate.fusion.setup'):
+            self.use_gate = OptionConf(self.config['gate.fusion.setup']).isMainOn()
+        if self.use_gate and not (self.use_attrch or self.use_disch):
+            print('gate.fusion.setup requires attrchannel on at least one side; disabled')
+            self.use_gate = False
         self.use_shared = False
         self.shared_hfile = 'herb_shared_incidence.txt'
         self.shared_dfile = 'disease_shared_incidence.txt'
@@ -325,6 +331,18 @@ class HGHDA(herbRecommender):
             self.weights['dis_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                       name='dis_ch_proj')
             self.dis_beta = tf.Variable(1.0, dtype=tf.float32, name='dis_beta')
+        if self.use_gate:
+            for i in range(self.n_layer):
+                if self.use_attrch:
+                    self.weights['gate_h_%d' % (i + 1)] = tf.Variable(
+                        initializer([2 * self.emb_size, self.emb_size]), name='gate_h_%d' % (i + 1))
+                    self.weights['gate_h_b_%d' % (i + 1)] = tf.Variable(
+                        np.full([1, self.emb_size], 2.0, dtype=np.float32), name='gate_h_b_%d' % (i + 1))
+                if self.use_disch:
+                    self.weights['gate_d_%d' % (i + 1)] = tf.Variable(
+                        initializer([2 * self.emb_size, self.emb_size]), name='gate_d_%d' % (i + 1))
+                    self.weights['gate_d_b_%d' % (i + 1)] = tf.Variable(
+                        np.full([1, self.emb_size], 2.0, dtype=np.float32), name='gate_d_b_%d' % (i + 1))
         if self.use_shared:
             Hs, Ds = self.shared_h, self.shared_d
             h_deg = np.maximum(Hs.sum(axis=1, keepdims=True), 1e-8)
@@ -374,7 +392,13 @@ class HGHDA(herbRecommender):
                 new_attr_node = tf.matmul(self.dense_A_n, new_attr_edge, a_is_sparse=True)
                 attr_node_emb = tf.nn.leaky_relu(tf.matmul(new_attr_node, self.weights['attr_ch_proj'])) + attr_node_emb
                 attr_node_emb = tf.math.l2_normalize(attr_node_emb, axis=1)
-                new_hc_edge = new_hc_edge + self.attr_beta * new_attr_edge
+                if self.use_gate:
+                    g_h = tf.nn.sigmoid(tf.matmul(tf.concat([new_hc_edge, new_attr_edge], axis=1),
+                                                  self.weights['gate_h_%d' % (i + 1)]) + self.weights['gate_h_b_%d' % (i + 1)])
+                    self.gate_h_last = g_h
+                    new_hc_edge = g_h * new_hc_edge + (1.0 - g_h) * new_attr_edge
+                else:
+                    new_hc_edge = new_hc_edge + self.attr_beta * new_attr_edge
             new_pd_edge=tf.matmul(dense_P_e,protein_embeddings,a_is_sparse = True)
             new_protein_embeddings = tf.matmul(dense_P_n,new_pd_edge,a_is_sparse = True)
             if self.use_disch:
@@ -382,7 +406,13 @@ class HGHDA(herbRecommender):
                 new_dis_node = tf.matmul(self.dense_D_n, new_dis_edge, a_is_sparse=True)
                 dis_node_emb = tf.nn.leaky_relu(tf.matmul(new_dis_node, self.weights['dis_ch_proj'])) + dis_node_emb
                 dis_node_emb = tf.math.l2_normalize(dis_node_emb, axis=1)
-                new_pd_edge = new_pd_edge + self.dis_beta * new_dis_edge
+                if self.use_gate:
+                    g_d = tf.nn.sigmoid(tf.matmul(tf.concat([new_pd_edge, new_dis_edge], axis=1),
+                                                  self.weights['gate_d_%d' % (i + 1)]) + self.weights['gate_d_b_%d' % (i + 1)])
+                    self.gate_d_last = g_d
+                    new_pd_edge = g_d * new_pd_edge + (1.0 - g_d) * new_dis_edge
+                else:
+                    new_pd_edge = new_pd_edge + self.dis_beta * new_dis_edge
             if self.use_shared:
                 new_h_agg = tf.matmul(self.dense_Hs_e, shared_emb, a_is_sparse=True)
                 new_d_agg = tf.matmul(self.dense_Ds_e, shared_emb, a_is_sparse=True)
@@ -490,6 +520,13 @@ class HGHDA(herbRecommender):
             self.weight = self.sess.run(self.weights, feed_dict={self.isTraining:0})
         else:
             self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
+        if self.use_gate:
+            gm = {}
+            if self.use_attrch:
+                gm['herb_keep_HC'] = round(float(np.mean(self.sess.run(self.gate_h_last))), 4)
+            if self.use_disch:
+                gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last))), 4)
+            print('gate means (higher = keep main channel):', gm)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)
