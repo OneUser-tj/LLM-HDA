@@ -77,12 +77,6 @@ class HGHDA(herbRecommender):
         if self.use_gate and not (self.use_attrch or self.use_disch):
             print('gate.fusion.setup requires attrchannel on at least one side; disabled')
             self.use_gate = False
-        self.use_type = False
-        if self.config.contains('type.aware.setup'):
-            self.use_type = OptionConf(self.config['type.aware.setup']).isMainOn()
-        if self.use_type and not (self.use_attrch or self.use_disch):
-            print('type.aware.setup requires attrchannel on at least one side; disabled')
-            self.use_type = False
         self.use_shared = False
         self.shared_hfile = 'herb_shared_incidence.txt'
         self.shared_dfile = 'disease_shared_incidence.txt'
@@ -349,38 +343,6 @@ class HGHDA(herbRecommender):
                         initializer([2 * self.emb_size, self.emb_size]), name='gate_d_%d' % (i + 1))
                     self.weights['gate_d_b_%d' % (i + 1)] = tf.Variable(
                         np.full([1, self.emb_size], 2.0, dtype=np.float32), name='gate_d_b_%d' % (i + 1))
-        if self.use_type:
-            def _load_type_groups(vocab_name):
-                groups = {}
-                vp = os.path.join(dataDir(self.config), vocab_name)
-                with open(vp, encoding='utf-8') as f:
-                    for line in f:
-                        parts = line.rstrip('\n').split('\t')
-                        if len(parts) >= 2:
-                            groups.setdefault(parts[1].split(':')[0], []).append(int(parts[0]))
-                return groups
-            def _build_type_mats(incidence, groups, tag):
-                idf = np.log(incidence.shape[0] / np.maximum((incidence > 0).sum(axis=0), 1)).astype(np.float32)
-                mats = {}
-                for t, cols in groups.items():
-                    sub = incidence[:, cols] * idf[cols]
-                    deg = np.maximum(sub.sum(axis=1, keepdims=True), 1e-8)
-                    mats[t] = tf.constant((sub / deg).astype(np.float32))
-                    self.weights['type_proj_%s_%s' % (tag, t)] = tf.Variable(
-                        initializer([self.emb_size, self.emb_size]), name='type_proj_%s_%s' % (tag, t))
-                return mats
-            if self.use_attrch:
-                self.herb_type_groups = _load_type_groups('herb_attr_incidence_vocab.txt')
-                self.type_names_h = sorted(self.herb_type_groups.keys())
-                self.type_A_e_h = _build_type_mats(self.attr_incidence, self.herb_type_groups, 'h')
-                self.type_w_h = tf.Variable(np.zeros(len(self.type_names_h), dtype=np.float32), name='type_w_h')
-                self.type_w_h_sm = tf.nn.softmax(self.type_w_h)
-            if self.use_disch:
-                self.dis_type_groups = _load_type_groups('disease_attr_incidence_vocab.txt')
-                self.type_names_d = sorted(self.dis_type_groups.keys())
-                self.type_A_e_d = _build_type_mats(self.dis_incidence, self.dis_type_groups, 'd')
-                self.type_w_d = tf.Variable(np.zeros(len(self.type_names_d), dtype=np.float32), name='type_w_d')
-                self.type_w_d_sm = tf.nn.softmax(self.type_w_d)
         if self.use_shared:
             Hs, Ds = self.shared_h, self.shared_d
             h_deg = np.maximum(Hs.sum(axis=1, keepdims=True), 1e-8)
@@ -426,17 +388,7 @@ class HGHDA(herbRecommender):
             if self.use_sim:
                 new_hc_edge = new_hc_edge + self.sim_alpha * tf.matmul(self.sim_matrix_const, new_hc_edge)
             if self.use_attrch:
-                if self.use_type:
-                    parts = []
-                    for ti, t in enumerate(self.type_names_h):
-                        e_t = tf.matmul(self.type_A_e_h[t],
-                                        tf.gather(attr_node_emb, self.herb_type_groups[t]), a_is_sparse=True)
-                        parts.append(self.type_w_h_sm[ti] * tf.matmul(e_t, self.weights['type_proj_h_%s' % t]))
-                    new_attr_edge = parts[0]
-                    for p in parts[1:]:
-                        new_attr_edge = new_attr_edge + p
-                else:
-                    new_attr_edge = tf.matmul(self.dense_A_e, attr_node_emb, a_is_sparse=True)
+                new_attr_edge = tf.matmul(self.dense_A_e, attr_node_emb, a_is_sparse=True)
                 new_attr_node = tf.matmul(self.dense_A_n, new_attr_edge, a_is_sparse=True)
                 attr_node_emb = tf.nn.leaky_relu(tf.matmul(new_attr_node, self.weights['attr_ch_proj'])) + attr_node_emb
                 attr_node_emb = tf.math.l2_normalize(attr_node_emb, axis=1)
@@ -450,17 +402,7 @@ class HGHDA(herbRecommender):
             new_pd_edge=tf.matmul(dense_P_e,protein_embeddings,a_is_sparse = True)
             new_protein_embeddings = tf.matmul(dense_P_n,new_pd_edge,a_is_sparse = True)
             if self.use_disch:
-                if self.use_type:
-                    parts = []
-                    for ti, t in enumerate(self.type_names_d):
-                        e_t = tf.matmul(self.type_A_e_d[t],
-                                        tf.gather(dis_node_emb, self.dis_type_groups[t]), a_is_sparse=True)
-                        parts.append(self.type_w_d_sm[ti] * tf.matmul(e_t, self.weights['type_proj_d_%s' % t]))
-                    new_dis_edge = parts[0]
-                    for p in parts[1:]:
-                        new_dis_edge = new_dis_edge + p
-                else:
-                    new_dis_edge = tf.matmul(self.dense_D_e, dis_node_emb, a_is_sparse=True)
+                new_dis_edge = tf.matmul(self.dense_D_e, dis_node_emb, a_is_sparse=True)
                 new_dis_node = tf.matmul(self.dense_D_n, new_dis_edge, a_is_sparse=True)
                 dis_node_emb = tf.nn.leaky_relu(tf.matmul(new_dis_node, self.weights['dis_ch_proj'])) + dis_node_emb
                 dis_node_emb = tf.math.l2_normalize(dis_node_emb, axis=1)
@@ -585,15 +527,6 @@ class HGHDA(herbRecommender):
             if self.use_disch:
                 gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last))), 4)
             print('gate means (higher = keep main channel):', gm)
-        if self.use_type:
-            tws = {}
-            if self.use_attrch:
-                v = self.sess.run(self.type_w_h_sm)
-                tws['herb'] = {t: round(float(v[i]), 3) for i, t in enumerate(self.type_names_h)}
-            if self.use_disch:
-                v = self.sess.run(self.type_w_d_sm)
-                tws['disease'] = {t: round(float(v[i]), 3) for i, t in enumerate(self.type_names_d)}
-            print('type weights:', tws)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)
