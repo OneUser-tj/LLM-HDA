@@ -83,6 +83,9 @@ class HGHDA(herbRecommender):
         if self.use_typegate and not (self.use_attrch or self.use_disch):
             print('type.gate.setup requires attrchannel on at least one side; disabled')
             self.use_typegate = False
+        self.use_layeratt = False
+        if self.config.contains('layer.att.setup'):
+            self.use_layeratt = OptionConf(self.config['layer.att.setup']).isMainOn()
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -370,6 +373,11 @@ class HGHDA(herbRecommender):
             if self.use_disch:
                 self.type_beta_d = tf.Variable(np.ones(3, dtype=np.float32), name='type_beta_d')
                 self.dis_col_types_const = tf.constant(self.dis_col_types, dtype=tf.int32)
+        if self.use_layeratt:
+            self.layer_logits_h = tf.Variable(np.zeros(self.n_layer, dtype=np.float32), name='layer_logits_h')
+            self.layer_logits_d = tf.Variable(np.zeros(self.n_layer, dtype=np.float32), name='layer_logits_d')
+            self.alpha_h = tf.nn.softmax(self.layer_logits_h) * float(self.n_layer)
+            self.alpha_d = tf.nn.softmax(self.layer_logits_d) * float(self.n_layer)
         if self.use_shared:
             Hs, Ds = self.shared_h, self.shared_d
             h_deg = np.maximum(Hs.sum(axis=1, keepdims=True), 1e-8)
@@ -476,8 +484,12 @@ class HGHDA(herbRecommender):
 
         compound_embeddings = tf.reduce_sum(all_compound_embeddings,axis=0)
         protein_embeddings = tf.reduce_sum(all_protein_embeddings, axis=0)
-        hc_edge=tf.reduce_sum(all_hc_embeddings,axis=0)
-        pd_edge=tf.reduce_sum(all_pd_embeddings,axis=0)
+        if self.use_layeratt:
+            hc_edge = tf.reduce_sum(tf.stack(all_hc_embeddings, axis=0) * tf.reshape(self.alpha_h, [self.n_layer, 1, 1]), axis=0)
+            pd_edge = tf.reduce_sum(tf.stack(all_pd_embeddings, axis=0) * tf.reshape(self.alpha_d, [self.n_layer, 1, 1]), axis=0)
+        else:
+            hc_edge=tf.reduce_sum(all_hc_embeddings,axis=0)
+            pd_edge=tf.reduce_sum(all_pd_embeddings,axis=0)
         if self.use_attr:
             hc_edge = hc_edge + self.attr_alpha * tf.matmul(self.attr_matrix_const, self.weights['attr_proj'])
 
@@ -574,6 +586,11 @@ class HGHDA(herbRecommender):
             if self.use_disch:
                 tb['disease_B/J/Z'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_d)]
             print('type betas (1.0 = neutral):', tb)
+        if self.use_layeratt:
+            la = {}
+            la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h)]
+            la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d)]
+            print('layer attention (1.0 = uniform):', la)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)
