@@ -12,6 +12,12 @@ class diseaseRecommender(Recommender):
         super(diseaseRecommender, self).readConfiguration()
         self.emb_size = int(self.config['num.factors'])
         self.maxEpoch = int(self.config['num.max.epoch'])
+        self.patience = None
+        self.val_frac = 0.1
+        if self.config.contains('early.stop'):
+            es = config.OptionConf(self.config['early.stop'])
+            self.patience = int(es['-patience']) if es.contains('-patience') else 5
+            self.val_frac = float(es['-val']) if es.contains('-val') else 0.1
         learningRate = config.OptionConf(self.config['learnRate'])
         self.lRate = float(learningRate['-init'])
         self.maxLRate = float(learningRate['-max'])
