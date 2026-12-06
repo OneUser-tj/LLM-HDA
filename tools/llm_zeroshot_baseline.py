@@ -97,6 +97,7 @@ def main():
 
     rng = np.random.RandomState(42)
     all_y, all_s, fold_metrics = [], [], []
+    pred_rows = []
     lock = threading.Lock()
 
     for fold, path in enumerate(files, 1):
@@ -126,6 +127,8 @@ def main():
             results = list(ex.map(work, sel))
         y = [float(r[2]) for r, (k, s) in zip(sel, results) if s is not None]
         s = [sc / 10.0 for r, (k, sc) in zip(sel, results) if sc is not None]
+        pred_rows += [(r[0], r[1], r[2], sc) for r, (k, sc) in zip(sel, results)
+                      if sc is not None]
         auc = roc_auc_score(y, s)
         auprc = average_precision_score(y, s)
         fold_metrics.append((fold, len(y), auc, auprc))
@@ -137,6 +140,12 @@ def main():
     print('=== POOLED: n=%d AUROC=%.4f AUPRC=%.4f ==='
           % (len(all_y), roc_auc_score(all_y, all_s), average_precision_score(all_y, all_s)))
     print('score distribution:', np.bincount([int(x * 10) for x in all_s], minlength=11).tolist())
+    out_pred = os.path.join(DATASET, 'llm_zeroshot_predictions.tsv')
+    with open(out_pred, 'w', encoding='utf-8', newline='') as f:
+        f.write('herb\tdisease\tlabel\tllm_score\n')
+        for h, d, lb, sc in pred_rows:
+            f.write('%s\t%s\t%s\t%s\n' % (h, d, lb, sc))
+    print('-> %s (%d rows)' % (out_pred, len(pred_rows)))
     print('-> %s' % CACHE)
 
 
