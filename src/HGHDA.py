@@ -86,6 +86,13 @@ class HGHDA(herbRecommender):
         self.use_layeratt = False
         if self.config.contains('layer.att.setup'):
             self.use_layeratt = OptionConf(self.config['layer.att.setup']).isMainOn()
+        self.decoder_mode = 'dot'
+        self.decoder_bias = False
+        if self.config.contains('decoder.setup'):
+            dopt = OptionConf(self.config['decoder.setup'])
+            if dopt.contains('-mode'):
+                self.decoder_mode = dopt['-mode']
+            self.decoder_bias = dopt.contains('-bias')
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -378,6 +385,12 @@ class HGHDA(herbRecommender):
             self.layer_logits_d = tf.Variable(np.zeros(self.n_layer, dtype=np.float32), name='layer_logits_d')
             self.alpha_h = tf.nn.softmax(self.layer_logits_h) * float(self.n_layer)
             self.alpha_d = tf.nn.softmax(self.layer_logits_d) * float(self.n_layer)
+        if self.decoder_mode == 'bilinear':
+            self.weights['score_W'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
+                                                  name='score_W')
+            if self.decoder_bias:
+                self.herb_bias = tf.Variable(tf.zeros([self.num_herbs, 1]), name='herb_bias')
+                self.dis_bias = tf.Variable(tf.zeros([self.num_diseases, 1]), name='dis_bias')
         if self.use_shared:
             Hs, Ds = self.shared_h, self.shared_d
             h_deg = np.maximum(Hs.sum(axis=1, keepdims=True), 1e-8)
@@ -515,7 +528,12 @@ class HGHDA(herbRecommender):
         #y=tf.reduce_sum(tf.multiply(self.neg_disease_embedding,tf.log(sigmoid_output))+tf.multiply((1-self.neg_disease_embedding),tf.log(1-sigmoid_output)),1)
 
 	#jiaochashang
-        logits=tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1)
+        if self.decoder_mode == 'bilinear':
+            logits = tf.reduce_sum(tf.matmul(self.u_embedding, self.weights['score_W']) * self.v_embedding, axis=1)
+        else:
+            logits=tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1)
+        if self.decoder_bias:
+            logits = logits + tf.gather(self.herb_bias, self.u_idx) + tf.gather(self.dis_bias, self.v_idx)
         #print("loss compute")
         #print(logits)
         #print(self.neg_disease_embedding)
@@ -567,6 +585,8 @@ class HGHDA(herbRecommender):
             self.weight = self.sess.run(self.weights, feed_dict={self.isTraining:0})
         else:
             self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
+        if self.decoder_bias:
+            self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias])
         if self.use_gate:
             gm = {}
             if self.use_attrch:
@@ -600,4 +620,10 @@ class HGHDA(herbRecommender):
         print('Session closed and graph reset for fold %s' % self.foldInfo)
     def predictForRanking(self):
         print('hghdapredict----------------------------------------------------------------------------')
-        return self.u.dot(self.i.transpose())
+        if self.decoder_mode == 'bilinear':
+            scores = self.u.dot(self.weight['score_W']).dot(self.i.transpose())
+        else:
+            scores = self.u.dot(self.i.transpose())
+        if self.decoder_bias:
+            scores = scores + self.herb_bias_val.reshape(-1, 1) + self.dis_bias_val.reshape(1, -1)
+        return scores
