@@ -93,6 +93,9 @@ class HGHDA(herbRecommender):
             if dopt.contains('-mode'):
                 self.decoder_mode = dopt['-mode']
             self.decoder_bias = dopt.contains('-bias')
+        self.use_sem = False
+        if self.config.contains('sem.init.setup'):
+            self.use_sem = OptionConf(self.config['sem.init.setup']).isMainOn()
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -345,8 +348,18 @@ class HGHDA(herbRecommender):
             deg_l = np.maximum(A_inc.sum(axis=0, keepdims=True), 1.0)
             self.dense_A_e = tf.constant((A_inc / deg_h).astype(np.float32))
             self.dense_A_n = tf.constant((A_inc / deg_l).transpose().astype(np.float32))
-            self.attr_node_emb = tf.Variable(initializer([A_inc.shape[1], self.emb_size]),
-                                             name='attr_node_emb')
+            if self.use_sem:
+                sem = np.load(os.path.join(dataDir(self.config), 'herb_attr_sem.npy')).astype(np.float32)
+                assert sem.shape[0] == A_inc.shape[1], 'herb_attr_sem rows %d != %d' % (sem.shape[0], A_inc.shape[1])
+                self.attr_text_const = tf.constant(sem)
+                self.W_attr_sem = tf.Variable(tf.random_normal([sem.shape[1], self.emb_size], stddev=0.01),
+                                              name='W_attr_sem')
+                self.attr_residual = tf.Variable(tf.zeros([A_inc.shape[1], self.emb_size]), name='attr_residual')
+                _pa = tf.nn.leaky_relu(tf.matmul(self.attr_text_const, self.W_attr_sem) + 0.05 * self.attr_residual)
+                self.attr_node_emb = tf.math.l2_normalize(_pa, axis=1)
+            else:
+                self.attr_node_emb = tf.Variable(initializer([A_inc.shape[1], self.emb_size]),
+                                                 name='attr_node_emb')
             self.weights['attr_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                        name='attr_ch_proj')
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
@@ -356,8 +369,18 @@ class HGHDA(herbRecommender):
             deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
             self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
             self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
-            self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
-                                            name='dis_node_emb')
+            if self.use_sem:
+                sem = np.load(os.path.join(dataDir(self.config), 'disease_tcm_sem.npy')).astype(np.float32)
+                assert sem.shape[0] == D_inc.shape[1], 'disease_tcm_sem rows %d != %d' % (sem.shape[0], D_inc.shape[1])
+                self.dis_text_const = tf.constant(sem)
+                self.W_tcm_sem = tf.Variable(tf.random_normal([sem.shape[1], self.emb_size], stddev=0.01),
+                                             name='W_tcm_sem')
+                self.tcm_residual = tf.Variable(tf.zeros([D_inc.shape[1], self.emb_size]), name='tcm_residual')
+                _pd = tf.nn.leaky_relu(tf.matmul(self.dis_text_const, self.W_tcm_sem) + 0.05 * self.tcm_residual)
+                self.dis_node_emb = tf.math.l2_normalize(_pd, axis=1)
+            else:
+                self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
+                                                name='dis_node_emb')
             self.weights['dis_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                       name='dis_ch_proj')
             self.dis_beta = tf.Variable(1.0, dtype=tf.float32, name='dis_beta')
