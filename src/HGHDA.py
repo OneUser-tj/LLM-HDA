@@ -86,12 +86,6 @@ class HGHDA(herbRecommender):
         self.use_layeratt = False
         if self.config.contains('layer.att.setup'):
             self.use_layeratt = OptionConf(self.config['layer.att.setup']).isMainOn()
-        self.use_idf_h = False
-        self.use_idf_d = False
-        if self.config.contains('herb.idf.setup'):
-            self.use_idf_h = OptionConf(self.config['herb.idf.setup']).isMainOn()
-        if self.config.contains('dis.idf.setup'):
-            self.use_idf_d = OptionConf(self.config['dis.idf.setup']).isMainOn()
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -340,17 +334,9 @@ class HGHDA(herbRecommender):
             self.sim_matrix_const = tf.constant(self.sim_matrix, dtype=tf.float32)
         if self.use_attrch:
             A_inc = self.attr_incidence
-            if self.use_idf_h:
-                df = (A_inc > 0).sum(axis=0).astype(np.float32)
-                self.idf_w_h = np.minimum(2.0, 1.0 + np.log((A_inc.shape[0] + 1.0) / (df + 1.0))).astype(np.float32)
-                Aw = A_inc * self.idf_w_h
-                self.herb_vocab = [l.rstrip('\n').split('\t')[1] for l in open(os.path.join(dataDir(self.config), 'herb_attr_incidence_vocab.txt'), encoding='utf-8')]
-                self.herb_df = df
-            else:
-                Aw = A_inc
-            deg_h = np.maximum(Aw.sum(axis=1, keepdims=True), 1.0)
+            deg_h = np.maximum(A_inc.sum(axis=1, keepdims=True), 1.0)
             deg_l = np.maximum(A_inc.sum(axis=0, keepdims=True), 1.0)
-            self.dense_A_e = tf.constant((Aw / deg_h).astype(np.float32))
+            self.dense_A_e = tf.constant((A_inc / deg_h).astype(np.float32))
             self.dense_A_n = tf.constant((A_inc / deg_l).transpose().astype(np.float32))
             self.attr_node_emb = tf.Variable(initializer([A_inc.shape[1], self.emb_size]),
                                              name='attr_node_emb')
@@ -359,17 +345,9 @@ class HGHDA(herbRecommender):
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
         if self.use_disch:
             D_inc = self.dis_incidence
-            if self.use_idf_d:
-                df = (D_inc > 0).sum(axis=0).astype(np.float32)
-                self.idf_w_d = np.minimum(2.0, 1.0 + np.log((D_inc.shape[0] + 1.0) / (df + 1.0))).astype(np.float32)
-                Dw = D_inc * self.idf_w_d
-                self.dis_vocab = [l.rstrip('\n').split('\t')[1] for l in open(os.path.join(dataDir(self.config), 'disease_attr_incidence_vocab.txt'), encoding='utf-8')]
-                self.dis_df = df
-            else:
-                Dw = D_inc
-            deg_dd = np.maximum(Dw.sum(axis=1, keepdims=True), 1e-8)
+            deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
             deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
-            self.dense_D_e = tf.constant((Dw / deg_dd).astype(np.float32))
+            self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
             self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
             self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
                                             name='dis_node_emb')
@@ -613,19 +591,6 @@ class HGHDA(herbRecommender):
             la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h)]
             la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d)]
             print('layer attention (1.0 = uniform):', la)
-        def _idf_report(w, vocab, df, n, tag):
-            import collections
-            by_type = collections.defaultdict(list)
-            for lab, wi in zip(vocab, w):
-                by_type[lab.split(':')[0]].append(float(wi))
-            rep = {t: round(sum(v) / len(v), 3) for t, v in by_type.items()}
-            top = np.argsort(-df)[:3]
-            worst = ['%s(df=%d,w=%.2f)' % (vocab[i], int(df[i]), float(w[i])) for i in top]
-            print('%s IDF: type means %s; highest-df labels: %s' % (tag, rep, worst))
-        if self.use_idf_h:
-            _idf_report(self.idf_w_h, self.herb_vocab, self.herb_df, self.num_herbs, 'herb')
-        if self.use_idf_d:
-            _idf_report(self.idf_w_d, self.dis_vocab, self.dis_df, self.num_diseases, 'disease')
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
         np.savetxt('./results/diseaseedgeDHCN_disease_embedding'+currentTime+'.txt',self.i)
