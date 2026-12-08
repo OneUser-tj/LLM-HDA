@@ -93,6 +93,15 @@ class HGHDA(herbRecommender):
             if dopt.contains('-mode'):
                 self.decoder_mode = dopt['-mode']
             self.decoder_bias = dopt.contains('-bias')
+        self.use_elem = False
+        self.elem_rand = False
+        if self.config.contains('elem.enhance.setup'):
+            eopt = OptionConf(self.config['elem.enhance.setup'])
+            self.use_elem = eopt.isMainOn()
+            self.elem_rand = eopt.contains('-rand')
+        if self.use_elem and not self.use_disch:
+            print('elem.enhance.setup requires disease.attrchannel.setup; disabled')
+            self.use_elem = False
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -356,8 +365,34 @@ class HGHDA(herbRecommender):
             deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
             self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
             self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
-            self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
-                                            name='dis_node_emb')
+            if self.use_elem:
+                mat_name = 'disease_label_element_rand.txt' if self.elem_rand else 'disease_label_element.txt'
+                TE = np.loadtxt(os.path.join(dataDir(self.config), mat_name), dtype=np.float32)
+                assert TE.shape[0] == D_inc.shape[1], 'element matrix rows %d != %d' % (TE.shape[0], D_inc.shape[1])
+                tdeg = np.maximum(TE.sum(axis=1, keepdims=True), 1.0)
+                self.dense_TE = tf.constant((TE / tdeg).astype(np.float32))
+                e_names = [l.rstrip('\n').split('\t')[2] for l in open(
+                    os.path.join(dataDir(self.config), 'element_vocab.txt'), encoding='utf-8')]
+                eidx = {n: i for i, n in enumerate(e_names)}
+                ELEM_CHILD_PARENT = {'qi-deficiency': 'deficiency', 'blood-deficiency': 'deficiency',
+                                     'yin-deficiency': 'deficiency', 'yang-deficiency': 'deficiency',
+                                     'blood-stasis': 'stasis'}  # mirror of frozen ontology in decompose_tcm_labels.py
+                H = np.zeros((len(e_names), len(e_names)), dtype=np.float32)
+                for c, p in ELEM_CHILD_PARENT.items():
+                    if c in eidx and p in eidx:
+                        H[eidx[p], eidx[c]] = 1.0
+                self.dense_He = tf.constant((H / np.maximum(H.sum(axis=1, keepdims=True), 1.0)).astype(np.float32))
+                self.element_emb = tf.Variable(initializer([len(e_names), self.emb_size]), name='element_emb')
+                self.weights['W_elem'] = tf.Variable(initializer([self.emb_size, self.emb_size]), name='W_elem')
+                self.dis_node_emb_raw = tf.Variable(initializer([D_inc.shape[1], self.emb_size]), name='dis_node_emb_raw')
+                elem_lvl = tf.math.l2_normalize(tf.matmul(self.dense_He, self.element_emb), axis=1)
+                elem_msg = tf.matmul(self.dense_TE, elem_lvl)
+                enhanced = tf.math.l2_normalize(
+                    self.dis_node_emb_raw + 0.1 * tf.nn.relu(tf.matmul(elem_msg, self.weights['W_elem'])), axis=1)
+                self.dis_node_emb = tf.Variable(enhanced, name='dis_node_emb')
+            else:
+                self.dis_node_emb = tf.Variable(initializer([D_inc.shape[1], self.emb_size]),
+                                                name='dis_node_emb')
             self.weights['dis_ch_proj'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                       name='dis_ch_proj')
             self.dis_beta = tf.Variable(1.0, dtype=tf.float32, name='dis_beta')

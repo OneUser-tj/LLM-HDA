@@ -1,0 +1,2202 @@
+raw_label_id,raw_label,element_id,evidence
+341,J:Accumulation of damp-heat and toxin,E_dampness,dampness
+341,J:Accumulation of damp-heat and toxin,E_heat,heat
+341,J:Accumulation of damp-heat and toxin,E_toxin,toxin
+342,"J:Accumulation of dampness, heat, and toxin",E_dampness,dampness
+342,"J:Accumulation of dampness, heat, and toxin",E_heat,heat
+342,"J:Accumulation of dampness, heat, and toxin",E_toxin,toxin
+343,J:Alcohol toxin damaging the Spleen,E_toxin,toxin
+343,J:Alcohol toxin damaging the Spleen,E_spleen,spleen
+344,J:Blood deficiency,E_blood-deficiency,blood-deficiency
+344,J:Blood deficiency,E_deficiency,deficiency
+345,J:Blood deficiency failing to nourish hair,E_blood-deficiency,blood-deficiency
+345,J:Blood deficiency failing to nourish hair,E_deficiency,deficiency
+346,J:Blood deficiency failing to nourish sinews,E_blood-deficiency,blood-deficiency
+346,J:Blood deficiency failing to nourish sinews,E_sinew-bone,sinew-bone
+347,J:Blood deficiency failing to nourish skin,E_blood-deficiency,blood-deficiency
+347,J:Blood deficiency failing to nourish skin,E_skin,skin
+347,J:Blood deficiency failing to nourish skin,E_deficiency,deficiency
+348,J:Blood deficiency generating wind,E_blood-deficiency,blood-deficiency
+348,J:Blood deficiency generating wind,E_wind,wind
+349,J:Blood deficiency with dryness,E_blood-deficiency,blood-deficiency
+349,J:Blood deficiency with dryness,E_dryness,dryness
+350,J:Blood deficiency with heat,E_blood-deficiency,blood-deficiency
+350,J:Blood deficiency with heat,E_heat,heat
+351,J:Blood deficiency with wind-dryness,E_blood-deficiency,blood-deficiency
+351,J:Blood deficiency with wind-dryness,E_wind,wind
+351,J:Blood deficiency with wind-dryness,E_dryness,dryness
+352,J:Blood heat,E_blood-heat,blood-heat
+353,J:Blood heat causing reckless bleeding,E_blood-heat,blood-heat
+354,J:Blood heat damaging the collaterals,E_blood-heat,blood-heat
+354,J:Blood heat damaging the collaterals,E_meridian,meridian
+355,J:Blood heat generating wind,E_blood-heat,blood-heat
+355,J:Blood heat generating wind,E_wind,wind
+356,J:Blood heat stirring internally,E_blood-heat,blood-heat
+356,J:Blood heat stirring internally,E_interior,interior
+357,J:Blood heat stirring wind,E_blood-heat,blood-heat
+357,J:Blood heat stirring wind,E_wind,wind
+358,J:Blood heat with dampness,E_blood-heat,blood-heat
+358,J:Blood heat with dampness,E_dampness,dampness
+359,J:Blood heat with dryness,E_blood-heat,blood-heat
+359,J:Blood heat with dryness,E_dryness,dryness
+360,J:Blood heat with stasis,E_blood-heat,blood-heat
+360,J:Blood heat with stasis,E_blood-stasis,blood-stasis
+361,J:Blood heat with toxic stagnation,E_blood-heat,blood-heat
+361,J:Blood heat with toxic stagnation,E_toxin,toxin
+361,J:Blood heat with toxic stagnation,E_stasis,stasis
+362,J:Blood heat with toxicity,E_blood-heat,blood-heat
+362,J:Blood heat with toxicity,E_toxin,toxin
+363,J:Blood heat with toxin accumulation,E_blood-heat,blood-heat
+363,J:Blood heat with toxin accumulation,E_toxin,toxin
+364,J:Blood heat with toxin effusion,E_blood-heat,blood-heat
+364,J:Blood heat with toxin effusion,E_toxin,toxin
+365,J:Blood heat with wind-damp,E_blood-heat,blood-heat
+365,J:Blood heat with wind-damp,E_wind,wind
+365,J:Blood heat with wind-damp,E_dampness,dampness
+366,J:Blood heat with wind-dryness,E_blood-heat,blood-heat
+366,J:Blood heat with wind-dryness,E_wind,wind
+366,J:Blood heat with wind-dryness,E_dryness,dryness
+367,J:Blood heat with yin damage,E_blood-heat,blood-heat
+367,J:Blood heat with yin damage,E_yin-deficiency,yin-deficiency
+368,J:Blood stasis,E_blood-stasis,blood-stasis
+369,J:Blood stasis and phlegm accumulation,E_phlegm,phlegm
+369,J:Blood stasis and phlegm accumulation,E_blood-stasis,blood-stasis
+370,J:Blood stasis and phlegm binding,E_phlegm,phlegm
+370,J:Blood stasis and phlegm binding,E_blood-stasis,blood-stasis
+371,J:Blood stasis and phlegm turbidity,E_phlegm,phlegm
+371,J:Blood stasis and phlegm turbidity,E_blood-stasis,blood-stasis
+372,J:Blood stasis and phlegm turbidity binding,E_phlegm,phlegm
+372,J:Blood stasis and phlegm turbidity binding,E_blood-stasis,blood-stasis
+373,J:Blood stasis and phlegm-dampness,E_phlegm,phlegm
+373,J:Blood stasis and phlegm-dampness,E_dampness,dampness
+373,J:Blood stasis and phlegm-dampness,E_blood-stasis,blood-stasis
+374,J:Blood stasis and phlegm-turbidity,E_phlegm,phlegm
+374,J:Blood stasis and phlegm-turbidity,E_blood-stasis,blood-stasis
+375,J:Blood stasis and pus formation,E_blood-stasis,blood-stasis
+375,J:Blood stasis and pus formation,E_toxin,toxin
+376,J:Blood stasis and toxin accumulation,E_blood-stasis,blood-stasis
+376,J:Blood stasis and toxin accumulation,E_toxin,toxin
+377,J:Blood stasis and toxin binding,E_blood-stasis,blood-stasis
+377,J:Blood stasis and toxin binding,E_toxin,toxin
+378,J:Blood stasis blocking collaterals,E_blood-stasis,blood-stasis
+378,J:Blood stasis blocking collaterals,E_meridian,meridian
+379,J:Blood stasis blocking the brain collaterals,E_brain,brain
+379,J:Blood stasis blocking the brain collaterals,E_blood-stasis,blood-stasis
+380,J:Blood stasis blocking the channels,E_blood-stasis,blood-stasis
+380,J:Blood stasis blocking the channels,E_meridian,meridian
+381,J:Blood stasis blocking the collaterals,E_blood-stasis,blood-stasis
+381,J:Blood stasis blocking the collaterals,E_meridian,meridian
+382,J:Blood stasis blocking the meridians,E_blood-stasis,blood-stasis
+382,J:Blood stasis blocking the meridians,E_meridian,meridian
+383,J:Blood stasis blocking the network vessels,E_blood-stasis,blood-stasis
+383,J:Blood stasis blocking the network vessels,E_interior,interior
+384,J:Blood stasis in the intestinal collaterals,E_blood-stasis,blood-stasis
+384,J:Blood stasis in the intestinal collaterals,E_intestine,intestine
+385,J:Blood stasis obstructing hair follicles,E_blood-stasis,blood-stasis
+385,J:Blood stasis obstructing hair follicles,E_skin,skin
+386,J:Blood stasis obstructing the brain collaterals,E_blood-stasis,blood-stasis
+386,J:Blood stasis obstructing the brain collaterals,E_brain,brain
+387,J:Blood stasis obstructing the collaterals,E_blood-stasis,blood-stasis
+387,J:Blood stasis obstructing the collaterals,E_meridian,meridian
+388,J:Blood stasis obstructing the meridians,E_blood-stasis,blood-stasis
+388,J:Blood stasis obstructing the meridians,E_meridian,meridian
+389,J:Blood stasis obstructing the uterine vessels,E_blood-stasis,blood-stasis
+390,J:Blood stasis obstructing the uterus,E_blood-stasis,blood-stasis
+390,J:Blood stasis obstructing the uterus,E_interior,interior
+391,J:Blood stasis obstructing vessels,E_blood-stasis,blood-stasis
+392,J:Bone maldevelopment,E_sinew-bone,sinew-bone
+392,J:Bone maldevelopment,E_deficiency,deficiency
+393,J:Bone malnutrition,E_sinew-bone,sinew-bone
+393,J:Bone malnutrition,E_deficiency,deficiency
+394,J:Bone marrow depletion,E_kidney,kidney
+394,J:Bone marrow depletion,E_sinew-bone,sinew-bone
+394,J:Bone marrow depletion,E_deficiency,deficiency
+395,J:Brain marrow depletion,E_brain,brain
+395,J:Brain marrow depletion,E_deficiency,deficiency
+396,J:Chong and Ren disharmony,E_meridian,meridian
+397,J:Chong and Ren vessel depletion,E_deficiency,deficiency
+398,J:Chong and Ren vessels disharmony,E_meridian,meridian
+399,J:Chong and Ren vessels insecurity,E_meridian,meridian
+399,J:Chong and Ren vessels insecurity,E_deficiency,deficiency
+400,J:Chronic toxicity damaging yin and qi,E_toxin,toxin
+400,J:Chronic toxicity damaging yin and qi,E_yin-deficiency,yin-deficiency
+400,J:Chronic toxicity damaging yin and qi,E_qi-deficiency,qi-deficiency
+401,J:Clear yang not ascending,E_qi-deficiency,qi-deficiency
+401,J:Clear yang not ascending,E_spleen,spleen
+402,J:Cold accumulation in the middle,E_cold,cold
+402,J:Cold accumulation in the middle,E_interior,interior
+403,J:Cold coagulation and qi stagnation,E_cold,cold
+403,J:Cold coagulation and qi stagnation,E_qi-stagnation,qi-stagnation
+404,J:Cold coagulation and vessel obstruction,E_cold,cold
+404,J:Cold coagulation and vessel obstruction,E_blood-stasis,blood-stasis
+405,J:Cold coagulation causing vessel obstruction,E_cold,cold
+405,J:Cold coagulation causing vessel obstruction,E_blood-stasis,blood-stasis
+406,J:Cold coagulation qi stagnation,E_cold,cold
+406,J:Cold coagulation qi stagnation,E_qi-stagnation,qi-stagnation
+407,J:Cold congealing blood vessels,E_cold,cold
+407,J:Cold congealing blood vessels,E_blood-stasis,blood-stasis
+408,J:Cold pathogen invading the interior,E_cold,cold
+408,J:Cold pathogen invading the interior,E_interior,interior
+409,J:Cold-coagulation and blood stasis,E_cold,cold
+409,J:Cold-coagulation and blood stasis,E_blood-stasis,blood-stasis
+410,J:Cold-dampness obstructing collaterals,E_cold,cold
+410,J:Cold-dampness obstructing collaterals,E_dampness,dampness
+410,J:Cold-dampness obstructing collaterals,E_meridian,meridian
+411,J:Cold-dampness obstructing the uterus,E_cold,cold
+411,J:Cold-dampness obstructing the uterus,E_dampness,dampness
+411,J:Cold-dampness obstructing the uterus,E_interior,interior
+412,J:Congenital deficiency of kidney essence,E_kidney,kidney
+412,J:Congenital deficiency of kidney essence,E_deficiency,deficiency
+413,J:Congenital essence deficiency,E_deficiency,deficiency
+413,J:Congenital essence deficiency,E_kidney,kidney
+414,J:Congenital essence insufficiency,E_deficiency,deficiency
+414,J:Congenital essence insufficiency,E_kidney,kidney
+415,J:Congenital kidney qi insufficiency,E_kidney,kidney
+415,J:Congenital kidney qi insufficiency,E_qi-deficiency,qi-deficiency
+416,J:Damp-heat,E_dampness,dampness
+416,J:Damp-heat,E_heat,heat
+417,J:Damp-heat accumulating and binding,E_dampness,dampness
+417,J:Damp-heat accumulating and binding,E_heat,heat
+418,J:Damp-heat accumulating in liver and gallbladder,E_dampness,dampness
+418,J:Damp-heat accumulating in liver and gallbladder,E_heat,heat
+418,J:Damp-heat accumulating in liver and gallbladder,E_liver,liver
+418,J:Damp-heat accumulating in liver and gallbladder,E_gallbladder,gallbladder
+419,J:Damp-heat accumulating in the Liver and Gallbladder,E_dampness,dampness
+419,J:Damp-heat accumulating in the Liver and Gallbladder,E_heat,heat
+419,J:Damp-heat accumulating in the Liver and Gallbladder,E_liver,liver
+419,J:Damp-heat accumulating in the Liver and Gallbladder,E_gallbladder,gallbladder
+420,J:Damp-heat accumulating in the abdomen,E_dampness,dampness
+420,J:Damp-heat accumulating in the abdomen,E_heat,heat
+420,J:Damp-heat accumulating in the abdomen,E_interior,interior
+421,J:Damp-heat accumulating in the bladder,E_dampness,dampness
+421,J:Damp-heat accumulating in the bladder,E_heat,heat
+421,J:Damp-heat accumulating in the bladder,E_bladder,bladder
+422,J:Damp-heat accumulating in the interior,E_dampness,dampness
+422,J:Damp-heat accumulating in the interior,E_heat,heat
+422,J:Damp-heat accumulating in the interior,E_interior,interior
+423,J:Damp-heat accumulating in the intestines,E_dampness,dampness
+423,J:Damp-heat accumulating in the intestines,E_heat,heat
+423,J:Damp-heat accumulating in the intestines,E_intestine,intestine
+424,J:Damp-heat accumulating in the large intestine,E_interior,interior
+424,J:Damp-heat accumulating in the large intestine,E_dampness,dampness
+424,J:Damp-heat accumulating in the large intestine,E_heat,heat
+424,J:Damp-heat accumulating in the large intestine,E_intestine,intestine
+425,J:Damp-heat accumulating in the lower jiao,E_dampness,dampness
+425,J:Damp-heat accumulating in the lower jiao,E_heat,heat
+425,J:Damp-heat accumulating in the lower jiao,E_interior,interior
+426,J:Damp-heat accumulating in the middle,E_dampness,dampness
+426,J:Damp-heat accumulating in the middle,E_heat,heat
+426,J:Damp-heat accumulating in the middle,E_interior,interior
+427,J:Damp-heat accumulating in the middle burner,E_dampness,dampness
+427,J:Damp-heat accumulating in the middle burner,E_heat,heat
+427,J:Damp-heat accumulating in the middle burner,E_interior,interior
+428,J:Damp-heat accumulating in the middle jiao,E_dampness,dampness
+428,J:Damp-heat accumulating in the middle jiao,E_heat,heat
+428,J:Damp-heat accumulating in the middle jiao,E_interior,interior
+429,J:Damp-heat accumulating in the muscles,E_dampness,dampness
+429,J:Damp-heat accumulating in the muscles,E_heat,heat
+429,J:Damp-heat accumulating in the muscles,E_sinew-bone,sinew-bone
+430,J:Damp-heat accumulating in the skin,E_dampness,dampness
+430,J:Damp-heat accumulating in the skin,E_heat,heat
+430,J:Damp-heat accumulating in the skin,E_skin,skin
+431,J:Damp-heat accumulating in the spleen and stomach,E_dampness,dampness
+431,J:Damp-heat accumulating in the spleen and stomach,E_heat,heat
+431,J:Damp-heat accumulating in the spleen and stomach,E_spleen,spleen
+431,J:Damp-heat accumulating in the spleen and stomach,E_stomach,stomach
+432,J:Damp-heat accumulating in the stomach and intestines,E_dampness,dampness
+432,J:Damp-heat accumulating in the stomach and intestines,E_heat,heat
+432,J:Damp-heat accumulating in the stomach and intestines,E_stomach,stomach
+432,J:Damp-heat accumulating in the stomach and intestines,E_intestine,intestine
+433,J:Damp-heat accumulation,E_dampness,dampness
+433,J:Damp-heat accumulation,E_heat,heat
+434,J:Damp-heat and blood stasis accumulating in the intestines,E_dampness,dampness
+434,J:Damp-heat and blood stasis accumulating in the intestines,E_heat,heat
+434,J:Damp-heat and blood stasis accumulating in the intestines,E_blood-stasis,blood-stasis
+434,J:Damp-heat and blood stasis accumulating in the intestines,E_intestine,intestine
+435,J:Damp-heat and blood stasis obstructing the intestines,E_dampness,dampness
+435,J:Damp-heat and blood stasis obstructing the intestines,E_heat,heat
+435,J:Damp-heat and blood stasis obstructing the intestines,E_blood-stasis,blood-stasis
+435,J:Damp-heat and blood stasis obstructing the intestines,E_intestine,intestine
+436,J:Damp-heat and phlegm-turbidity,E_dampness,dampness
+436,J:Damp-heat and phlegm-turbidity,E_heat,heat
+436,J:Damp-heat and phlegm-turbidity,E_phlegm,phlegm
+437,J:Damp-heat and stasis binding,E_dampness,dampness
+437,J:Damp-heat and stasis binding,E_heat,heat
+437,J:Damp-heat and stasis binding,E_stasis,stasis
+438,J:Damp-heat and toxin accumulating in the skin,E_dampness,dampness
+438,J:Damp-heat and toxin accumulating in the skin,E_heat,heat
+438,J:Damp-heat and toxin accumulating in the skin,E_toxin,toxin
+438,J:Damp-heat and toxin accumulating in the skin,E_skin,skin
+439,J:Damp-heat and toxin accumulation,E_dampness,dampness
+439,J:Damp-heat and toxin accumulation,E_heat,heat
+439,J:Damp-heat and toxin accumulation,E_toxin,toxin
+440,J:Damp-heat and toxin binding,E_dampness,dampness
+440,J:Damp-heat and toxin binding,E_heat,heat
+440,J:Damp-heat and toxin binding,E_toxin,toxin
+441,J:Damp-heat brewing and binding,E_dampness,dampness
+441,J:Damp-heat brewing and binding,E_heat,heat
+442,J:Damp-heat brewing in the Liver and Gallbladder,E_dampness,dampness
+442,J:Damp-heat brewing in the Liver and Gallbladder,E_heat,heat
+442,J:Damp-heat brewing in the Liver and Gallbladder,E_liver,liver
+442,J:Damp-heat brewing in the Liver and Gallbladder,E_gallbladder,gallbladder
+443,J:Damp-heat brewing in the interior,E_dampness,dampness
+443,J:Damp-heat brewing in the interior,E_heat,heat
+443,J:Damp-heat brewing in the interior,E_interior,interior
+444,J:Damp-heat brewing in the liver and gallbladder,E_dampness,dampness
+444,J:Damp-heat brewing in the liver and gallbladder,E_heat,heat
+444,J:Damp-heat brewing in the liver and gallbladder,E_liver,liver
+444,J:Damp-heat brewing in the liver and gallbladder,E_gallbladder,gallbladder
+445,J:Damp-heat brewing in the lower jiao,E_dampness,dampness
+445,J:Damp-heat brewing in the lower jiao,E_heat,heat
+445,J:Damp-heat brewing in the lower jiao,E_interior,interior
+445,J:Damp-heat brewing in the lower jiao,E_sanjiao,sanjiao
+446,J:Damp-heat brewing in the middle,E_dampness,dampness
+446,J:Damp-heat brewing in the middle,E_heat,heat
+446,J:Damp-heat brewing in the middle,E_interior,interior
+447,J:Damp-heat brewing in the qi and nutrient levels,E_dampness,dampness
+447,J:Damp-heat brewing in the qi and nutrient levels,E_heat,heat
+448,J:Damp-heat brewing in the vessels,E_dampness,dampness
+448,J:Damp-heat brewing in the vessels,E_heat,heat
+448,J:Damp-heat brewing in the vessels,E_blood-stasis,blood-stasis
+449,J:Damp-heat brewing internally,E_dampness,dampness
+449,J:Damp-heat brewing internally,E_heat,heat
+449,J:Damp-heat brewing internally,E_interior,interior
+450,J:Damp-heat damaging fluids,E_dampness,dampness
+450,J:Damp-heat damaging fluids,E_heat,heat
+450,J:Damp-heat damaging fluids,E_fluid-deficiency,fluid-deficiency
+451,J:Damp-heat damaging sinews,E_dampness,dampness
+451,J:Damp-heat damaging sinews,E_heat,heat
+451,J:Damp-heat damaging sinews,E_sinew-bone,sinew-bone
+452,J:Damp-heat damaging sinews and vessels,E_dampness,dampness
+452,J:Damp-heat damaging sinews and vessels,E_heat,heat
+452,J:Damp-heat damaging sinews and vessels,E_sinew-bone,sinew-bone
+453,J:Damp-heat in liver and gallbladder,E_dampness,dampness
+453,J:Damp-heat in liver and gallbladder,E_heat,heat
+453,J:Damp-heat in liver and gallbladder,E_liver,liver
+453,J:Damp-heat in liver and gallbladder,E_gallbladder,gallbladder
+454,J:Damp-heat in the Spleen and Stomach,E_dampness,dampness
+454,J:Damp-heat in the Spleen and Stomach,E_heat,heat
+454,J:Damp-heat in the Spleen and Stomach,E_spleen,spleen
+454,J:Damp-heat in the Spleen and Stomach,E_stomach,stomach
+455,J:Damp-heat in the Stomach and Intestines,E_dampness,dampness
+455,J:Damp-heat in the Stomach and Intestines,E_heat,heat
+455,J:Damp-heat in the Stomach and Intestines,E_stomach,stomach
+455,J:Damp-heat in the Stomach and Intestines,E_intestine,intestine
+456,J:Damp-heat in the interior,E_dampness,dampness
+456,J:Damp-heat in the interior,E_heat,heat
+456,J:Damp-heat in the interior,E_interior,interior
+457,J:Damp-heat in the liver and gallbladder,E_dampness,dampness
+457,J:Damp-heat in the liver and gallbladder,E_heat,heat
+457,J:Damp-heat in the liver and gallbladder,E_liver,liver
+457,J:Damp-heat in the liver and gallbladder,E_gallbladder,gallbladder
+458,J:Damp-heat in the lower jiao,E_dampness,dampness
+458,J:Damp-heat in the lower jiao,E_heat,heat
+458,J:Damp-heat in the lower jiao,E_sanjiao,sanjiao
+459,J:Damp-heat in the middle,E_interior,interior
+459,J:Damp-heat in the middle,E_dampness,dampness
+459,J:Damp-heat in the middle,E_heat,heat
+460,J:Damp-heat in the middle burner,E_dampness,dampness
+460,J:Damp-heat in the middle burner,E_heat,heat
+460,J:Damp-heat in the middle burner,E_interior,interior
+461,J:Damp-heat in the middle jiao,E_dampness,dampness
+461,J:Damp-heat in the middle jiao,E_heat,heat
+461,J:Damp-heat in the middle jiao,E_interior,interior
+462,J:Damp-heat in the muscles,E_dampness,dampness
+462,J:Damp-heat in the muscles,E_heat,heat
+462,J:Damp-heat in the muscles,E_sinew-bone,sinew-bone
+463,J:Damp-heat in the nutrient and blood levels,E_dampness,dampness
+463,J:Damp-heat in the nutrient and blood levels,E_heat,heat
+463,J:Damp-heat in the nutrient and blood levels,E_blood-heat,blood-heat
+463,J:Damp-heat in the nutrient and blood levels,E_interior,interior
+464,J:Damp-heat in the stomach,E_dampness,dampness
+464,J:Damp-heat in the stomach,E_heat,heat
+464,J:Damp-heat in the stomach,E_stomach,stomach
+465,J:Damp-heat in the stomach and intestines,E_dampness,dampness
+465,J:Damp-heat in the stomach and intestines,E_heat,heat
+465,J:Damp-heat in the stomach and intestines,E_stomach,stomach
+465,J:Damp-heat in the stomach and intestines,E_intestine,intestine
+466,J:Damp-heat obstructing collaterals,E_dampness,dampness
+466,J:Damp-heat obstructing collaterals,E_heat,heat
+466,J:Damp-heat obstructing collaterals,E_meridian,meridian
+467,J:Damp-heat obstructing the collaterals,E_dampness,dampness
+467,J:Damp-heat obstructing the collaterals,E_heat,heat
+467,J:Damp-heat obstructing the collaterals,E_meridian,meridian
+468,J:Damp-heat obstructing the interior,E_dampness,dampness
+468,J:Damp-heat obstructing the interior,E_heat,heat
+468,J:Damp-heat obstructing the interior,E_interior,interior
+469,J:Damp-heat obstructing the middle,E_dampness,dampness
+469,J:Damp-heat obstructing the middle,E_heat,heat
+469,J:Damp-heat obstructing the middle,E_interior,interior
+470,J:Damp-heat or phlegm-turbidity clouding the clear orifices,E_dampness,dampness
+470,J:Damp-heat or phlegm-turbidity clouding the clear orifices,E_heat,heat
+470,J:Damp-heat or phlegm-turbidity clouding the clear orifices,E_phlegm,phlegm
+470,J:Damp-heat or phlegm-turbidity clouding the clear orifices,E_brain,brain
+471,J:Damp-heat or phlegm-turbidity obstructing collaterals,E_dampness,dampness
+471,J:Damp-heat or phlegm-turbidity obstructing collaterals,E_heat,heat
+471,J:Damp-heat or phlegm-turbidity obstructing collaterals,E_phlegm,phlegm
+471,J:Damp-heat or phlegm-turbidity obstructing collaterals,E_meridian,meridian
+472,J:Damp-heat or phlegm-turbidity obstructing the collaterals,E_dampness,dampness
+472,J:Damp-heat or phlegm-turbidity obstructing the collaterals,E_heat,heat
+472,J:Damp-heat or phlegm-turbidity obstructing the collaterals,E_phlegm,phlegm
+472,J:Damp-heat or phlegm-turbidity obstructing the collaterals,E_meridian,meridian
+473,J:Damp-heat pouring downward,E_dampness,dampness
+473,J:Damp-heat pouring downward,E_heat,heat
+474,J:Damp-heat pouring into the joints,E_dampness,dampness
+474,J:Damp-heat pouring into the joints,E_heat,heat
+474,J:Damp-heat pouring into the joints,E_sinew-bone,sinew-bone
+475,J:Damp-heat pouring into the skin,E_dampness,dampness
+475,J:Damp-heat pouring into the skin,E_heat,heat
+475,J:Damp-heat pouring into the skin,E_skin,skin
+476,J:Damp-heat soaking into the muscles,E_dampness,dampness
+476,J:Damp-heat soaking into the muscles,E_heat,heat
+476,J:Damp-heat soaking into the muscles,E_sinew-bone,sinew-bone
+477,J:Damp-heat soaking into the sinews,E_dampness,dampness
+477,J:Damp-heat soaking into the sinews,E_heat,heat
+477,J:Damp-heat soaking into the sinews,E_sinew-bone,sinew-bone
+478,J:Damp-heat soaking muscles and sinews,E_dampness,dampness
+478,J:Damp-heat soaking muscles and sinews,E_heat,heat
+478,J:Damp-heat soaking muscles and sinews,E_sinew-bone,sinew-bone
+479,J:Damp-heat soaking the sinews,E_dampness,dampness
+479,J:Damp-heat soaking the sinews,E_heat,heat
+479,J:Damp-heat soaking the sinews,E_sinew-bone,sinew-bone
+480,J:Damp-heat transforming into fire,E_dampness,dampness
+480,J:Damp-heat transforming into fire,E_heat,heat
+480,J:Damp-heat transforming into fire,E_fire,fire
+481,J:Damp-toxin invading the body,E_dampness,dampness
+481,J:Damp-toxin invading the body,E_toxin,toxin
+482,J:Damp-turbidity obstructing the collaterals,E_dampness,dampness
+482,J:Damp-turbidity obstructing the collaterals,E_meridian,meridian
+483,J:Damp-turbidity obstructing the interior,E_dampness,dampness
+483,J:Damp-turbidity obstructing the interior,E_interior,interior
+484,J:Damp-turbidity obstructing the lower jiao,E_dampness,dampness
+484,J:Damp-turbidity obstructing the lower jiao,E_interior,interior
+484,J:Damp-turbidity obstructing the lower jiao,E_sanjiao,sanjiao
+485,J:Damp-turbidity obstructing the middle,E_dampness,dampness
+485,J:Damp-turbidity obstructing the middle,E_interior,interior
+486,J:Damp-turbidity pouring downward,E_dampness,dampness
+487,J:Dampness,E_dampness,dampness
+488,J:Dampness and blood stasis,E_dampness,dampness
+488,J:Dampness and blood stasis,E_blood-stasis,blood-stasis
+489,J:Dampness and blood stasis obstructing collaterals,E_dampness,dampness
+489,J:Dampness and blood stasis obstructing collaterals,E_blood-stasis,blood-stasis
+489,J:Dampness and blood stasis obstructing collaterals,E_meridian,meridian
+490,J:Dampness and phlegm obstructing collaterals,E_dampness,dampness
+490,J:Dampness and phlegm obstructing collaterals,E_phlegm,phlegm
+490,J:Dampness and phlegm obstructing collaterals,E_meridian,meridian
+491,J:Dampness and phlegm obstructing the network vessels,E_dampness,dampness
+491,J:Dampness and phlegm obstructing the network vessels,E_phlegm,phlegm
+491,J:Dampness and phlegm obstructing the network vessels,E_meridian,meridian
+492,J:Dampness encumbering the Spleen,E_dampness,dampness
+492,J:Dampness encumbering the Spleen,E_spleen,spleen
+493,J:Dampness encumbering the spleen,E_dampness,dampness
+493,J:Dampness encumbering the spleen,E_spleen,spleen
+494,J:Dampness obstructing collaterals,E_dampness,dampness
+494,J:Dampness obstructing collaterals,E_meridian,meridian
+495,J:Dampness retention,E_dampness,dampness
+496,J:Dampness-heat accumulating in the intestines,E_dampness,dampness
+496,J:Dampness-heat accumulating in the intestines,E_heat,heat
+496,J:Dampness-heat accumulating in the intestines,E_intestine,intestine
+497,J:Dampness-heat damaging sinews,E_dampness,dampness
+497,J:Dampness-heat damaging sinews,E_heat,heat
+497,J:Dampness-heat damaging sinews,E_sinew-bone,sinew-bone
+498,J:Dampness-heat damaging tendons and vessels,E_dampness,dampness
+498,J:Dampness-heat damaging tendons and vessels,E_heat,heat
+498,J:Dampness-heat damaging tendons and vessels,E_sinew-bone,sinew-bone
+499,J:Dampness-turbidity disturbing the middle,E_dampness,dampness
+499,J:Dampness-turbidity disturbing the middle,E_interior,interior
+500,J:Dampness-turbidity obstructing the interior,E_dampness,dampness
+500,J:Dampness-turbidity obstructing the interior,E_interior,interior
+501,J:Defensive qi insecurity,E_qi-deficiency,qi-deficiency
+501,J:Defensive qi insecurity,E_exterior,exterior
+502,J:Defensive qi insufficiency,E_qi-deficiency,qi-deficiency
+503,J:Defensive qi weakness with recurrent external contraction,E_qi-deficiency,qi-deficiency
+503,J:Defensive qi weakness with recurrent external contraction,E_exterior,exterior
+504,J:Deficiency of healthy qi,E_qi-deficiency,qi-deficiency
+504,J:Deficiency of healthy qi,E_deficiency,deficiency
+505,J:Deficiency of healthy qi with pathogenic excess,E_deficiency,deficiency
+505,J:Deficiency of healthy qi with pathogenic excess,E_excess,excess
+506,J:Deficiency of healthy qi with toxic pathogen retention,E_deficiency,deficiency
+506,J:Deficiency of healthy qi with toxic pathogen retention,E_qi-deficiency,qi-deficiency
+506,J:Deficiency of healthy qi with toxic pathogen retention,E_toxin,toxin
+507,J:Deficiency of lung and kidney yin,E_lung,lung
+507,J:Deficiency of lung and kidney yin,E_kidney,kidney
+507,J:Deficiency of lung and kidney yin,E_yin-deficiency,yin-deficiency
+507,J:Deficiency of lung and kidney yin,E_deficiency,deficiency
+508,J:Deficient fire stirring internally,E_deficiency,deficiency
+508,J:Deficient fire stirring internally,E_fire,fire
+508,J:Deficient fire stirring internally,E_interior,interior
+509,J:Deficient fluid failing to nourish the eyes,E_fluid-deficiency,fluid-deficiency
+509,J:Deficient fluid failing to nourish the eyes,E_deficiency,deficiency
+510,J:Depletion of healthy qi,E_qi-deficiency,qi-deficiency
+510,J:Depletion of healthy qi,E_deficiency,deficiency
+511,J:Depletion of kidney essence,E_kidney,kidney
+511,J:Depletion of kidney essence,E_deficiency,deficiency
+512,J:Depletion of lung and spleen qi,E_lung,lung
+512,J:Depletion of lung and spleen qi,E_spleen,spleen
+512,J:Depletion of lung and spleen qi,E_qi-deficiency,qi-deficiency
+513,J:Depletion of qi and yin,E_qi-deficiency,qi-deficiency
+513,J:Depletion of qi and yin,E_yin-deficiency,yin-deficiency
+514,J:Depletion of yin and blood,E_yin-deficiency,yin-deficiency
+514,J:Depletion of yin and blood,E_blood-deficiency,blood-deficiency
+515,J:Depletion of yin and body fluids,E_yin-deficiency,yin-deficiency
+515,J:Depletion of yin and body fluids,E_fluid-deficiency,fluid-deficiency
+516,J:Depletion of yin and consumption of qi,E_qi-deficiency,qi-deficiency
+516,J:Depletion of yin and consumption of qi,E_yin-deficiency,yin-deficiency
+517,J:Depletion of yin and essence,E_yin-deficiency,yin-deficiency
+517,J:Depletion of yin and essence,E_deficiency,deficiency
+518,J:Depletion of yin fluids,E_yin-deficiency,yin-deficiency
+518,J:Depletion of yin fluids,E_fluid-deficiency,fluid-deficiency
+519,J:Depletion of yin with exuberant heat,E_yin-deficiency,yin-deficiency
+519,J:Depletion of yin with exuberant heat,E_heat,heat
+520,J:Disharmony between Liver and Stomach,E_liver,liver
+520,J:Disharmony between Liver and Stomach,E_stomach,stomach
+521,J:Disharmony of liver and stomach,E_liver,liver
+521,J:Disharmony of liver and stomach,E_stomach,stomach
+522,J:Disharmony of stomach and spleen,E_stomach,stomach
+522,J:Disharmony of stomach and spleen,E_spleen,spleen
+523,J:Dust obstructing lung collaterals,E_lung,lung
+523,J:Dust obstructing lung collaterals,E_meridian,meridian
+523,J:Dust obstructing lung collaterals,E_excess,excess
+524,J:Epidemic toxin invading lung,E_lung,lung
+524,J:Epidemic toxin invading lung,E_toxin,toxin
+525,J:Epidemic toxin invading the exterior,E_exterior,exterior
+525,J:Epidemic toxin invading the exterior,E_toxin,toxin
+526,J:Epidemic toxin invading the interior,E_interior,interior
+526,J:Epidemic toxin invading the interior,E_toxin,toxin
+527,J:Essence and marrow depletion,E_kidney,kidney
+527,J:Essence and marrow depletion,E_yin-deficiency,yin-deficiency
+527,J:Essence and marrow depletion,E_deficiency,deficiency
+528,J:Essence-blood depletion,E_deficiency,deficiency
+529,J:Essence-blood depletion failing to nourish sinews and bones,E_blood-deficiency,blood-deficiency
+529,J:Essence-blood depletion failing to nourish sinews and bones,E_yin-deficiency,yin-deficiency
+529,J:Essence-blood depletion failing to nourish sinews and bones,E_sinew-bone,sinew-bone
+529,J:Essence-blood depletion failing to nourish sinews and bones,E_deficiency,deficiency
+530,J:Essence-blood depletion failing to nourish the eyes,E_blood-deficiency,blood-deficiency
+530,J:Essence-blood depletion failing to nourish the eyes,E_yin-deficiency,yin-deficiency
+530,J:Essence-blood depletion failing to nourish the eyes,E_deficiency,deficiency
+530,J:Essence-blood depletion failing to nourish the eyes,E_liver,liver
+531,J:Essence-blood depletion failing to nourish the lens,E_blood-deficiency,blood-deficiency
+531,J:Essence-blood depletion failing to nourish the lens,E_yin-deficiency,yin-deficiency
+531,J:Essence-blood depletion failing to nourish the lens,E_deficiency,deficiency
+532,J:Essence-blood failing to nourish the eyes,E_blood-deficiency,blood-deficiency
+532,J:Essence-blood failing to nourish the eyes,E_deficiency,deficiency
+532,J:Essence-blood failing to nourish the eyes,E_liver,liver
+533,J:Fire in the Heart and Spleen,E_fire,fire
+533,J:Fire in the Heart and Spleen,E_heart,heart
+533,J:Fire in the Heart and Spleen,E_spleen,spleen
+534,J:Fluid deficiency,E_fluid-deficiency,fluid-deficiency
+535,J:Fluid retention and qi stagnation,E_fluid-retention,fluid-retention
+535,J:Fluid retention and qi stagnation,E_qi-stagnation,qi-stagnation
+536,J:Fluid retention in the chest,E_fluid-retention,fluid-retention
+536,J:Fluid retention in the chest,E_chest,chest
+537,J:Fluid retention in the lung,E_fluid-retention,fluid-retention
+537,J:Fluid retention in the lung,E_lung,lung
+538,J:Food accumulation transforming into heat,E_food-stagnation,food-stagnation
+538,J:Food accumulation transforming into heat,E_heat,heat
+539,J:Food stagnation,E_food-stagnation,food-stagnation
+540,J:Food stagnation impairing transformation and transportation,E_food-stagnation,food-stagnation
+540,J:Food stagnation impairing transformation and transportation,E_spleen,spleen
+540,J:Food stagnation impairing transformation and transportation,E_stomach,stomach
+541,J:Food stagnation transforming into heat,E_food-stagnation,food-stagnation
+541,J:Food stagnation transforming into heat,E_heat,heat
+542,J:Gallbladder damp-heat,E_gallbladder,gallbladder
+542,J:Gallbladder damp-heat,E_dampness,dampness
+542,J:Gallbladder damp-heat,E_heat,heat
+543,J:Gallbladder heat fumigating the brain,E_gallbladder,gallbladder
+543,J:Gallbladder heat fumigating the brain,E_heat,heat
+543,J:Gallbladder heat fumigating the brain,E_brain,brain
+544,J:Gallbladder heat steaming the ear,E_gallbladder,gallbladder
+544,J:Gallbladder heat steaming the ear,E_heat,heat
+544,J:Gallbladder heat steaming the ear,E_interior,interior
+545,J:Gallbladder qi deficiency,E_gallbladder,gallbladder
+545,J:Gallbladder qi deficiency,E_qi-deficiency,qi-deficiency
+546,J:Healthy qi and pathogenic factors contending,E_excess,excess
+546,J:Healthy qi and pathogenic factors contending,E_deficiency,deficiency
+547,J:Healthy qi deficiency,E_qi-deficiency,qi-deficiency
+548,J:Healthy qi deficiency with lingering toxin,E_qi-deficiency,qi-deficiency
+548,J:Healthy qi deficiency with lingering toxin,E_toxin,toxin
+549,J:Healthy qi deficiency with lingering toxins,E_qi-deficiency,qi-deficiency
+549,J:Healthy qi deficiency with lingering toxins,E_toxin,toxin
+550,J:Healthy qi deficiency with pathogenic excess,E_qi-deficiency,qi-deficiency
+550,J:Healthy qi deficiency with pathogenic excess,E_excess,excess
+551,J:Healthy qi deficiency with toxic pathogen retention,E_qi-deficiency,qi-deficiency
+551,J:Healthy qi deficiency with toxic pathogen retention,E_toxin,toxin
+552,J:Healthy qi deficiency with toxin retention,E_qi-deficiency,qi-deficiency
+552,J:Healthy qi deficiency with toxin retention,E_toxin,toxin
+553,J:Heart and spleen deficiency,E_heart,heart
+553,J:Heart and spleen deficiency,E_spleen,spleen
+553,J:Heart and spleen deficiency,E_qi-deficiency,qi-deficiency
+553,J:Heart and spleen deficiency,E_blood-deficiency,blood-deficiency
+554,J:Heart and spleen qi deficiency,E_heart,heart
+554,J:Heart and spleen qi deficiency,E_spleen,spleen
+554,J:Heart and spleen qi deficiency,E_qi-deficiency,qi-deficiency
+555,J:Heart blood deficiency,E_heart,heart
+555,J:Heart blood deficiency,E_blood-deficiency,blood-deficiency
+556,J:Heart blood deficiency failing to nourish the spirit,E_heart,heart
+556,J:Heart blood deficiency failing to nourish the spirit,E_blood-deficiency,blood-deficiency
+556,J:Heart blood deficiency failing to nourish the spirit,E_deficiency,deficiency
+557,J:Heart blood insufficiency,E_heart,heart
+557,J:Heart blood insufficiency,E_blood-deficiency,blood-deficiency
+558,J:Heart fire hyperactivity,E_heart,heart
+558,J:Heart fire hyperactivity,E_fire,fire
+558,J:Heart fire hyperactivity,E_excess,excess
+559,J:Heart qi and blood deficiency,E_heart,heart
+559,J:Heart qi and blood deficiency,E_qi-deficiency,qi-deficiency
+559,J:Heart qi and blood deficiency,E_blood-deficiency,blood-deficiency
+560,J:Heart qi and blood insufficiency,E_heart,heart
+560,J:Heart qi and blood insufficiency,E_qi-deficiency,qi-deficiency
+560,J:Heart qi and blood insufficiency,E_blood-deficiency,blood-deficiency
+561,J:Heart qi and yang deficiency,E_heart,heart
+561,J:Heart qi and yang deficiency,E_qi-deficiency,qi-deficiency
+561,J:Heart qi and yang deficiency,E_yang-deficiency,yang-deficiency
+562,J:Heart qi and yin deficiency,E_heart,heart
+562,J:Heart qi and yin deficiency,E_qi-deficiency,qi-deficiency
+562,J:Heart qi and yin deficiency,E_yin-deficiency,yin-deficiency
+563,J:Heart qi deficiency,E_heart,heart
+563,J:Heart qi deficiency,E_qi-deficiency,qi-deficiency
+564,J:Heart spirit disturbance,E_heart,heart
+565,J:Heart spirit disturbed by toxin,E_heart,heart
+565,J:Heart spirit disturbed by toxin,E_toxin,toxin
+566,J:Heart spirit malnourishment,E_heart,heart
+566,J:Heart spirit malnourishment,E_deficiency,deficiency
+567,J:Heart spirit restlessness,E_heart,heart
+568,J:Heart yang deficiency,E_heart,heart
+568,J:Heart yang deficiency,E_yang-deficiency,yang-deficiency
+569,J:Heart-blood insufficiency,E_heart,heart
+569,J:Heart-blood insufficiency,E_blood-deficiency,blood-deficiency
+570,J:Heart-kidney disharmony,E_heart,heart
+570,J:Heart-kidney disharmony,E_kidney,kidney
+571,J:Heart-kidney non-interaction,E_heart,heart
+571,J:Heart-kidney non-interaction,E_kidney,kidney
+571,J:Heart-kidney non-interaction,E_deficiency,deficiency
+572,J:Heart-kidney noninteraction,E_heart,heart
+572,J:Heart-kidney noninteraction,E_kidney,kidney
+572,J:Heart-kidney noninteraction,E_deficiency,deficiency
+573,J:Heart-shen disturbance,E_heart,heart
+574,J:Heart-spirit malnourishment,E_heart,heart
+574,J:Heart-spirit malnourishment,E_deficiency,deficiency
+575,J:Heart-spleen deficiency,E_heart,heart
+575,J:Heart-spleen deficiency,E_spleen,spleen
+575,J:Heart-spleen deficiency,E_qi-deficiency,qi-deficiency
+575,J:Heart-spleen deficiency,E_blood-deficiency,blood-deficiency
+576,J:Heart-spleen heat,E_heart,heart
+576,J:Heart-spleen heat,E_spleen,spleen
+576,J:Heart-spleen heat,E_heat,heat
+577,J:Heart-spleen heat accumulation,E_heart,heart
+577,J:Heart-spleen heat accumulation,E_spleen,spleen
+577,J:Heart-spleen heat accumulation,E_heat,heat
+578,J:Heat accumulating in the intestines,E_interior,interior
+578,J:Heat accumulating in the intestines,E_intestine,intestine
+578,J:Heat accumulating in the intestines,E_heat,heat
+578,J:Heat accumulating in the intestines,E_excess,excess
+579,J:Heat blazing in qi and blood,E_heat,heat
+579,J:Heat blazing in qi and blood,E_fire,fire
+579,J:Heat blazing in qi and blood,E_blood-heat,blood-heat
+579,J:Heat blazing in qi and blood,E_excess,excess
+580,J:Heat consuming yin and stirring blood,E_heat,heat
+580,J:Heat consuming yin and stirring blood,E_yin-deficiency,yin-deficiency
+580,J:Heat consuming yin and stirring blood,E_blood-heat,blood-heat
+581,J:Heat entering the blood aspect,E_heat,heat
+581,J:Heat entering the blood aspect,E_blood-heat,blood-heat
+582,J:Heat entering the pericardium,E_interior,interior
+582,J:Heat entering the pericardium,E_heart,heart
+582,J:Heat entering the pericardium,E_heat,heat
+583,J:Heat in blood causing reckless movement,E_blood-heat,blood-heat
+583,J:Heat in blood causing reckless movement,E_heat,heat
+583,J:Heat in blood causing reckless movement,E_blood-stasis,blood-stasis
+584,J:Heat in blood causing reckless movement of blood,E_blood-heat,blood-heat
+584,J:Heat in blood causing reckless movement of blood,E_heat,heat
+584,J:Heat in blood causing reckless movement of blood,E_blood-stasis,blood-stasis
+585,J:Heat in the blood stirring,E_blood-heat,blood-heat
+586,J:Heat stirring liver wind,E_liver,liver
+586,J:Heat stirring liver wind,E_wind,wind
+586,J:Heat stirring liver wind,E_heat,heat
+587,J:Heat toxin accumulating and obstructing vessels,E_heat,heat
+587,J:Heat toxin accumulating and obstructing vessels,E_toxin,toxin
+587,J:Heat toxin accumulating and obstructing vessels,E_stasis,stasis
+588,J:Heat toxin accumulating and stagnating,E_heat,heat
+588,J:Heat toxin accumulating and stagnating,E_toxin,toxin
+589,J:Heat toxin accumulating in the skin,E_heat,heat
+589,J:Heat toxin accumulating in the skin,E_toxin,toxin
+589,J:Heat toxin accumulating in the skin,E_skin,skin
+590,J:Heat toxin blazing,E_heat,heat
+590,J:Heat toxin blazing,E_toxin,toxin
+590,J:Heat toxin blazing,E_excess,excess
+591,J:Heat toxin damaging blood collaterals,E_heat,heat
+591,J:Heat toxin damaging blood collaterals,E_toxin,toxin
+591,J:Heat toxin damaging blood collaterals,E_blood-heat,blood-heat
+591,J:Heat toxin damaging blood collaterals,E_blood-stasis,blood-stasis
+592,J:Heat toxin obstructing interior,E_heat,heat
+592,J:Heat toxin obstructing interior,E_toxin,toxin
+592,J:Heat toxin obstructing interior,E_interior,interior
+593,J:Heat toxin obstructing the interior,E_heat,heat
+593,J:Heat toxin obstructing the interior,E_toxin,toxin
+593,J:Heat toxin obstructing the interior,E_interior,interior
+594,J:Heat toxin transforming into pus,E_heat,heat
+594,J:Heat toxin transforming into pus,E_toxin,toxin
+595,J:Heat toxins blazing,E_heat,heat
+595,J:Heat toxins blazing,E_fire,fire
+595,J:Heat toxins blazing,E_toxin,toxin
+595,J:Heat toxins blazing,E_excess,excess
+596,J:Heat toxins damaging the collaterals,E_heat,heat
+596,J:Heat toxins damaging the collaterals,E_toxin,toxin
+596,J:Heat toxins damaging the collaterals,E_meridian,meridian
+597,J:Heat toxins damaging the nutritive and blood levels,E_heat,heat
+597,J:Heat toxins damaging the nutritive and blood levels,E_toxin,toxin
+597,J:Heat toxins damaging the nutritive and blood levels,E_blood-heat,blood-heat
+597,J:Heat toxins damaging the nutritive and blood levels,E_interior,interior
+598,J:Heat toxins obstructing the qi level,E_heat,heat
+598,J:Heat toxins obstructing the qi level,E_toxin,toxin
+598,J:Heat toxins obstructing the qi level,E_qi-stagnation,qi-stagnation
+599,J:Heat-toxin accumulating and binding,E_heat,heat
+599,J:Heat-toxin accumulating and binding,E_toxin,toxin
+600,J:Heat-toxin accumulation,E_heat,heat
+600,J:Heat-toxin accumulation,E_toxin,toxin
+601,J:Heat-toxin attacking the interior,E_heat,heat
+601,J:Heat-toxin attacking the interior,E_toxin,toxin
+601,J:Heat-toxin attacking the interior,E_interior,interior
+602,J:Heat-toxin binding,E_heat,heat
+602,J:Heat-toxin binding,E_toxin,toxin
+603,J:Heat-toxin blazing,E_heat,heat
+603,J:Heat-toxin blazing,E_toxin,toxin
+604,J:Heat-toxin blazing in qi and nutrient phases,E_heat,heat
+604,J:Heat-toxin blazing in qi and nutrient phases,E_toxin,toxin
+605,J:Heat-toxin damaging marrow,E_heat,heat
+605,J:Heat-toxin damaging marrow,E_toxin,toxin
+605,J:Heat-toxin damaging marrow,E_kidney,kidney
+606,J:Heat-toxin invading the pericardium,E_heat,heat
+606,J:Heat-toxin invading the pericardium,E_toxin,toxin
+606,J:Heat-toxin invading the pericardium,E_interior,interior
+606,J:Heat-toxin invading the pericardium,E_heart,heart
+607,J:Heat-toxin lodging in the heart and lung,E_heat,heat
+607,J:Heat-toxin lodging in the heart and lung,E_toxin,toxin
+607,J:Heat-toxin lodging in the heart and lung,E_heart,heart
+607,J:Heat-toxin lodging in the heart and lung,E_lung,lung
+608,J:Heat-toxin lodging in the qi and nutrient levels,E_heat,heat
+608,J:Heat-toxin lodging in the qi and nutrient levels,E_toxin,toxin
+608,J:Heat-toxin lodging in the qi and nutrient levels,E_interior,interior
+609,J:Heat-toxin pouring into the joints,E_heat,heat
+609,J:Heat-toxin pouring into the joints,E_toxin,toxin
+609,J:Heat-toxin pouring into the joints,E_sinew-bone,sinew-bone
+610,J:Heat-toxin pouring into the pericardium,E_interior,interior
+610,J:Heat-toxin pouring into the pericardium,E_heart,heart
+610,J:Heat-toxin pouring into the pericardium,E_heat,heat
+610,J:Heat-toxin pouring into the pericardium,E_toxin,toxin
+611,J:Hyperactive fire due to yin deficiency,E_yin-deficiency,yin-deficiency
+611,J:Hyperactive fire due to yin deficiency,E_fire,fire
+612,J:Impaired nourishment of skin,E_skin,skin
+612,J:Impaired nourishment of skin,E_deficiency,deficiency
+613,J:Intermingled deficiency and excess,E_deficiency,deficiency
+613,J:Intermingled deficiency and excess,E_excess,excess
+614,J:Kidney and Liver deficiency,E_kidney,kidney
+614,J:Kidney and Liver deficiency,E_liver,liver
+614,J:Kidney and Liver deficiency,E_deficiency,deficiency
+615,J:Kidney and liver essence deficiency,E_kidney,kidney
+615,J:Kidney and liver essence deficiency,E_liver,liver
+615,J:Kidney and liver essence deficiency,E_deficiency,deficiency
+616,J:Kidney and spleen deficiency with cold-damp,E_kidney,kidney
+616,J:Kidney and spleen deficiency with cold-damp,E_spleen,spleen
+616,J:Kidney and spleen deficiency with cold-damp,E_cold,cold
+616,J:Kidney and spleen deficiency with cold-damp,E_dampness,dampness
+616,J:Kidney and spleen deficiency with cold-damp,E_qi-deficiency,qi-deficiency
+616,J:Kidney and spleen deficiency with cold-damp,E_yang-deficiency,yang-deficiency
+617,J:Kidney deficiency,E_kidney,kidney
+617,J:Kidney deficiency,E_deficiency,deficiency
+618,J:Kidney deficiency with blood stasis,E_kidney,kidney
+618,J:Kidney deficiency with blood stasis,E_deficiency,deficiency
+618,J:Kidney deficiency with blood stasis,E_blood-stasis,blood-stasis
+619,J:Kidney essence deficiency,E_kidney,kidney
+619,J:Kidney essence deficiency,E_deficiency,deficiency
+620,J:Kidney essence deficiency failing to fill marrow,E_kidney,kidney
+620,J:Kidney essence deficiency failing to fill marrow,E_deficiency,deficiency
+621,J:Kidney essence deficiency failing to fill the brain,E_kidney,kidney
+621,J:Kidney essence deficiency failing to fill the brain,E_deficiency,deficiency
+621,J:Kidney essence deficiency failing to fill the brain,E_brain,brain
+622,J:Kidney essence deficiency failing to nourish the brain,E_kidney,kidney
+622,J:Kidney essence deficiency failing to nourish the brain,E_deficiency,deficiency
+622,J:Kidney essence deficiency failing to nourish the brain,E_brain,brain
+623,J:Kidney essence depletion,E_kidney,kidney
+623,J:Kidney essence depletion,E_deficiency,deficiency
+624,J:Kidney essence insufficiency,E_kidney,kidney
+624,J:Kidney essence insufficiency,E_deficiency,deficiency
+625,J:Kidney qi deficiency,E_kidney,kidney
+625,J:Kidney qi deficiency,E_qi-deficiency,qi-deficiency
+626,J:Kidney qi deficiency failing to consolidate,E_kidney,kidney
+626,J:Kidney qi deficiency failing to consolidate,E_qi-deficiency,qi-deficiency
+626,J:Kidney qi deficiency failing to consolidate,E_deficiency,deficiency
+627,J:Kidney qi deficiency failing to grasp qi,E_kidney,kidney
+627,J:Kidney qi deficiency failing to grasp qi,E_qi-deficiency,qi-deficiency
+628,J:Kidney qi deficiency failing to transform fluids,E_kidney,kidney
+628,J:Kidney qi deficiency failing to transform fluids,E_qi-deficiency,qi-deficiency
+628,J:Kidney qi deficiency failing to transform fluids,E_fluid-retention,fluid-retention
+629,J:Kidney qi failing to grasp qi,E_kidney,kidney
+629,J:Kidney qi failing to grasp qi,E_qi-deficiency,qi-deficiency
+629,J:Kidney qi failing to grasp qi,E_qi-counterflow,qi-counterflow
+630,J:Kidney qi insufficiency,E_kidney,kidney
+630,J:Kidney qi insufficiency,E_qi-deficiency,qi-deficiency
+631,J:Kidney qi not grasping qi,E_kidney,kidney
+631,J:Kidney qi not grasping qi,E_qi-deficiency,qi-deficiency
+631,J:Kidney qi not grasping qi,E_qi-counterflow,qi-counterflow
+632,J:Kidney yang deficiency,E_kidney,kidney
+632,J:Kidney yang deficiency,E_yang-deficiency,yang-deficiency
+633,J:Kidney yang deficiency failing to transform water,E_kidney,kidney
+633,J:Kidney yang deficiency failing to transform water,E_yang-deficiency,yang-deficiency
+633,J:Kidney yang deficiency failing to transform water,E_fluid-retention,fluid-retention
+634,J:Kidney yang deficiency with water flooding,E_kidney,kidney
+634,J:Kidney yang deficiency with water flooding,E_yang-deficiency,yang-deficiency
+634,J:Kidney yang deficiency with water flooding,E_fluid-retention,fluid-retention
+635,J:Kidney yang deficiency with water retention,E_kidney,kidney
+635,J:Kidney yang deficiency with water retention,E_yang-deficiency,yang-deficiency
+635,J:Kidney yang deficiency with water retention,E_fluid-retention,fluid-retention
+636,J:Kidney yin and yang deficiency,E_kidney,kidney
+636,J:Kidney yin and yang deficiency,E_yin-deficiency,yin-deficiency
+636,J:Kidney yin and yang deficiency,E_yang-deficiency,yang-deficiency
+637,J:Kidney yin deficiency,E_kidney,kidney
+637,J:Kidney yin deficiency,E_yin-deficiency,yin-deficiency
+638,J:Kidney yin deficiency with fire flaring,E_kidney,kidney
+638,J:Kidney yin deficiency with fire flaring,E_yin-deficiency,yin-deficiency
+638,J:Kidney yin deficiency with fire flaring,E_fire,fire
+639,J:Kidney yin deficiency with hyperactivity of kidney fire,E_kidney,kidney
+639,J:Kidney yin deficiency with hyperactivity of kidney fire,E_yin-deficiency,yin-deficiency
+639,J:Kidney yin deficiency with hyperactivity of kidney fire,E_fire,fire
+640,J:Kidney yin deficiency with hyperactivity of ministerial fire,E_kidney,kidney
+640,J:Kidney yin deficiency with hyperactivity of ministerial fire,E_yin-deficiency,yin-deficiency
+640,J:Kidney yin deficiency with hyperactivity of ministerial fire,E_fire,fire
+641,J:Large intestine传导失司,E_intestine,intestine
+641,J:Large intestine传导失司,E_qi-stagnation,qi-stagnation
+642,J:Liver and Kidney deficiency,E_liver,liver
+642,J:Liver and Kidney deficiency,E_kidney,kidney
+642,J:Liver and Kidney deficiency,E_deficiency,deficiency
+643,J:Liver and Kidney depletion,E_liver,liver
+643,J:Liver and Kidney depletion,E_kidney,kidney
+643,J:Liver and Kidney depletion,E_deficiency,deficiency
+644,J:Liver and Kidney yin deficiency,E_liver,liver
+644,J:Liver and Kidney yin deficiency,E_kidney,kidney
+644,J:Liver and Kidney yin deficiency,E_yin-deficiency,yin-deficiency
+645,J:Liver and Kidney yin deficiency with hyperactive yang,E_liver,liver
+645,J:Liver and Kidney yin deficiency with hyperactive yang,E_kidney,kidney
+645,J:Liver and Kidney yin deficiency with hyperactive yang,E_yin-deficiency,yin-deficiency
+645,J:Liver and Kidney yin deficiency with hyperactive yang,E_yang-deficiency,yang-deficiency
+646,J:Liver and Kidney yin deficiency with wind stirring,E_liver,liver
+646,J:Liver and Kidney yin deficiency with wind stirring,E_kidney,kidney
+646,J:Liver and Kidney yin deficiency with wind stirring,E_yin-deficiency,yin-deficiency
+646,J:Liver and Kidney yin deficiency with wind stirring,E_wind,wind
+647,J:Liver and Kidney yin deficiency with yang hyperactivity,E_liver,liver
+647,J:Liver and Kidney yin deficiency with yang hyperactivity,E_kidney,kidney
+647,J:Liver and Kidney yin deficiency with yang hyperactivity,E_yin-deficiency,yin-deficiency
+647,J:Liver and Kidney yin deficiency with yang hyperactivity,E_yang-deficiency,yang-deficiency
+647,J:Liver and Kidney yin deficiency with yang hyperactivity,E_excess,excess
+648,J:Liver and gallbladder fire,E_liver,liver
+648,J:Liver and gallbladder fire,E_gallbladder,gallbladder
+648,J:Liver and gallbladder fire,E_fire,fire
+649,J:Liver and kidney deficiency,E_liver,liver
+649,J:Liver and kidney deficiency,E_kidney,kidney
+649,J:Liver and kidney deficiency,E_deficiency,deficiency
+650,J:Liver and kidney essence depletion,E_liver,liver
+650,J:Liver and kidney essence depletion,E_kidney,kidney
+650,J:Liver and kidney essence depletion,E_deficiency,deficiency
+651,J:Liver and kidney yin deficiency,E_liver,liver
+651,J:Liver and kidney yin deficiency,E_kidney,kidney
+651,J:Liver and kidney yin deficiency,E_yin-deficiency,yin-deficiency
+652,J:Liver and kidney yin deficiency with hyperactive yang,E_liver,liver
+652,J:Liver and kidney yin deficiency with hyperactive yang,E_kidney,kidney
+652,J:Liver and kidney yin deficiency with hyperactive yang,E_yin-deficiency,yin-deficiency
+652,J:Liver and kidney yin deficiency with hyperactive yang,E_yang-deficiency,yang-deficiency
+653,J:Liver and kidney yin deficiency with yang hyperactivity,E_liver,liver
+653,J:Liver and kidney yin deficiency with yang hyperactivity,E_kidney,kidney
+653,J:Liver and kidney yin deficiency with yang hyperactivity,E_yin-deficiency,yin-deficiency
+654,J:Liver blood deficiency,E_liver,liver
+654,J:Liver blood deficiency,E_blood-deficiency,blood-deficiency
+655,J:Liver blood insufficiency,E_liver,liver
+655,J:Liver blood insufficiency,E_blood-deficiency,blood-deficiency
+656,J:Liver blood insufficiency failing to nourish the eyes,E_liver,liver
+656,J:Liver blood insufficiency failing to nourish the eyes,E_blood-deficiency,blood-deficiency
+656,J:Liver blood insufficiency failing to nourish the eyes,E_deficiency,deficiency
+657,J:Liver fire attacking the eyes,E_liver,liver
+657,J:Liver fire attacking the eyes,E_fire,fire
+657,J:Liver fire attacking the eyes,E_excess,excess
+658,J:Liver fire blazing,E_liver,liver
+658,J:Liver fire blazing,E_fire,fire
+659,J:Liver fire blazing upward,E_liver,liver
+659,J:Liver fire blazing upward,E_fire,fire
+659,J:Liver fire blazing upward,E_qi-counterflow,qi-counterflow
+660,J:Liver fire flaring upward,E_liver,liver
+660,J:Liver fire flaring upward,E_fire,fire
+661,J:Liver qi stagnation,E_liver,liver
+661,J:Liver qi stagnation,E_qi-stagnation,qi-stagnation
+662,J:Liver qi stagnation and blood stasis,E_liver,liver
+662,J:Liver qi stagnation and blood stasis,E_qi-stagnation,qi-stagnation
+662,J:Liver qi stagnation and blood stasis,E_blood-stasis,blood-stasis
+663,J:Liver qi stagnation transforming into fire,E_liver,liver
+663,J:Liver qi stagnation transforming into fire,E_qi-stagnation,qi-stagnation
+663,J:Liver qi stagnation transforming into fire,E_fire,fire
+664,J:Liver qi stagnation with blood stasis,E_liver,liver
+664,J:Liver qi stagnation with blood stasis,E_qi-stagnation,qi-stagnation
+664,J:Liver qi stagnation with blood stasis,E_blood-stasis,blood-stasis
+665,J:Liver wind stirring internally,E_liver,liver
+665,J:Liver wind stirring internally,E_wind,wind
+665,J:Liver wind stirring internally,E_interior,interior
+666,J:Liver yang hyperactivity,E_liver,liver
+666,J:Liver yang hyperactivity,E_yang-deficiency,yang-deficiency
+666,J:Liver yang hyperactivity,E_excess,excess
+667,J:Liver yang rising,E_liver,liver
+667,J:Liver yang rising,E_yang-deficiency,yang-deficiency
+667,J:Liver yang rising,E_qi-counterflow,qi-counterflow
+668,J:Liver yang rising with blood stasis,E_liver,liver
+668,J:Liver yang rising with blood stasis,E_yang-deficiency,yang-deficiency
+668,J:Liver yang rising with blood stasis,E_blood-stasis,blood-stasis
+669,J:Liver yang rising with internal wind,E_liver,liver
+669,J:Liver yang rising with internal wind,E_wind,wind
+669,J:Liver yang rising with internal wind,E_yang-deficiency,yang-deficiency
+670,J:Liver yang rising with qi and blood counterflow,E_liver,liver
+670,J:Liver yang rising with qi and blood counterflow,E_yang-deficiency,yang-deficiency
+670,J:Liver yang rising with qi and blood counterflow,E_qi-counterflow,qi-counterflow
+670,J:Liver yang rising with qi and blood counterflow,E_blood-stasis,blood-stasis
+671,J:Liver yang rising with qi and blood rebellion,E_liver,liver
+671,J:Liver yang rising with qi and blood rebellion,E_qi-counterflow,qi-counterflow
+671,J:Liver yang rising with qi and blood rebellion,E_blood-stasis,blood-stasis
+672,J:Liver yang rising with wind,E_liver,liver
+672,J:Liver yang rising with wind,E_yang-deficiency,yang-deficiency
+672,J:Liver yang rising with wind,E_wind,wind
+673,J:Liver yang rising with wind-phlegm,E_liver,liver
+673,J:Liver yang rising with wind-phlegm,E_yang-deficiency,yang-deficiency
+673,J:Liver yang rising with wind-phlegm,E_wind,wind
+673,J:Liver yang rising with wind-phlegm,E_phlegm,phlegm
+674,J:Liver yang transforming into wind,E_liver,liver
+674,J:Liver yang transforming into wind,E_yang-deficiency,yang-deficiency
+674,J:Liver yang transforming into wind,E_wind,wind
+675,J:Liver yin deficiency,E_liver,liver
+675,J:Liver yin deficiency,E_yin-deficiency,yin-deficiency
+676,J:Liver-gallbladder fire,E_liver,liver
+676,J:Liver-gallbladder fire,E_gallbladder,gallbladder
+676,J:Liver-gallbladder fire,E_fire,fire
+677,J:Liver-kidney deficiency,E_liver,liver
+677,J:Liver-kidney deficiency,E_kidney,kidney
+677,J:Liver-kidney deficiency,E_deficiency,deficiency
+678,J:Liver-kidney essence depletion,E_liver,liver
+678,J:Liver-kidney essence depletion,E_kidney,kidney
+678,J:Liver-kidney essence depletion,E_deficiency,deficiency
+679,J:Liver-kidney yin deficiency,E_liver,liver
+679,J:Liver-kidney yin deficiency,E_kidney,kidney
+679,J:Liver-kidney yin deficiency,E_yin-deficiency,yin-deficiency
+680,J:Liver-kidney yin deficiency with marrow depletion,E_liver,liver
+680,J:Liver-kidney yin deficiency with marrow depletion,E_kidney,kidney
+680,J:Liver-kidney yin deficiency with marrow depletion,E_yin-deficiency,yin-deficiency
+680,J:Liver-kidney yin deficiency with marrow depletion,E_deficiency,deficiency
+681,J:Liver-kidney yin deficiency with wind-phlegm,E_liver,liver
+681,J:Liver-kidney yin deficiency with wind-phlegm,E_kidney,kidney
+681,J:Liver-kidney yin deficiency with wind-phlegm,E_yin-deficiency,yin-deficiency
+681,J:Liver-kidney yin deficiency with wind-phlegm,E_wind,wind
+681,J:Liver-kidney yin deficiency with wind-phlegm,E_phlegm,phlegm
+682,J:Liver-kidney yin deficiency with wind-phlegm stirring upward,E_liver,liver
+682,J:Liver-kidney yin deficiency with wind-phlegm stirring upward,E_kidney,kidney
+682,J:Liver-kidney yin deficiency with wind-phlegm stirring upward,E_yin-deficiency,yin-deficiency
+682,J:Liver-kidney yin deficiency with wind-phlegm stirring upward,E_wind,wind
+682,J:Liver-kidney yin deficiency with wind-phlegm stirring upward,E_phlegm,phlegm
+683,J:Lung and Spleen qi deficiency,E_lung,lung
+683,J:Lung and Spleen qi deficiency,E_spleen,spleen
+683,J:Lung and Spleen qi deficiency,E_qi-deficiency,qi-deficiency
+684,J:Lung and stomach heat,E_lung,lung
+684,J:Lung and stomach heat,E_stomach,stomach
+684,J:Lung and stomach heat,E_heat,heat
+685,J:Lung failing to govern qi,E_lung,lung
+685,J:Lung failing to govern qi,E_qi-deficiency,qi-deficiency
+686,J:Lung heat,E_lung,lung
+686,J:Lung heat,E_heat,heat
+687,J:Lung heat stirring blood,E_lung,lung
+687,J:Lung heat stirring blood,E_heat,heat
+687,J:Lung heat stirring blood,E_blood-heat,blood-heat
+688,J:Lung qi and yin deficiency,E_lung,lung
+688,J:Lung qi and yin deficiency,E_qi-deficiency,qi-deficiency
+688,J:Lung qi and yin deficiency,E_yin-deficiency,yin-deficiency
+689,J:Lung qi deficiency,E_lung,lung
+689,J:Lung qi deficiency,E_qi-deficiency,qi-deficiency
+690,J:Lung qi deficiency with lingering pathogens,E_lung,lung
+690,J:Lung qi deficiency with lingering pathogens,E_qi-deficiency,qi-deficiency
+690,J:Lung qi deficiency with lingering pathogens,E_deficiency,deficiency
+691,J:Lung qi deficiency with wind-cold invading the nose,E_lung,lung
+691,J:Lung qi deficiency with wind-cold invading the nose,E_qi-deficiency,qi-deficiency
+691,J:Lung qi deficiency with wind-cold invading the nose,E_wind,wind
+691,J:Lung qi deficiency with wind-cold invading the nose,E_cold,cold
+691,J:Lung qi deficiency with wind-cold invading the nose,E_exterior,exterior
+692,J:Lung qi dysfunction,E_lung,lung
+692,J:Lung qi dysfunction,E_qi-stagnation,qi-stagnation
+693,J:Lung qi failing to descend,E_lung,lung
+693,J:Lung qi failing to descend,E_qi-counterflow,qi-counterflow
+694,J:Lung qi failing to diffuse,E_lung,lung
+694,J:Lung qi failing to diffuse,E_qi-stagnation,qi-stagnation
+695,J:Lung qi failing to disseminate,E_lung,lung
+695,J:Lung qi failing to disseminate,E_qi-deficiency,qi-deficiency
+696,J:Lung qi failing to regulate water passages,E_lung,lung
+696,J:Lung qi failing to regulate water passages,E_qi-stagnation,qi-stagnation
+696,J:Lung qi failing to regulate water passages,E_fluid-retention,fluid-retention
+697,J:Lung qi obstruction,E_lung,lung
+697,J:Lung qi obstruction,E_qi-stagnation,qi-stagnation
+698,J:Lung yin deficiency,E_lung,lung
+698,J:Lung yin deficiency,E_yin-deficiency,yin-deficiency
+699,J:Lung yin deficiency with deficient fire,E_lung,lung
+699,J:Lung yin deficiency with deficient fire,E_yin-deficiency,yin-deficiency
+699,J:Lung yin deficiency with deficient fire,E_fire,fire
+699,J:Lung yin deficiency with deficient fire,E_deficiency,deficiency
+700,J:Lung-spleen qi deficiency,E_lung,lung
+700,J:Lung-spleen qi deficiency,E_spleen,spleen
+700,J:Lung-spleen qi deficiency,E_qi-deficiency,qi-deficiency
+701,J:Malnourishment of the heart and spirit,E_heart,heart
+701,J:Malnourishment of the heart and spirit,E_deficiency,deficiency
+702,J:Malnutrition of sinews and vessels,E_sinew-bone,sinew-bone
+702,J:Malnutrition of sinews and vessels,E_blood-deficiency,blood-deficiency
+703,J:Malnutrition of tendons and vessels,E_blood-deficiency,blood-deficiency
+703,J:Malnutrition of tendons and vessels,E_deficiency,deficiency
+704,J:Marrow and brain malnutrition,E_brain,brain
+704,J:Marrow and brain malnutrition,E_deficiency,deficiency
+705,J:Marrow and essence insufficiency,E_kidney,kidney
+705,J:Marrow and essence insufficiency,E_yin-deficiency,yin-deficiency
+705,J:Marrow and essence insufficiency,E_deficiency,deficiency
+706,J:Marrow depletion,E_kidney,kidney
+706,J:Marrow depletion,E_deficiency,deficiency
+707,J:Marrow depletion and brain emptiness,E_kidney,kidney
+707,J:Marrow depletion and brain emptiness,E_brain,brain
+707,J:Marrow depletion and brain emptiness,E_deficiency,deficiency
+708,J:Marrow depletion and essence deficiency,E_kidney,kidney
+708,J:Marrow depletion and essence deficiency,E_deficiency,deficiency
+709,J:Marrow depletion and vessel obstruction,E_kidney,kidney
+709,J:Marrow depletion and vessel obstruction,E_deficiency,deficiency
+709,J:Marrow depletion and vessel obstruction,E_blood-stasis,blood-stasis
+710,J:Marrow sea emptiness,E_kidney,kidney
+710,J:Marrow sea emptiness,E_deficiency,deficiency
+711,J:Marrow sea insufficiency,E_kidney,kidney
+711,J:Marrow sea insufficiency,E_deficiency,deficiency
+712,J:Marrow-sea emptiness,E_kidney,kidney
+712,J:Marrow-sea emptiness,E_yin-deficiency,yin-deficiency
+712,J:Marrow-sea emptiness,E_deficiency,deficiency
+713,J:Marrow-sea insufficiency,E_kidney,kidney
+713,J:Marrow-sea insufficiency,E_deficiency,deficiency
+714,J:Meridian obstruction,E_meridian,meridian
+715,J:Meridian obstruction by blood stasis,E_meridian,meridian
+715,J:Meridian obstruction by blood stasis,E_blood-stasis,blood-stasis
+716,J:Middle qi deficiency with organ prolapse,E_qi-deficiency,qi-deficiency
+716,J:Middle qi deficiency with organ prolapse,E_spleen,spleen
+717,J:Muscle and tendon malnourishment,E_sinew-bone,sinew-bone
+717,J:Muscle and tendon malnourishment,E_deficiency,deficiency
+718,J:Obstruction of collaterals by blood stasis,E_blood-stasis,blood-stasis
+718,J:Obstruction of collaterals by blood stasis,E_meridian,meridian
+719,J:Obstruction of meridians,E_meridian,meridian
+719,J:Obstruction of meridians,E_qi-stagnation,qi-stagnation
+720,J:Obstruction of meridians and collaterals,E_meridian,meridian
+720,J:Obstruction of meridians and collaterals,E_qi-stagnation,qi-stagnation
+721,J:Orifice malnourishment,E_deficiency,deficiency
+722,J:Orifice malnutrition,E_heart,heart
+722,J:Orifice malnutrition,E_brain,brain
+722,J:Orifice malnutrition,E_deficiency,deficiency
+723,J:Orifices blocked by stasis,E_stasis,stasis
+723,J:Orifices blocked by stasis,E_brain,brain
+724,J:Pathogenic factors lurking,E_exterior,exterior
+724,J:Pathogenic factors lurking,E_interior,interior
+725,J:Pathogenic heat invading the exterior,E_exterior,exterior
+725,J:Pathogenic heat invading the exterior,E_heat,heat
+726,J:Pathogenic heat invading the heart,E_heat,heat
+726,J:Pathogenic heat invading the heart,E_heart,heart
+727,J:Pathogenic qi excess,E_excess,excess
+728,J:Pestilential qi invading the exterior,E_exterior,exterior
+728,J:Pestilential qi invading the exterior,E_toxin,toxin
+729,J:Phlegm and blood stasis binding the skin,E_phlegm,phlegm
+729,J:Phlegm and blood stasis binding the skin,E_blood-stasis,blood-stasis
+729,J:Phlegm and blood stasis binding the skin,E_skin,skin
+730,J:Phlegm and blood stasis blocking collaterals,E_phlegm,phlegm
+730,J:Phlegm and blood stasis blocking collaterals,E_blood-stasis,blood-stasis
+730,J:Phlegm and blood stasis blocking collaterals,E_meridian,meridian
+731,J:Phlegm and blood stasis blocking joints,E_phlegm,phlegm
+731,J:Phlegm and blood stasis blocking joints,E_blood-stasis,blood-stasis
+731,J:Phlegm and blood stasis blocking joints,E_sinew-bone,sinew-bone
+732,J:Phlegm and blood stasis blocking the joints,E_phlegm,phlegm
+732,J:Phlegm and blood stasis blocking the joints,E_blood-stasis,blood-stasis
+732,J:Phlegm and blood stasis blocking the joints,E_stasis,stasis
+733,J:Phlegm and blood stasis forming masses,E_phlegm,phlegm
+733,J:Phlegm and blood stasis forming masses,E_blood-stasis,blood-stasis
+733,J:Phlegm and blood stasis forming masses,E_stasis,stasis
+734,J:Phlegm and blood stasis mutually binding,E_phlegm,phlegm
+734,J:Phlegm and blood stasis mutually binding,E_blood-stasis,blood-stasis
+735,J:Phlegm and blood stasis obstructing collaterals,E_phlegm,phlegm
+735,J:Phlegm and blood stasis obstructing collaterals,E_blood-stasis,blood-stasis
+735,J:Phlegm and blood stasis obstructing collaterals,E_meridian,meridian
+736,J:Phlegm and blood stasis obstructing the collaterals,E_phlegm,phlegm
+736,J:Phlegm and blood stasis obstructing the collaterals,E_blood-stasis,blood-stasis
+736,J:Phlegm and blood stasis obstructing the collaterals,E_meridian,meridian
+737,J:Phlegm and blood stasis obstructing the lung collaterals,E_phlegm,phlegm
+737,J:Phlegm and blood stasis obstructing the lung collaterals,E_blood-stasis,blood-stasis
+737,J:Phlegm and blood stasis obstructing the lung collaterals,E_lung,lung
+737,J:Phlegm and blood stasis obstructing the lung collaterals,E_meridian,meridian
+738,J:Phlegm and dampness accumulating,E_phlegm,phlegm
+738,J:Phlegm and dampness accumulating,E_dampness,dampness
+739,J:Phlegm and stasis binding,E_phlegm,phlegm
+739,J:Phlegm and stasis binding,E_stasis,stasis
+740,J:Phlegm and stasis obstructing collaterals,E_phlegm,phlegm
+740,J:Phlegm and stasis obstructing collaterals,E_stasis,stasis
+740,J:Phlegm and stasis obstructing collaterals,E_meridian,meridian
+741,J:Phlegm confounding the clear orifices,E_phlegm,phlegm
+741,J:Phlegm confounding the clear orifices,E_heart,heart
+741,J:Phlegm confounding the clear orifices,E_brain,brain
+742,J:Phlegm confounding the mind,E_phlegm,phlegm
+742,J:Phlegm confounding the mind,E_heart,heart
+742,J:Phlegm confounding the mind,E_brain,brain
+743,J:Phlegm misting the heart orifices,E_phlegm,phlegm
+743,J:Phlegm misting the heart orifices,E_heart,heart
+743,J:Phlegm misting the heart orifices,E_interior,interior
+744,J:Phlegm misting the mind,E_phlegm,phlegm
+744,J:Phlegm misting the mind,E_heart,heart
+744,J:Phlegm misting the mind,E_brain,brain
+745,J:Phlegm obstructing lung,E_phlegm,phlegm
+745,J:Phlegm obstructing lung,E_lung,lung
+746,J:Phlegm obstructing lung qi,E_phlegm,phlegm
+746,J:Phlegm obstructing lung qi,E_lung,lung
+746,J:Phlegm obstructing lung qi,E_qi-stagnation,qi-stagnation
+747,J:Phlegm obstructing the airway,E_phlegm,phlegm
+747,J:Phlegm obstructing the airway,E_lung,lung
+748,J:Phlegm obstructing the airways,E_phlegm,phlegm
+748,J:Phlegm obstructing the airways,E_lung,lung
+749,J:Phlegm obstructing the collaterals,E_phlegm,phlegm
+749,J:Phlegm obstructing the collaterals,E_meridian,meridian
+750,J:Phlegm obstructing the mind,E_phlegm,phlegm
+750,J:Phlegm obstructing the mind,E_heart,heart
+750,J:Phlegm obstructing the mind,E_brain,brain
+751,J:Phlegm obstructing the orifices,E_phlegm,phlegm
+751,J:Phlegm obstructing the orifices,E_interior,interior
+751,J:Phlegm obstructing the orifices,E_heart,heart
+752,J:Phlegm turbidity obstructing the lung,E_phlegm,phlegm
+752,J:Phlegm turbidity obstructing the lung,E_interior,interior
+752,J:Phlegm turbidity obstructing the lung,E_lung,lung
+753,J:Phlegm turbidity obstructing the orifices,E_phlegm,phlegm
+753,J:Phlegm turbidity obstructing the orifices,E_interior,interior
+753,J:Phlegm turbidity obstructing the orifices,E_brain,brain
+754,J:Phlegm-clouding the clear orifices,E_phlegm,phlegm
+754,J:Phlegm-clouding the clear orifices,E_brain,brain
+755,J:Phlegm-clouding the orifices,E_phlegm,phlegm
+755,J:Phlegm-clouding the orifices,E_brain,brain
+756,J:Phlegm-damp accumulation,E_phlegm,phlegm
+756,J:Phlegm-damp accumulation,E_dampness,dampness
+757,J:Phlegm-damp and toxin accumulation,E_phlegm,phlegm
+757,J:Phlegm-damp and toxin accumulation,E_dampness,dampness
+757,J:Phlegm-damp and toxin accumulation,E_toxin,toxin
+758,J:Phlegm-damp coagulating in the intestines,E_phlegm,phlegm
+758,J:Phlegm-damp coagulating in the intestines,E_dampness,dampness
+758,J:Phlegm-damp coagulating in the intestines,E_intestine,intestine
+759,J:Phlegm-damp obstructing collaterals,E_phlegm,phlegm
+759,J:Phlegm-damp obstructing collaterals,E_dampness,dampness
+759,J:Phlegm-damp obstructing collaterals,E_meridian,meridian
+760,J:Phlegm-damp obstructing lung,E_phlegm,phlegm
+760,J:Phlegm-damp obstructing lung,E_dampness,dampness
+760,J:Phlegm-damp obstructing lung,E_lung,lung
+761,J:Phlegm-damp obstructing the chest,E_phlegm,phlegm
+761,J:Phlegm-damp obstructing the chest,E_dampness,dampness
+761,J:Phlegm-damp obstructing the chest,E_chest,chest
+762,J:Phlegm-damp obstructing the collaterals,E_phlegm,phlegm
+762,J:Phlegm-damp obstructing the collaterals,E_dampness,dampness
+762,J:Phlegm-damp obstructing the collaterals,E_meridian,meridian
+763,J:Phlegm-damp obstructing the meridians,E_phlegm,phlegm
+763,J:Phlegm-damp obstructing the meridians,E_dampness,dampness
+763,J:Phlegm-damp obstructing the meridians,E_meridian,meridian
+764,J:Phlegm-damp obstructing the middle,E_phlegm,phlegm
+764,J:Phlegm-damp obstructing the middle,E_dampness,dampness
+764,J:Phlegm-damp obstructing the middle,E_interior,interior
+765,J:Phlegm-damp obstructing the uterus,E_phlegm,phlegm
+765,J:Phlegm-damp obstructing the uterus,E_dampness,dampness
+765,J:Phlegm-damp obstructing the uterus,E_interior,interior
+766,J:Phlegm-damp obstruction,E_phlegm,phlegm
+766,J:Phlegm-damp obstruction,E_dampness,dampness
+767,J:Phlegm-damp transforming into heat,E_phlegm,phlegm
+767,J:Phlegm-damp transforming into heat,E_dampness,dampness
+767,J:Phlegm-damp transforming into heat,E_heat,heat
+768,J:Phlegm-dampness accumulating,E_phlegm,phlegm
+768,J:Phlegm-dampness accumulating,E_dampness,dampness
+769,J:Phlegm-dampness accumulating and binding,E_phlegm,phlegm
+769,J:Phlegm-dampness accumulating and binding,E_dampness,dampness
+770,J:Phlegm-dampness accumulating and binding in the head,E_phlegm,phlegm
+770,J:Phlegm-dampness accumulating and binding in the head,E_dampness,dampness
+770,J:Phlegm-dampness accumulating and binding in the head,E_brain,brain
+771,J:Phlegm-dampness accumulating and disturbing the thoroughfare and conception vessels,E_phlegm,phlegm
+771,J:Phlegm-dampness accumulating and disturbing the thoroughfare and conception vessels,E_dampness,dampness
+771,J:Phlegm-dampness accumulating and disturbing the thoroughfare and conception vessels,E_interior,interior
+772,J:Phlegm-dampness accumulating and forming masses,E_phlegm,phlegm
+772,J:Phlegm-dampness accumulating and forming masses,E_dampness,dampness
+772,J:Phlegm-dampness accumulating and forming masses,E_stasis,stasis
+773,J:Phlegm-dampness accumulating and forming nodules,E_phlegm,phlegm
+773,J:Phlegm-dampness accumulating and forming nodules,E_dampness,dampness
+774,J:Phlegm-dampness accumulating and obstructing the clear orifices,E_phlegm,phlegm
+774,J:Phlegm-dampness accumulating and obstructing the clear orifices,E_dampness,dampness
+774,J:Phlegm-dampness accumulating and obstructing the clear orifices,E_brain,brain
+775,J:Phlegm-dampness accumulating and stirring up fire,E_phlegm,phlegm
+775,J:Phlegm-dampness accumulating and stirring up fire,E_dampness,dampness
+775,J:Phlegm-dampness accumulating and stirring up fire,E_fire,fire
+776,J:Phlegm-dampness accumulating in bones,E_phlegm,phlegm
+776,J:Phlegm-dampness accumulating in bones,E_dampness,dampness
+776,J:Phlegm-dampness accumulating in bones,E_sinew-bone,sinew-bone
+777,J:Phlegm-dampness accumulating in the intestines,E_phlegm,phlegm
+777,J:Phlegm-dampness accumulating in the intestines,E_dampness,dampness
+777,J:Phlegm-dampness accumulating in the intestines,E_intestine,intestine
+778,J:Phlegm-dampness accumulating in the lung,E_phlegm,phlegm
+778,J:Phlegm-dampness accumulating in the lung,E_dampness,dampness
+778,J:Phlegm-dampness accumulating in the lung,E_lung,lung
+779,J:Phlegm-dampness accumulating internally,E_phlegm,phlegm
+779,J:Phlegm-dampness accumulating internally,E_dampness,dampness
+779,J:Phlegm-dampness accumulating internally,E_interior,interior
+780,J:Phlegm-dampness accumulation,E_phlegm,phlegm
+780,J:Phlegm-dampness accumulation,E_dampness,dampness
+781,J:Phlegm-dampness and blood stasis obstructing collaterals,E_phlegm,phlegm
+781,J:Phlegm-dampness and blood stasis obstructing collaterals,E_dampness,dampness
+781,J:Phlegm-dampness and blood stasis obstructing collaterals,E_blood-stasis,blood-stasis
+781,J:Phlegm-dampness and blood stasis obstructing collaterals,E_meridian,meridian
+782,J:Phlegm-dampness and heat-toxin accumulation,E_phlegm,phlegm
+782,J:Phlegm-dampness and heat-toxin accumulation,E_dampness,dampness
+782,J:Phlegm-dampness and heat-toxin accumulation,E_heat,heat
+782,J:Phlegm-dampness and heat-toxin accumulation,E_toxin,toxin
+783,J:Phlegm-dampness and qi stagnation,E_phlegm,phlegm
+783,J:Phlegm-dampness and qi stagnation,E_dampness,dampness
+783,J:Phlegm-dampness and qi stagnation,E_qi-stagnation,qi-stagnation
+784,J:Phlegm-dampness and toxin accumulation,E_phlegm,phlegm
+784,J:Phlegm-dampness and toxin accumulation,E_dampness,dampness
+784,J:Phlegm-dampness and toxin accumulation,E_toxin,toxin
+785,J:Phlegm-dampness congealing,E_phlegm,phlegm
+785,J:Phlegm-dampness congealing,E_dampness,dampness
+786,J:Phlegm-dampness congealing and binding,E_phlegm,phlegm
+786,J:Phlegm-dampness congealing and binding,E_dampness,dampness
+787,J:Phlegm-dampness obstructing collaterals,E_phlegm,phlegm
+787,J:Phlegm-dampness obstructing collaterals,E_dampness,dampness
+787,J:Phlegm-dampness obstructing collaterals,E_meridian,meridian
+788,J:Phlegm-dampness obstructing the airway,E_phlegm,phlegm
+788,J:Phlegm-dampness obstructing the airway,E_dampness,dampness
+788,J:Phlegm-dampness obstructing the airway,E_interior,interior
+788,J:Phlegm-dampness obstructing the airway,E_lung,lung
+789,J:Phlegm-dampness obstructing the clear orifices,E_phlegm,phlegm
+789,J:Phlegm-dampness obstructing the clear orifices,E_dampness,dampness
+789,J:Phlegm-dampness obstructing the clear orifices,E_brain,brain
+790,J:Phlegm-dampness obstructing the collaterals,E_phlegm,phlegm
+790,J:Phlegm-dampness obstructing the collaterals,E_dampness,dampness
+790,J:Phlegm-dampness obstructing the collaterals,E_meridian,meridian
+791,J:Phlegm-dampness obstructing the lung,E_phlegm,phlegm
+791,J:Phlegm-dampness obstructing the lung,E_dampness,dampness
+791,J:Phlegm-dampness obstructing the lung,E_lung,lung
+792,J:Phlegm-dampness obstructing the middle,E_phlegm,phlegm
+792,J:Phlegm-dampness obstructing the middle,E_dampness,dampness
+792,J:Phlegm-dampness obstructing the middle,E_interior,interior
+793,J:Phlegm-dampness obstructing the network vessels,E_phlegm,phlegm
+793,J:Phlegm-dampness obstructing the network vessels,E_dampness,dampness
+793,J:Phlegm-dampness obstructing the network vessels,E_meridian,meridian
+794,J:Phlegm-dampness obstructing the uterus,E_phlegm,phlegm
+794,J:Phlegm-dampness obstructing the uterus,E_dampness,dampness
+794,J:Phlegm-dampness obstructing the uterus,E_interior,interior
+795,J:Phlegm-dampness obstruction,E_phlegm,phlegm
+795,J:Phlegm-dampness obstruction,E_dampness,dampness
+796,J:Phlegm-fire accumulating and binding,E_phlegm,phlegm
+796,J:Phlegm-fire accumulating and binding,E_fire,fire
+796,J:Phlegm-fire accumulating and binding,E_constraint,constraint
+797,J:Phlegm-fire clouding the mind,E_phlegm,phlegm
+797,J:Phlegm-fire clouding the mind,E_fire,fire
+797,J:Phlegm-fire clouding the mind,E_brain,brain
+798,J:Phlegm-fire disturbing the heart,E_phlegm,phlegm
+798,J:Phlegm-fire disturbing the heart,E_fire,fire
+798,J:Phlegm-fire disturbing the heart,E_heart,heart
+799,J:Phlegm-fire disturbing the mind,E_phlegm,phlegm
+799,J:Phlegm-fire disturbing the mind,E_fire,fire
+799,J:Phlegm-fire disturbing the mind,E_heart,heart
+800,J:Phlegm-fire harassing the heart,E_phlegm,phlegm
+800,J:Phlegm-fire harassing the heart,E_fire,fire
+800,J:Phlegm-fire harassing the heart,E_heart,heart
+801,J:Phlegm-fire harassing the interior,E_interior,interior
+801,J:Phlegm-fire harassing the interior,E_fire,fire
+801,J:Phlegm-fire harassing the interior,E_phlegm,phlegm
+802,J:Phlegm-fire obstructing the collaterals,E_phlegm,phlegm
+802,J:Phlegm-fire obstructing the collaterals,E_fire,fire
+802,J:Phlegm-fire obstructing the collaterals,E_meridian,meridian
+803,J:Phlegm-fire obstructing the orifices,E_phlegm,phlegm
+803,J:Phlegm-fire obstructing the orifices,E_fire,fire
+803,J:Phlegm-fire obstructing the orifices,E_interior,interior
+804,J:Phlegm-fire stirring internally,E_phlegm,phlegm
+804,J:Phlegm-fire stirring internally,E_fire,fire
+804,J:Phlegm-fire stirring internally,E_interior,interior
+805,J:Phlegm-fluid obstructing the lung,E_phlegm,phlegm
+805,J:Phlegm-fluid obstructing the lung,E_fluid-retention,fluid-retention
+805,J:Phlegm-fluid obstructing the lung,E_lung,lung
+806,J:Phlegm-fluid retention,E_phlegm,phlegm
+806,J:Phlegm-fluid retention,E_fluid-retention,fluid-retention
+807,J:Phlegm-heat accumulating and obstructing,E_phlegm,phlegm
+807,J:Phlegm-heat accumulating and obstructing,E_heat,heat
+808,J:Phlegm-heat accumulating and obstructing the nasal orifices,E_phlegm,phlegm
+808,J:Phlegm-heat accumulating and obstructing the nasal orifices,E_heat,heat
+808,J:Phlegm-heat accumulating and obstructing the nasal orifices,E_interior,interior
+809,J:Phlegm-heat accumulation,E_phlegm,phlegm
+809,J:Phlegm-heat accumulation,E_heat,heat
+810,J:Phlegm-heat clouding the mind,E_phlegm,phlegm
+810,J:Phlegm-heat clouding the mind,E_heat,heat
+810,J:Phlegm-heat clouding the mind,E_heart,heart
+810,J:Phlegm-heat clouding the mind,E_brain,brain
+811,J:Phlegm-heat clouding the orifices,E_phlegm,phlegm
+811,J:Phlegm-heat clouding the orifices,E_heat,heat
+811,J:Phlegm-heat clouding the orifices,E_brain,brain
+812,J:Phlegm-heat disturbing the heart,E_phlegm,phlegm
+812,J:Phlegm-heat disturbing the heart,E_heat,heat
+812,J:Phlegm-heat disturbing the heart,E_heart,heart
+813,J:Phlegm-heat disturbing the interior,E_phlegm,phlegm
+813,J:Phlegm-heat disturbing the interior,E_heat,heat
+813,J:Phlegm-heat disturbing the interior,E_interior,interior
+814,J:Phlegm-heat harassing the heart,E_phlegm,phlegm
+814,J:Phlegm-heat harassing the heart,E_heat,heat
+814,J:Phlegm-heat harassing the heart,E_heart,heart
+815,J:Phlegm-heat harassing the mind,E_phlegm,phlegm
+815,J:Phlegm-heat harassing the mind,E_heat,heat
+815,J:Phlegm-heat harassing the mind,E_heart,heart
+816,J:Phlegm-heat harassing the upper body,E_phlegm,phlegm
+816,J:Phlegm-heat harassing the upper body,E_heat,heat
+817,J:Phlegm-heat obstructing collaterals,E_phlegm,phlegm
+817,J:Phlegm-heat obstructing collaterals,E_heat,heat
+817,J:Phlegm-heat obstructing collaterals,E_meridian,meridian
+818,J:Phlegm-heat obstructing lung,E_phlegm,phlegm
+818,J:Phlegm-heat obstructing lung,E_heat,heat
+818,J:Phlegm-heat obstructing lung,E_lung,lung
+819,J:Phlegm-heat obstructing the collaterals,E_phlegm,phlegm
+819,J:Phlegm-heat obstructing the collaterals,E_heat,heat
+819,J:Phlegm-heat obstructing the collaterals,E_meridian,meridian
+820,J:Phlegm-heat obstructing the esophagus,E_phlegm,phlegm
+820,J:Phlegm-heat obstructing the esophagus,E_heat,heat
+820,J:Phlegm-heat obstructing the esophagus,E_interior,interior
+821,J:Phlegm-heat obstructing the lung,E_phlegm,phlegm
+821,J:Phlegm-heat obstructing the lung,E_heat,heat
+821,J:Phlegm-heat obstructing the lung,E_lung,lung
+822,J:Phlegm-heat obstructing the middle,E_phlegm,phlegm
+822,J:Phlegm-heat obstructing the middle,E_heat,heat
+822,J:Phlegm-heat obstructing the middle,E_interior,interior
+823,J:Phlegm-heat obstructing the orifices,E_phlegm,phlegm
+823,J:Phlegm-heat obstructing the orifices,E_heat,heat
+823,J:Phlegm-heat obstructing the orifices,E_interior,interior
+824,J:Phlegm-heat stirring wind,E_phlegm,phlegm
+824,J:Phlegm-heat stirring wind,E_heat,heat
+824,J:Phlegm-heat stirring wind,E_wind,wind
+825,J:Phlegm-stasis blocking collaterals,E_phlegm,phlegm
+825,J:Phlegm-stasis blocking collaterals,E_blood-stasis,blood-stasis
+825,J:Phlegm-stasis blocking collaterals,E_meridian,meridian
+826,J:Phlegm-stasis obstructing collaterals,E_phlegm,phlegm
+826,J:Phlegm-stasis obstructing collaterals,E_blood-stasis,blood-stasis
+826,J:Phlegm-stasis obstructing collaterals,E_meridian,meridian
+827,J:Phlegm-toxin accumulation,E_phlegm,phlegm
+827,J:Phlegm-toxin accumulation,E_toxin,toxin
+828,J:Phlegm-toxin and blood stasis congealing in bone,E_phlegm,phlegm
+828,J:Phlegm-toxin and blood stasis congealing in bone,E_toxin,toxin
+828,J:Phlegm-toxin and blood stasis congealing in bone,E_blood-stasis,blood-stasis
+828,J:Phlegm-toxin and blood stasis congealing in bone,E_sinew-bone,sinew-bone
+829,J:Phlegm-turbidity,E_phlegm,phlegm
+830,J:Phlegm-turbidity accumulating and binding,E_phlegm,phlegm
+830,J:Phlegm-turbidity accumulating and binding,E_dampness,dampness
+831,J:Phlegm-turbidity accumulation,E_phlegm,phlegm
+831,J:Phlegm-turbidity accumulation,E_dampness,dampness
+832,J:Phlegm-turbidity and blood stasis,E_phlegm,phlegm
+832,J:Phlegm-turbidity and blood stasis,E_dampness,dampness
+832,J:Phlegm-turbidity and blood stasis,E_blood-stasis,blood-stasis
+833,J:Phlegm-turbidity and blood stasis mutually binding,E_phlegm,phlegm
+833,J:Phlegm-turbidity and blood stasis mutually binding,E_dampness,dampness
+833,J:Phlegm-turbidity and blood stasis mutually binding,E_blood-stasis,blood-stasis
+834,J:Phlegm-turbidity and blood stasis obstructing collaterals,E_phlegm,phlegm
+834,J:Phlegm-turbidity and blood stasis obstructing collaterals,E_dampness,dampness
+834,J:Phlegm-turbidity and blood stasis obstructing collaterals,E_blood-stasis,blood-stasis
+834,J:Phlegm-turbidity and blood stasis obstructing collaterals,E_interior,interior
+835,J:Phlegm-turbidity and toxin accumulation,E_phlegm,phlegm
+835,J:Phlegm-turbidity and toxin accumulation,E_toxin,toxin
+836,J:Phlegm-turbidity binding in the lung,E_phlegm,phlegm
+836,J:Phlegm-turbidity binding in the lung,E_interior,interior
+836,J:Phlegm-turbidity binding in the lung,E_lung,lung
+837,J:Phlegm-turbidity blocking the collaterals,E_phlegm,phlegm
+837,J:Phlegm-turbidity blocking the collaterals,E_meridian,meridian
+838,J:Phlegm-turbidity blocking vessels,E_phlegm,phlegm
+838,J:Phlegm-turbidity blocking vessels,E_dampness,dampness
+838,J:Phlegm-turbidity blocking vessels,E_interior,interior
+838,J:Phlegm-turbidity blocking vessels,E_meridian,meridian
+839,J:Phlegm-turbidity clouding the clear orifices,E_phlegm,phlegm
+839,J:Phlegm-turbidity clouding the clear orifices,E_brain,brain
+840,J:Phlegm-turbidity clouding the heart orifices,E_phlegm,phlegm
+840,J:Phlegm-turbidity clouding the heart orifices,E_heart,heart
+840,J:Phlegm-turbidity clouding the heart orifices,E_interior,interior
+841,J:Phlegm-turbidity clouding the mind,E_phlegm,phlegm
+841,J:Phlegm-turbidity clouding the mind,E_interior,interior
+841,J:Phlegm-turbidity clouding the mind,E_heart,heart
+842,J:Phlegm-turbidity clouding the orifices,E_phlegm,phlegm
+842,J:Phlegm-turbidity clouding the orifices,E_brain,brain
+843,J:Phlegm-turbidity congealing and binding,E_phlegm,phlegm
+843,J:Phlegm-turbidity congealing and binding,E_dampness,dampness
+844,J:Phlegm-turbidity disturbing the clear orifices,E_phlegm,phlegm
+844,J:Phlegm-turbidity disturbing the clear orifices,E_interior,interior
+844,J:Phlegm-turbidity disturbing the clear orifices,E_heart,heart
+845,J:Phlegm-turbidity disturbing the heart,E_phlegm,phlegm
+845,J:Phlegm-turbidity disturbing the heart,E_heart,heart
+846,J:Phlegm-turbidity intermingling with stasis,E_phlegm,phlegm
+846,J:Phlegm-turbidity intermingling with stasis,E_dampness,dampness
+846,J:Phlegm-turbidity intermingling with stasis,E_stasis,stasis
+847,J:Phlegm-turbidity obstructing collaterals,E_phlegm,phlegm
+847,J:Phlegm-turbidity obstructing collaterals,E_interior,interior
+847,J:Phlegm-turbidity obstructing collaterals,E_meridian,meridian
+848,J:Phlegm-turbidity obstructing lung,E_phlegm,phlegm
+848,J:Phlegm-turbidity obstructing lung,E_lung,lung
+849,J:Phlegm-turbidity obstructing orifices,E_phlegm,phlegm
+849,J:Phlegm-turbidity obstructing orifices,E_interior,interior
+849,J:Phlegm-turbidity obstructing orifices,E_brain,brain
+850,J:Phlegm-turbidity obstructing the chest,E_phlegm,phlegm
+850,J:Phlegm-turbidity obstructing the chest,E_chest,chest
+851,J:Phlegm-turbidity obstructing the collaterals,E_phlegm,phlegm
+851,J:Phlegm-turbidity obstructing the collaterals,E_interior,interior
+851,J:Phlegm-turbidity obstructing the collaterals,E_meridian,meridian
+852,J:Phlegm-turbidity obstructing the heart,E_phlegm,phlegm
+852,J:Phlegm-turbidity obstructing the heart,E_interior,interior
+852,J:Phlegm-turbidity obstructing the heart,E_heart,heart
+853,J:Phlegm-turbidity obstructing the heart vessels,E_phlegm,phlegm
+853,J:Phlegm-turbidity obstructing the heart vessels,E_interior,interior
+853,J:Phlegm-turbidity obstructing the heart vessels,E_heart,heart
+854,J:Phlegm-turbidity obstructing the interior,E_phlegm,phlegm
+854,J:Phlegm-turbidity obstructing the interior,E_interior,interior
+855,J:Phlegm-turbidity obstructing the lung,E_phlegm,phlegm
+855,J:Phlegm-turbidity obstructing the lung,E_lung,lung
+856,J:Phlegm-turbidity obstructing the orifices,E_phlegm,phlegm
+856,J:Phlegm-turbidity obstructing the orifices,E_interior,interior
+856,J:Phlegm-turbidity obstructing the orifices,E_brain,brain
+857,J:Phlegm-turbidity obstructing vessels,E_phlegm,phlegm
+857,J:Phlegm-turbidity obstructing vessels,E_interior,interior
+858,J:Qi and blood chaos,E_qi-stagnation,qi-stagnation
+858,J:Qi and blood chaos,E_blood-stasis,blood-stasis
+859,J:Qi and blood chaotic movement,E_qi-counterflow,qi-counterflow
+859,J:Qi and blood chaotic movement,E_blood-heat,blood-heat
+860,J:Qi and blood consumption,E_qi-deficiency,qi-deficiency
+860,J:Qi and blood consumption,E_blood-deficiency,blood-deficiency
+861,J:Qi and blood deficiency,E_qi-deficiency,qi-deficiency
+861,J:Qi and blood deficiency,E_blood-deficiency,blood-deficiency
+862,J:Qi and blood deficiency failing to nourish sinews,E_qi-deficiency,qi-deficiency
+862,J:Qi and blood deficiency failing to nourish sinews,E_blood-deficiency,blood-deficiency
+862,J:Qi and blood deficiency failing to nourish sinews,E_sinew-bone,sinew-bone
+863,J:Qi and blood deficiency failing to nourish the brain,E_qi-deficiency,qi-deficiency
+863,J:Qi and blood deficiency failing to nourish the brain,E_blood-deficiency,blood-deficiency
+863,J:Qi and blood deficiency failing to nourish the brain,E_brain,brain
+864,J:Qi and blood deficiency failing to nourish the fetus,E_qi-deficiency,qi-deficiency
+864,J:Qi and blood deficiency failing to nourish the fetus,E_blood-deficiency,blood-deficiency
+865,J:Qi and blood deficiency with phlegm obstruction,E_qi-deficiency,qi-deficiency
+865,J:Qi and blood deficiency with phlegm obstruction,E_blood-deficiency,blood-deficiency
+865,J:Qi and blood deficiency with phlegm obstruction,E_phlegm,phlegm
+866,J:Qi and blood deficiency with phlegm-damp accumulation,E_qi-deficiency,qi-deficiency
+866,J:Qi and blood deficiency with phlegm-damp accumulation,E_blood-deficiency,blood-deficiency
+866,J:Qi and blood deficiency with phlegm-damp accumulation,E_phlegm,phlegm
+866,J:Qi and blood deficiency with phlegm-damp accumulation,E_dampness,dampness
+867,J:Qi and blood deficiency with toxin retention,E_qi-deficiency,qi-deficiency
+867,J:Qi and blood deficiency with toxin retention,E_blood-deficiency,blood-deficiency
+867,J:Qi and blood deficiency with toxin retention,E_toxin,toxin
+868,J:Qi and blood depletion,E_qi-deficiency,qi-deficiency
+868,J:Qi and blood depletion,E_blood-deficiency,blood-deficiency
+869,J:Qi and blood depletion failing to moisten,E_qi-deficiency,qi-deficiency
+869,J:Qi and blood depletion failing to moisten,E_blood-deficiency,blood-deficiency
+870,J:Qi and blood depletion failing to nourish skin and vessels,E_qi-deficiency,qi-deficiency
+870,J:Qi and blood depletion failing to nourish skin and vessels,E_blood-deficiency,blood-deficiency
+870,J:Qi and blood depletion failing to nourish skin and vessels,E_skin,skin
+871,J:Qi and blood depletion failing to nourish the eyes,E_qi-deficiency,qi-deficiency
+871,J:Qi and blood depletion failing to nourish the eyes,E_blood-deficiency,blood-deficiency
+871,J:Qi and blood depletion failing to nourish the eyes,E_deficiency,deficiency
+872,J:Qi and blood depletion leading to collapse,E_qi-deficiency,qi-deficiency
+872,J:Qi and blood depletion leading to collapse,E_blood-deficiency,blood-deficiency
+872,J:Qi and blood depletion leading to collapse,E_deficiency,deficiency
+873,J:Qi and blood disharmony,E_qi-stagnation,qi-stagnation
+873,J:Qi and blood disharmony,E_blood-stasis,blood-stasis
+874,J:Qi and blood insufficiency,E_qi-deficiency,qi-deficiency
+874,J:Qi and blood insufficiency,E_blood-deficiency,blood-deficiency
+875,J:Qi and blood insufficiency failing to nourish the eyes,E_qi-deficiency,qi-deficiency
+875,J:Qi and blood insufficiency failing to nourish the eyes,E_blood-deficiency,blood-deficiency
+876,J:Qi and blood insufficiency failing to nourish the gums and bone,E_qi-deficiency,qi-deficiency
+876,J:Qi and blood insufficiency failing to nourish the gums and bone,E_blood-deficiency,blood-deficiency
+876,J:Qi and blood insufficiency failing to nourish the gums and bone,E_sinew-bone,sinew-bone
+877,J:Qi and blood stagnating,E_qi-stagnation,qi-stagnation
+877,J:Qi and blood stagnating,E_blood-stasis,blood-stasis
+878,J:Qi and blood stagnation,E_qi-stagnation,qi-stagnation
+878,J:Qi and blood stagnation,E_blood-stasis,blood-stasis
+879,J:Qi and blood stagnation in the head,E_brain,brain
+879,J:Qi and blood stagnation in the head,E_qi-stagnation,qi-stagnation
+879,J:Qi and blood stagnation in the head,E_blood-stasis,blood-stasis
+880,J:Qi and blood stasis,E_qi-stagnation,qi-stagnation
+880,J:Qi and blood stasis,E_blood-stasis,blood-stasis
+881,J:Qi and blood stasis blocking the meridians,E_qi-stagnation,qi-stagnation
+881,J:Qi and blood stasis blocking the meridians,E_blood-stasis,blood-stasis
+881,J:Qi and blood stasis blocking the meridians,E_meridian,meridian
+882,J:Qi and blood stasis obstructing the hair orifices,E_qi-stagnation,qi-stagnation
+882,J:Qi and blood stasis obstructing the hair orifices,E_blood-stasis,blood-stasis
+883,J:Qi and nutrient phases affected,E_qi-stagnation,qi-stagnation
+883,J:Qi and nutrient phases affected,E_blood-stasis,blood-stasis
+884,J:Qi and yin deficiency,E_qi-deficiency,qi-deficiency
+884,J:Qi and yin deficiency,E_yin-deficiency,yin-deficiency
+885,J:Qi and yin deficiency of lung,E_lung,lung
+885,J:Qi and yin deficiency of lung,E_qi-deficiency,qi-deficiency
+885,J:Qi and yin deficiency of lung,E_yin-deficiency,yin-deficiency
+886,J:Qi and yin deficiency of the lung,E_lung,lung
+886,J:Qi and yin deficiency of the lung,E_qi-deficiency,qi-deficiency
+886,J:Qi and yin deficiency of the lung,E_yin-deficiency,yin-deficiency
+887,J:Qi and yin deficiency with blood stasis,E_qi-deficiency,qi-deficiency
+887,J:Qi and yin deficiency with blood stasis,E_yin-deficiency,yin-deficiency
+887,J:Qi and yin deficiency with blood stasis,E_blood-stasis,blood-stasis
+888,J:Qi and yin deficiency with dryness-heat,E_qi-deficiency,qi-deficiency
+888,J:Qi and yin deficiency with dryness-heat,E_yin-deficiency,yin-deficiency
+888,J:Qi and yin deficiency with dryness-heat,E_dryness,dryness
+888,J:Qi and yin deficiency with dryness-heat,E_heat,heat
+889,J:Qi and yin deficiency with lingering pathogen,E_qi-deficiency,qi-deficiency
+889,J:Qi and yin deficiency with lingering pathogen,E_yin-deficiency,yin-deficiency
+889,J:Qi and yin deficiency with lingering pathogen,E_deficiency,deficiency
+889,J:Qi and yin deficiency with lingering pathogen,E_excess,excess
+890,J:Qi and yin depletion,E_qi-deficiency,qi-deficiency
+890,J:Qi and yin depletion,E_yin-deficiency,yin-deficiency
+891,J:Qi and yin depletion with collapse of yang,E_qi-deficiency,qi-deficiency
+891,J:Qi and yin depletion with collapse of yang,E_yin-deficiency,yin-deficiency
+891,J:Qi and yin depletion with collapse of yang,E_yang-deficiency,yang-deficiency
+892,J:Qi and ying/nutrient aspect involvement,E_heat,heat
+894,J:Qi deficiency,E_qi-deficiency,qi-deficiency
+895,J:Qi deficiency and blood stasis,E_qi-deficiency,qi-deficiency
+895,J:Qi deficiency and blood stasis,E_blood-stasis,blood-stasis
+896,J:Qi deficiency and toxic heat,E_qi-deficiency,qi-deficiency
+896,J:Qi deficiency and toxic heat,E_heat,heat
+896,J:Qi deficiency and toxic heat,E_toxin,toxin
+897,J:Qi deficiency failing to contain blood,E_qi-deficiency,qi-deficiency
+898,J:Qi deficiency failing to control blood,E_qi-deficiency,qi-deficiency
+899,J:Qi deficiency failing to move blood,E_qi-deficiency,qi-deficiency
+899,J:Qi deficiency failing to move blood,E_blood-stasis,blood-stasis
+900,J:Qi deficiency of heart and spleen,E_heart,heart
+900,J:Qi deficiency of heart and spleen,E_spleen,spleen
+900,J:Qi deficiency of heart and spleen,E_qi-deficiency,qi-deficiency
+901,J:Qi deficiency with blood stasis,E_qi-deficiency,qi-deficiency
+901,J:Qi deficiency with blood stasis,E_blood-stasis,blood-stasis
+902,J:Qi failing to govern respiration,E_lung,lung
+902,J:Qi failing to govern respiration,E_qi-deficiency,qi-deficiency
+903,J:Qi stagnation,E_qi-stagnation,qi-stagnation
+904,J:Qi stagnation and blood stasis forming masses,E_qi-stagnation,qi-stagnation
+904,J:Qi stagnation and blood stasis forming masses,E_blood-stasis,blood-stasis
+904,J:Qi stagnation and blood stasis forming masses,E_stasis,stasis
+905,J:Qi stagnation and blood stasis obstructing collaterals,E_qi-stagnation,qi-stagnation
+905,J:Qi stagnation and blood stasis obstructing collaterals,E_blood-stasis,blood-stasis
+905,J:Qi stagnation and blood stasis obstructing collaterals,E_meridian,meridian
+906,J:Qi stagnation and blood stasis obstructing the diaphragm,E_qi-stagnation,qi-stagnation
+906,J:Qi stagnation and blood stasis obstructing the diaphragm,E_blood-stasis,blood-stasis
+906,J:Qi stagnation and blood stasis obstructing the diaphragm,E_chest,chest
+907,J:Qi stagnation and phlegm accumulation,E_qi-stagnation,qi-stagnation
+907,J:Qi stagnation and phlegm accumulation,E_phlegm,phlegm
+908,J:Qi stagnation and phlegm coagulation,E_qi-stagnation,qi-stagnation
+908,J:Qi stagnation and phlegm coagulation,E_phlegm,phlegm
+909,J:Qi stagnation and phlegm obstruction,E_qi-stagnation,qi-stagnation
+909,J:Qi stagnation and phlegm obstruction,E_phlegm,phlegm
+910,J:Qi stagnation leading to blood stasis,E_qi-stagnation,qi-stagnation
+910,J:Qi stagnation leading to blood stasis,E_blood-stasis,blood-stasis
+911,J:Qi stagnation transforming into fire,E_qi-stagnation,qi-stagnation
+911,J:Qi stagnation transforming into fire,E_fire,fire
+912,J:Qi stagnation with blood stasis,E_qi-stagnation,qi-stagnation
+912,J:Qi stagnation with blood stasis,E_blood-stasis,blood-stasis
+913,J:Qi transformation dysfunction of the bladder,E_bladder,bladder
+913,J:Qi transformation dysfunction of the bladder,E_qi-deficiency,qi-deficiency
+914,J:Qi transformation failing,E_qi-deficiency,qi-deficiency
+915,J:Qi-blood insufficiency,E_qi-deficiency,qi-deficiency
+915,J:Qi-blood insufficiency,E_blood-deficiency,blood-deficiency
+916,J:Rebellious stomach qi,E_stomach,stomach
+916,J:Rebellious stomach qi,E_qi-counterflow,qi-counterflow
+917,J:Sha qi or pestilential qi invading the shaoyang,E_toxin,toxin
+917,J:Sha qi or pestilential qi invading the shaoyang,E_meridian,meridian
+918,J:Sinew and vessel malnourishment,E_sinew-bone,sinew-bone
+918,J:Sinew and vessel malnourishment,E_blood-deficiency,blood-deficiency
+919,J:Sinews and vessels malnourished,E_sinew-bone,sinew-bone
+919,J:Sinews and vessels malnourished,E_blood-deficiency,blood-deficiency
+920,J:Spirit and essence exhaustion,E_deficiency,deficiency
+921,J:Spirit not anchored,E_heart,heart
+921,J:Spirit not anchored,E_qi-deficiency,qi-deficiency
+922,J:Spirit qi collapse,E_qi-deficiency,qi-deficiency
+922,J:Spirit qi collapse,E_qi-counterflow,qi-counterflow
+923,J:Spleen and Kidney qi deficiency,E_spleen,spleen
+923,J:Spleen and Kidney qi deficiency,E_kidney,kidney
+923,J:Spleen and Kidney qi deficiency,E_qi-deficiency,qi-deficiency
+924,J:Spleen and Kidney yang deficiency,E_spleen,spleen
+924,J:Spleen and Kidney yang deficiency,E_kidney,kidney
+924,J:Spleen and Kidney yang deficiency,E_yang-deficiency,yang-deficiency
+925,J:Spleen and Stomach qi deficiency,E_spleen,spleen
+925,J:Spleen and Stomach qi deficiency,E_stomach,stomach
+925,J:Spleen and Stomach qi deficiency,E_qi-deficiency,qi-deficiency
+926,J:Spleen and kidney deficiency,E_spleen,spleen
+926,J:Spleen and kidney deficiency,E_kidney,kidney
+926,J:Spleen and kidney deficiency,E_deficiency,deficiency
+927,J:Spleen and kidney qi deficiency,E_spleen,spleen
+927,J:Spleen and kidney qi deficiency,E_kidney,kidney
+927,J:Spleen and kidney qi deficiency,E_qi-deficiency,qi-deficiency
+928,J:Spleen and kidney yang deficiency,E_spleen,spleen
+928,J:Spleen and kidney yang deficiency,E_kidney,kidney
+928,J:Spleen and kidney yang deficiency,E_yang-deficiency,yang-deficiency
+929,J:Spleen and stomach dysfunction,E_spleen,spleen
+929,J:Spleen and stomach dysfunction,E_stomach,stomach
+929,J:Spleen and stomach dysfunction,E_qi-deficiency,qi-deficiency
+930,J:Spleen and stomach qi deficiency,E_spleen,spleen
+930,J:Spleen and stomach qi deficiency,E_stomach,stomach
+930,J:Spleen and stomach qi deficiency,E_qi-deficiency,qi-deficiency
+931,J:Spleen deficiency failing to transform dampness,E_spleen,spleen
+931,J:Spleen deficiency failing to transform dampness,E_dampness,dampness
+931,J:Spleen deficiency failing to transform dampness,E_qi-deficiency,qi-deficiency
+932,J:Spleen deficiency generating dampness,E_spleen,spleen
+932,J:Spleen deficiency generating dampness,E_dampness,dampness
+932,J:Spleen deficiency generating dampness,E_qi-deficiency,qi-deficiency
+933,J:Spleen deficiency with dampness,E_spleen,spleen
+933,J:Spleen deficiency with dampness,E_dampness,dampness
+933,J:Spleen deficiency with dampness,E_qi-deficiency,qi-deficiency
+934,J:Spleen deficiency with dampness accumulation,E_spleen,spleen
+934,J:Spleen deficiency with dampness accumulation,E_dampness,dampness
+934,J:Spleen deficiency with dampness accumulation,E_qi-deficiency,qi-deficiency
+935,J:Spleen deficiency with dampness retention,E_spleen,spleen
+935,J:Spleen deficiency with dampness retention,E_dampness,dampness
+935,J:Spleen deficiency with dampness retention,E_qi-deficiency,qi-deficiency
+936,J:Spleen deficiency with phlegm accumulation,E_spleen,spleen
+936,J:Spleen deficiency with phlegm accumulation,E_phlegm,phlegm
+936,J:Spleen deficiency with phlegm accumulation,E_qi-deficiency,qi-deficiency
+937,J:Spleen deficiency with phlegm-turbidity,E_spleen,spleen
+937,J:Spleen deficiency with phlegm-turbidity,E_qi-deficiency,qi-deficiency
+937,J:Spleen deficiency with phlegm-turbidity,E_phlegm,phlegm
+937,J:Spleen deficiency with phlegm-turbidity,E_dampness,dampness
+938,J:Spleen deficiency with stirring of wind,E_spleen,spleen
+938,J:Spleen deficiency with stirring of wind,E_qi-deficiency,qi-deficiency
+938,J:Spleen deficiency with stirring of wind,E_wind,wind
+939,J:Spleen qi and blood deficiency,E_spleen,spleen
+939,J:Spleen qi and blood deficiency,E_qi-deficiency,qi-deficiency
+939,J:Spleen qi and blood deficiency,E_blood-deficiency,blood-deficiency
+940,J:Spleen qi deficiency,E_spleen,spleen
+940,J:Spleen qi deficiency,E_qi-deficiency,qi-deficiency
+941,J:Spleen qi deficiency failing to govern,E_spleen,spleen
+941,J:Spleen qi deficiency failing to govern,E_qi-deficiency,qi-deficiency
+942,J:Spleen qi deficiency failing to nourish bone,E_spleen,spleen
+942,J:Spleen qi deficiency failing to nourish bone,E_qi-deficiency,qi-deficiency
+942,J:Spleen qi deficiency failing to nourish bone,E_sinew-bone,sinew-bone
+942,J:Spleen qi deficiency failing to nourish bone,E_deficiency,deficiency
+943,J:Spleen qi deficiency failing to nourish bones,E_spleen,spleen
+943,J:Spleen qi deficiency failing to nourish bones,E_qi-deficiency,qi-deficiency
+943,J:Spleen qi deficiency failing to nourish bones,E_sinew-bone,sinew-bone
+943,J:Spleen qi deficiency failing to nourish bones,E_deficiency,deficiency
+944,J:Spleen qi deficiency failing to nourish muscles and bones,E_spleen,spleen
+944,J:Spleen qi deficiency failing to nourish muscles and bones,E_qi-deficiency,qi-deficiency
+944,J:Spleen qi deficiency failing to nourish muscles and bones,E_sinew-bone,sinew-bone
+944,J:Spleen qi deficiency failing to nourish muscles and bones,E_deficiency,deficiency
+945,J:Spleen qi deficiency failing to nourish the limbs,E_spleen,spleen
+945,J:Spleen qi deficiency failing to nourish the limbs,E_qi-deficiency,qi-deficiency
+945,J:Spleen qi deficiency failing to nourish the limbs,E_deficiency,deficiency
+946,J:Spleen qi deficiency failing to transform,E_spleen,spleen
+946,J:Spleen qi deficiency failing to transform,E_qi-deficiency,qi-deficiency
+946,J:Spleen qi deficiency failing to transform,E_deficiency,deficiency
+947,J:Spleen qi deficiency failing to transform and transport,E_spleen,spleen
+947,J:Spleen qi deficiency failing to transform and transport,E_qi-deficiency,qi-deficiency
+947,J:Spleen qi deficiency failing to transform and transport,E_deficiency,deficiency
+948,J:Spleen qi deficiency failing to transport,E_spleen,spleen
+948,J:Spleen qi deficiency failing to transport,E_qi-deficiency,qi-deficiency
+948,J:Spleen qi deficiency failing to transport,E_deficiency,deficiency
+949,J:Spleen qi deficiency with clear yang failing to rise,E_spleen,spleen
+949,J:Spleen qi deficiency with clear yang failing to rise,E_qi-deficiency,qi-deficiency
+949,J:Spleen qi deficiency with clear yang failing to rise,E_qi-counterflow,qi-counterflow
+950,J:Spleen qi deficiency with dampness,E_spleen,spleen
+950,J:Spleen qi deficiency with dampness,E_qi-deficiency,qi-deficiency
+950,J:Spleen qi deficiency with dampness,E_dampness,dampness
+951,J:Spleen qi deficiency with dampness accumulation,E_spleen,spleen
+951,J:Spleen qi deficiency with dampness accumulation,E_qi-deficiency,qi-deficiency
+951,J:Spleen qi deficiency with dampness accumulation,E_dampness,dampness
+952,J:Spleen qi deficiency with dampness encumbering,E_spleen,spleen
+952,J:Spleen qi deficiency with dampness encumbering,E_qi-deficiency,qi-deficiency
+952,J:Spleen qi deficiency with dampness encumbering,E_dampness,dampness
+953,J:Spleen qi deficiency with dampness obstructing the nasal orifice,E_spleen,spleen
+953,J:Spleen qi deficiency with dampness obstructing the nasal orifice,E_qi-deficiency,qi-deficiency
+953,J:Spleen qi deficiency with dampness obstructing the nasal orifice,E_dampness,dampness
+954,J:Spleen qi deficiency with dampness retention,E_spleen,spleen
+954,J:Spleen qi deficiency with dampness retention,E_qi-deficiency,qi-deficiency
+954,J:Spleen qi deficiency with dampness retention,E_dampness,dampness
+955,J:Spleen qi deficiency with dampness-turbidity,E_spleen,spleen
+955,J:Spleen qi deficiency with dampness-turbidity,E_qi-deficiency,qi-deficiency
+955,J:Spleen qi deficiency with dampness-turbidity,E_dampness,dampness
+956,J:Spleen qi deficiency with phlegm coagulation,E_spleen,spleen
+956,J:Spleen qi deficiency with phlegm coagulation,E_qi-deficiency,qi-deficiency
+956,J:Spleen qi deficiency with phlegm coagulation,E_phlegm,phlegm
+957,J:Spleen qi deficiency with phlegm turbidity,E_spleen,spleen
+957,J:Spleen qi deficiency with phlegm turbidity,E_qi-deficiency,qi-deficiency
+957,J:Spleen qi deficiency with phlegm turbidity,E_phlegm,phlegm
+958,J:Spleen qi deficiency with phlegm-dampness,E_spleen,spleen
+958,J:Spleen qi deficiency with phlegm-dampness,E_qi-deficiency,qi-deficiency
+958,J:Spleen qi deficiency with phlegm-dampness,E_phlegm,phlegm
+958,J:Spleen qi deficiency with phlegm-dampness,E_dampness,dampness
+959,J:Spleen qi deficiency with phlegm-turbidity,E_spleen,spleen
+959,J:Spleen qi deficiency with phlegm-turbidity,E_qi-deficiency,qi-deficiency
+959,J:Spleen qi deficiency with phlegm-turbidity,E_phlegm,phlegm
+960,J:Spleen qi deficiency with phlegm-turbidity clouding the mind,E_spleen,spleen
+960,J:Spleen qi deficiency with phlegm-turbidity clouding the mind,E_qi-deficiency,qi-deficiency
+960,J:Spleen qi deficiency with phlegm-turbidity clouding the mind,E_phlegm,phlegm
+960,J:Spleen qi deficiency with phlegm-turbidity clouding the mind,E_interior,interior
+961,J:Spleen qi deficiency with phlegm-turbidity clouding the orifices,E_spleen,spleen
+961,J:Spleen qi deficiency with phlegm-turbidity clouding the orifices,E_qi-deficiency,qi-deficiency
+961,J:Spleen qi deficiency with phlegm-turbidity clouding the orifices,E_phlegm,phlegm
+961,J:Spleen qi deficiency with phlegm-turbidity clouding the orifices,E_interior,interior
+962,J:Spleen qi deficiency with phlegm-turbidity obstructing the orifices,E_spleen,spleen
+962,J:Spleen qi deficiency with phlegm-turbidity obstructing the orifices,E_qi-deficiency,qi-deficiency
+962,J:Spleen qi deficiency with phlegm-turbidity obstructing the orifices,E_phlegm,phlegm
+962,J:Spleen qi deficiency with phlegm-turbidity obstructing the orifices,E_interior,interior
+963,J:Spleen qi failing to govern,E_spleen,spleen
+963,J:Spleen qi failing to govern,E_qi-deficiency,qi-deficiency
+964,J:Spleen qi weakness,E_spleen,spleen
+964,J:Spleen qi weakness,E_qi-deficiency,qi-deficiency
+965,J:Spleen yang deficiency failing to transform water,E_spleen,spleen
+965,J:Spleen yang deficiency failing to transform water,E_yang-deficiency,yang-deficiency
+965,J:Spleen yang deficiency failing to transform water,E_fluid-retention,fluid-retention
+966,J:Spleen yang deficiency failing to transport,E_spleen,spleen
+966,J:Spleen yang deficiency failing to transport,E_yang-deficiency,yang-deficiency
+966,J:Spleen yang deficiency failing to transport,E_deficiency,deficiency
+967,J:Spleen yang deficiency with dampness,E_spleen,spleen
+967,J:Spleen yang deficiency with dampness,E_yang-deficiency,yang-deficiency
+967,J:Spleen yang deficiency with dampness,E_dampness,dampness
+968,J:Spleen yang deficiency with dampness retention,E_spleen,spleen
+968,J:Spleen yang deficiency with dampness retention,E_yang-deficiency,yang-deficiency
+968,J:Spleen yang deficiency with dampness retention,E_dampness,dampness
+969,J:Spleen yang deficiency with water-dampness retention,E_spleen,spleen
+969,J:Spleen yang deficiency with water-dampness retention,E_yang-deficiency,yang-deficiency
+969,J:Spleen yang deficiency with water-dampness retention,E_dampness,dampness
+969,J:Spleen yang deficiency with water-dampness retention,E_fluid-retention,fluid-retention
+970,J:Spleen-Kidney yang deficiency,E_spleen,spleen
+970,J:Spleen-Kidney yang deficiency,E_kidney,kidney
+970,J:Spleen-Kidney yang deficiency,E_yang-deficiency,yang-deficiency
+971,J:Spleen-kidney qi deficiency,E_spleen,spleen
+971,J:Spleen-kidney qi deficiency,E_kidney,kidney
+971,J:Spleen-kidney qi deficiency,E_qi-deficiency,qi-deficiency
+972,J:Spleen-kidney yang deficiency,E_spleen,spleen
+972,J:Spleen-kidney yang deficiency,E_kidney,kidney
+972,J:Spleen-kidney yang deficiency,E_yang-deficiency,yang-deficiency
+973,J:Spleen-kidney yang deficiency with water retention,E_spleen,spleen
+973,J:Spleen-kidney yang deficiency with water retention,E_kidney,kidney
+973,J:Spleen-kidney yang deficiency with water retention,E_yang-deficiency,yang-deficiency
+973,J:Spleen-kidney yang deficiency with water retention,E_fluid-retention,fluid-retention
+974,J:Spleen-stomach qi deficiency,E_spleen,spleen
+974,J:Spleen-stomach qi deficiency,E_stomach,stomach
+974,J:Spleen-stomach qi deficiency,E_qi-deficiency,qi-deficiency
+975,J:Spleen-stomach qi deficiency failing to nourish limbs,E_spleen,spleen
+975,J:Spleen-stomach qi deficiency failing to nourish limbs,E_stomach,stomach
+975,J:Spleen-stomach qi deficiency failing to nourish limbs,E_qi-deficiency,qi-deficiency
+975,J:Spleen-stomach qi deficiency failing to nourish limbs,E_deficiency,deficiency
+976,J:Spleen-stomach qi deficiency failing to nourish muscles,E_spleen,spleen
+976,J:Spleen-stomach qi deficiency failing to nourish muscles,E_stomach,stomach
+976,J:Spleen-stomach qi deficiency failing to nourish muscles,E_qi-deficiency,qi-deficiency
+976,J:Spleen-stomach qi deficiency failing to nourish muscles,E_deficiency,deficiency
+977,J:Spleen-stomach qi deficiency failing to nourish the limbs,E_spleen,spleen
+977,J:Spleen-stomach qi deficiency failing to nourish the limbs,E_stomach,stomach
+977,J:Spleen-stomach qi deficiency failing to nourish the limbs,E_qi-deficiency,qi-deficiency
+977,J:Spleen-stomach qi deficiency failing to nourish the limbs,E_deficiency,deficiency
+978,J:Spleen-stomach weakness,E_spleen,spleen
+978,J:Spleen-stomach weakness,E_stomach,stomach
+978,J:Spleen-stomach weakness,E_qi-deficiency,qi-deficiency
+979,J:Spleen-stomach weakness failing to transform and generate blood,E_spleen,spleen
+979,J:Spleen-stomach weakness failing to transform and generate blood,E_stomach,stomach
+979,J:Spleen-stomach weakness failing to transform and generate blood,E_qi-deficiency,qi-deficiency
+979,J:Spleen-stomach weakness failing to transform and generate blood,E_blood-deficiency,blood-deficiency
+980,J:Stomach fire blazing,E_stomach,stomach
+980,J:Stomach fire blazing,E_fire,fire
+981,J:Stomach fire flaming upward,E_stomach,stomach
+981,J:Stomach fire flaming upward,E_fire,fire
+982,J:Stomach heat,E_stomach,stomach
+982,J:Stomach heat,E_heat,heat
+983,J:Stomach heat accumulation,E_stomach,stomach
+983,J:Stomach heat accumulation,E_heat,heat
+983,J:Stomach heat accumulation,E_food-stagnation,food-stagnation
+984,J:Stomach heat blazing,E_stomach,stomach
+984,J:Stomach heat blazing,E_heat,heat
+984,J:Stomach heat blazing,E_excess,excess
+985,J:Stomach heat exuberance,E_stomach,stomach
+985,J:Stomach heat exuberance,E_heat,heat
+985,J:Stomach heat exuberance,E_excess,excess
+986,J:Stomach heat with qi counterflow,E_stomach,stomach
+986,J:Stomach heat with qi counterflow,E_heat,heat
+986,J:Stomach heat with qi counterflow,E_qi-counterflow,qi-counterflow
+987,J:Stomach heat with yin damage,E_stomach,stomach
+987,J:Stomach heat with yin damage,E_heat,heat
+987,J:Stomach heat with yin damage,E_yin-deficiency,yin-deficiency
+988,J:Stomach heat with yin depletion,E_stomach,stomach
+988,J:Stomach heat with yin depletion,E_heat,heat
+988,J:Stomach heat with yin depletion,E_yin-deficiency,yin-deficiency
+989,J:Stomach qi deficiency,E_stomach,stomach
+989,J:Stomach qi deficiency,E_qi-deficiency,qi-deficiency
+990,J:Stomach qi failing to descend,E_stomach,stomach
+990,J:Stomach qi failing to descend,E_qi-counterflow,qi-counterflow
+991,J:Stomach qi rebellion,E_stomach,stomach
+991,J:Stomach qi rebellion,E_qi-counterflow,qi-counterflow
+992,J:Stomach yin deficiency,E_stomach,stomach
+992,J:Stomach yin deficiency,E_yin-deficiency,yin-deficiency
+993,J:Stone obstruction in the urinary tract,E_bladder,bladder
+993,J:Stone obstruction in the urinary tract,E_dampness,dampness
+993,J:Stone obstruction in the urinary tract,E_heat,heat
+993,J:Stone obstruction in the urinary tract,E_stasis,stasis
+994,J:Summer-heat and dampness invading the exterior,E_summer-heat,summer-heat
+994,J:Summer-heat and dampness invading the exterior,E_dampness,dampness
+994,J:Summer-heat and dampness invading the exterior,E_exterior,exterior
+995,J:Summerheat-dampness obstructing the clear orifices,E_summer-heat,summer-heat
+995,J:Summerheat-dampness obstructing the clear orifices,E_dampness,dampness
+995,J:Summerheat-dampness obstructing the clear orifices,E_heart,heart
+996,J:Summerheat-heat invading the exterior,E_summer-heat,summer-heat
+996,J:Summerheat-heat invading the exterior,E_heat,heat
+996,J:Summerheat-heat invading the exterior,E_exterior,exterior
+997,J:Summerheat-warmth invading the exterior,E_summer-heat,summer-heat
+997,J:Summerheat-warmth invading the exterior,E_exterior,exterior
+998,J:Toxic heat,E_toxin,toxin
+998,J:Toxic heat,E_heat,heat
+999,J:Toxic heat accumulating,E_toxin,toxin
+999,J:Toxic heat accumulating,E_heat,heat
+1000,J:Toxic heat accumulating and forming masses,E_toxin,toxin
+1000,J:Toxic heat accumulating and forming masses,E_heat,heat
+1000,J:Toxic heat accumulating and forming masses,E_stasis,stasis
+1001,J:Toxic heat accumulating in bone,E_toxin,toxin
+1001,J:Toxic heat accumulating in bone,E_heat,heat
+1001,J:Toxic heat accumulating in bone,E_sinew-bone,sinew-bone
+1002,J:Toxic heat accumulating in the blood,E_toxin,toxin
+1002,J:Toxic heat accumulating in the blood,E_heat,heat
+1002,J:Toxic heat accumulating in the blood,E_blood-heat,blood-heat
+1003,J:Toxic heat accumulating in the interior,E_interior,interior
+1003,J:Toxic heat accumulating in the interior,E_heat,heat
+1003,J:Toxic heat accumulating in the interior,E_toxin,toxin
+1004,J:Toxic heat accumulating in the marrow,E_interior,interior
+1004,J:Toxic heat accumulating in the marrow,E_toxin,toxin
+1004,J:Toxic heat accumulating in the marrow,E_heat,heat
+1004,J:Toxic heat accumulating in the marrow,E_sinew-bone,sinew-bone
+1005,J:Toxic heat accumulating in the nutritive level,E_interior,interior
+1005,J:Toxic heat accumulating in the nutritive level,E_heat,heat
+1005,J:Toxic heat accumulating in the nutritive level,E_toxin,toxin
+1006,J:Toxic heat accumulating in the skin,E_toxin,toxin
+1006,J:Toxic heat accumulating in the skin,E_heat,heat
+1006,J:Toxic heat accumulating in the skin,E_skin,skin
+1007,J:Toxic heat accumulating internally,E_interior,interior
+1007,J:Toxic heat accumulating internally,E_heat,heat
+1007,J:Toxic heat accumulating internally,E_toxin,toxin
+1008,J:Toxic heat and deficiency of vital qi,E_toxin,toxin
+1008,J:Toxic heat and deficiency of vital qi,E_heat,heat
+1008,J:Toxic heat and deficiency of vital qi,E_qi-deficiency,qi-deficiency
+1009,J:Toxic heat and phlegm stasis,E_heat,heat
+1009,J:Toxic heat and phlegm stasis,E_phlegm,phlegm
+1009,J:Toxic heat and phlegm stasis,E_stasis,stasis
+1009,J:Toxic heat and phlegm stasis,E_toxin,toxin
+1010,J:Toxic heat attacking the blood,E_toxin,toxin
+1010,J:Toxic heat attacking the blood,E_heat,heat
+1010,J:Toxic heat attacking the blood,E_blood-heat,blood-heat
+1011,J:Toxic heat binding,E_heat,heat
+1011,J:Toxic heat binding,E_toxin,toxin
+1012,J:Toxic heat binding in the skin,E_toxin,toxin
+1012,J:Toxic heat binding in the skin,E_heat,heat
+1012,J:Toxic heat binding in the skin,E_skin,skin
+1013,J:Toxic heat binding in the throat,E_heat,heat
+1013,J:Toxic heat binding in the throat,E_toxin,toxin
+1013,J:Toxic heat binding in the throat,E_interior,interior
+1014,J:Toxic heat binding the collaterals,E_toxin,toxin
+1014,J:Toxic heat binding the collaterals,E_heat,heat
+1014,J:Toxic heat binding the collaterals,E_meridian,meridian
+1015,J:Toxic heat binding the skin,E_toxin,toxin
+1015,J:Toxic heat binding the skin,E_heat,heat
+1015,J:Toxic heat binding the skin,E_skin,skin
+1016,J:Toxic heat congealing,E_toxin,toxin
+1016,J:Toxic heat congealing,E_heat,heat
+1017,J:Toxic heat consuming yin,E_toxin,toxin
+1017,J:Toxic heat consuming yin,E_heat,heat
+1017,J:Toxic heat consuming yin,E_yin-deficiency,yin-deficiency
+1018,J:Toxic heat damaging blood,E_toxin,toxin
+1018,J:Toxic heat damaging blood,E_heat,heat
+1018,J:Toxic heat damaging blood,E_blood-heat,blood-heat
+1019,J:Toxic heat damaging marrow,E_toxin,toxin
+1019,J:Toxic heat damaging marrow,E_heat,heat
+1019,J:Toxic heat damaging marrow,E_kidney,kidney
+1020,J:Toxic heat damaging the marrow,E_toxin,toxin
+1020,J:Toxic heat damaging the marrow,E_heat,heat
+1020,J:Toxic heat damaging the marrow,E_kidney,kidney
+1021,J:Toxic heat damaging vessels,E_toxin,toxin
+1021,J:Toxic heat damaging vessels,E_heat,heat
+1021,J:Toxic heat damaging vessels,E_blood-stasis,blood-stasis
+1022,J:Toxic heat damaging yin and blood,E_toxin,toxin
+1022,J:Toxic heat damaging yin and blood,E_heat,heat
+1022,J:Toxic heat damaging yin and blood,E_yin-deficiency,yin-deficiency
+1022,J:Toxic heat damaging yin and blood,E_blood-deficiency,blood-deficiency
+1023,J:Toxic heat in the marrow,E_interior,interior
+1023,J:Toxic heat in the marrow,E_heat,heat
+1023,J:Toxic heat in the marrow,E_toxin,toxin
+1023,J:Toxic heat in the marrow,E_sinew-bone,sinew-bone
+1024,J:Toxic heat invading the pericardium,E_toxin,toxin
+1024,J:Toxic heat invading the pericardium,E_heat,heat
+1024,J:Toxic heat invading the pericardium,E_interior,interior
+1024,J:Toxic heat invading the pericardium,E_heart,heart
+1025,J:Toxic heat obstructing interior,E_toxin,toxin
+1025,J:Toxic heat obstructing interior,E_heat,heat
+1025,J:Toxic heat obstructing interior,E_interior,interior
+1026,J:Toxic pathogen invading collaterals,E_toxin,toxin
+1026,J:Toxic pathogen invading collaterals,E_meridian,meridian
+1027,J:Toxic pathogen invading the Liver,E_toxin,toxin
+1027,J:Toxic pathogen invading the Liver,E_liver,liver
+1028,J:Toxic pathogen invading the body,E_toxin,toxin
+1028,J:Toxic pathogen invading the body,E_exterior,exterior
+1029,J:Toxic pathogen invading the interior,E_toxin,toxin
+1029,J:Toxic pathogen invading the interior,E_interior,interior
+1030,J:Toxic pathogen invading the liver,E_toxin,toxin
+1030,J:Toxic pathogen invading the liver,E_liver,liver
+1031,J:Toxic pathogen invading the liver and gallbladder,E_toxin,toxin
+1031,J:Toxic pathogen invading the liver and gallbladder,E_liver,liver
+1031,J:Toxic pathogen invading the liver and gallbladder,E_gallbladder,gallbladder
+1032,J:Toxic pathogens damaging the heart,E_toxin,toxin
+1032,J:Toxic pathogens damaging the heart,E_heart,heart
+1033,J:Toxic pathogens invading the interior,E_toxin,toxin
+1033,J:Toxic pathogens invading the interior,E_interior,interior
+1034,J:Toxic-heat accumulating in the skin,E_heat,heat
+1034,J:Toxic-heat accumulating in the skin,E_toxin,toxin
+1034,J:Toxic-heat accumulating in the skin,E_skin,skin
+1035,J:Toxin accumulation,E_toxin,toxin
+1035,J:Toxin accumulation,E_stasis,stasis
+1036,J:Toxin accumulation and qi-blood depletion,E_toxin,toxin
+1036,J:Toxin accumulation and qi-blood depletion,E_qi-deficiency,qi-deficiency
+1036,J:Toxin accumulation and qi-blood depletion,E_blood-deficiency,blood-deficiency
+1037,J:Toxin accumulation in the collaterals,E_toxin,toxin
+1037,J:Toxin accumulation in the collaterals,E_meridian,meridian
+1038,J:Toxin accumulation with Zheng qi deficiency,E_toxin,toxin
+1038,J:Toxin accumulation with Zheng qi deficiency,E_qi-deficiency,qi-deficiency
+1039,J:Toxin accumulation with yin deficiency,E_toxin,toxin
+1039,J:Toxin accumulation with yin deficiency,E_yin-deficiency,yin-deficiency
+1040,J:Toxin and stasis accumulating,E_toxin,toxin
+1040,J:Toxin and stasis accumulating,E_stasis,stasis
+1041,J:Toxin attacking the pericardium,E_toxin,toxin
+1041,J:Toxin attacking the pericardium,E_heart,heart
+1041,J:Toxin attacking the pericardium,E_interior,interior
+1042,J:Toxin binding and collateral obstruction,E_toxin,toxin
+1042,J:Toxin binding and collateral obstruction,E_stasis,stasis
+1043,J:Toxin binding and stagnation,E_toxin,toxin
+1043,J:Toxin binding and stagnation,E_constraint,constraint
+1044,J:Toxin binding forming masses,E_toxin,toxin
+1044,J:Toxin binding forming masses,E_stasis,stasis
+1045,J:Toxin binding in the collaterals,E_toxin,toxin
+1045,J:Toxin binding in the collaterals,E_interior,interior
+1045,J:Toxin binding in the collaterals,E_meridian,meridian
+1046,J:Toxin damaging lung collaterals,E_toxin,toxin
+1046,J:Toxin damaging lung collaterals,E_lung,lung
+1046,J:Toxin damaging lung collaterals,E_meridian,meridian
+1047,J:Toxin damaging the intestinal collaterals,E_toxin,toxin
+1047,J:Toxin damaging the intestinal collaterals,E_intestine,intestine
+1047,J:Toxin damaging the intestinal collaterals,E_blood-stasis,blood-stasis
+1048,J:Toxin invading the body,E_toxin,toxin
+1049,J:Toxin invading the collaterals,E_toxin,toxin
+1049,J:Toxin invading the collaterals,E_meridian,meridian
+1050,J:Toxin invading the interior,E_toxin,toxin
+1050,J:Toxin invading the interior,E_interior,interior
+1051,J:Toxin-heat accumulating in the nutrient and blood levels,E_toxin,toxin
+1051,J:Toxin-heat accumulating in the nutrient and blood levels,E_heat,heat
+1051,J:Toxin-heat accumulating in the nutrient and blood levels,E_interior,interior
+1052,J:Toxin-heat binding,E_toxin,toxin
+1052,J:Toxin-heat binding,E_heat,heat
+1052,J:Toxin-heat binding,E_constraint,constraint
+1053,J:Toxin-heat obstructing the collaterals,E_toxin,toxin
+1053,J:Toxin-heat obstructing the collaterals,E_heat,heat
+1053,J:Toxin-heat obstructing the collaterals,E_meridian,meridian
+1054,J:Turbid dampness obstructing the collaterals,E_dampness,dampness
+1054,J:Turbid dampness obstructing the collaterals,E_meridian,meridian
+1055,J:Turbid dampness transforming into heat,E_dampness,dampness
+1055,J:Turbid dampness transforming into heat,E_heat,heat
+1056,J:Turbid phlegm clouding the clear orifices,E_phlegm,phlegm
+1056,J:Turbid phlegm clouding the clear orifices,E_brain,brain
+1057,J:Turbid phlegm obstructing the orifices,E_phlegm,phlegm
+1057,J:Turbid phlegm obstructing the orifices,E_interior,interior
+1058,J:Turbid toxin harassing the interior,E_interior,interior
+1058,J:Turbid toxin harassing the interior,E_toxin,toxin
+1059,J:Turbid toxin internal accumulation,E_interior,interior
+1059,J:Turbid toxin internal accumulation,E_toxin,toxin
+1060,J:Turbid toxin internally harassing,E_interior,interior
+1060,J:Turbid toxin internally harassing,E_dampness,dampness
+1060,J:Turbid toxin internally harassing,E_toxin,toxin
+1061,J:Turbid toxins obstructing the middle,E_dampness,dampness
+1061,J:Turbid toxins obstructing the middle,E_toxin,toxin
+1061,J:Turbid toxins obstructing the middle,E_interior,interior
+1062,J:Vessel obstruction,E_blood-stasis,blood-stasis
+1063,J:Vital qi deficiency,E_qi-deficiency,qi-deficiency
+1064,J:Vital qi deficiency with lingering toxins,E_qi-deficiency,qi-deficiency
+1064,J:Vital qi deficiency with lingering toxins,E_toxin,toxin
+1065,J:Vital qi deficiency with pathogenic excess,E_qi-deficiency,qi-deficiency
+1065,J:Vital qi deficiency with pathogenic excess,E_excess,excess
+1066,J:Vital qi deficiency with pathogenic factors retained,E_qi-deficiency,qi-deficiency
+1066,J:Vital qi deficiency with pathogenic factors retained,E_excess,excess
+1067,J:Water dampness retention,E_dampness,dampness
+1067,J:Water dampness retention,E_fluid-retention,fluid-retention
+1068,J:Water qi attacking the heart,E_fluid-retention,fluid-retention
+1068,J:Water qi attacking the heart,E_heart,heart
+1068,J:Water qi attacking the heart,E_qi-counterflow,qi-counterflow
+1069,J:Water qi harassing the heart,E_fluid-retention,fluid-retention
+1069,J:Water qi harassing the heart,E_heart,heart
+1069,J:Water qi harassing the heart,E_qi-counterflow,qi-counterflow
+1070,J:Water retention,E_fluid-retention,fluid-retention
+1071,J:Water retention and qi stagnation,E_fluid-retention,fluid-retention
+1071,J:Water retention and qi stagnation,E_qi-stagnation,qi-stagnation
+1072,J:Water-dampness diffusing to the skin,E_dampness,dampness
+1072,J:Water-dampness diffusing to the skin,E_skin,skin
+1073,J:Water-dampness overflowing the exterior,E_dampness,dampness
+1073,J:Water-dampness overflowing the exterior,E_exterior,exterior
+1074,J:Water-dampness retention,E_dampness,dampness
+1074,J:Water-dampness retention,E_fluid-retention,fluid-retention
+1075,J:Wind stirring due to blood deficiency,E_wind,wind
+1075,J:Wind stirring due to blood deficiency,E_blood-deficiency,blood-deficiency
+1076,J:Wind stirring due to yin deficiency,E_wind,wind
+1076,J:Wind stirring due to yin deficiency,E_yin-deficiency,yin-deficiency
+1077,J:Wind stirring internally,E_wind,wind
+1077,J:Wind stirring internally,E_liver,liver
+1078,J:Wind-cold invading the exterior,E_wind,wind
+1078,J:Wind-cold invading the exterior,E_cold,cold
+1078,J:Wind-cold invading the exterior,E_exterior,exterior
+1079,J:Wind-cold invading the lung,E_wind,wind
+1079,J:Wind-cold invading the lung,E_cold,cold
+1079,J:Wind-cold invading the lung,E_lung,lung
+1080,J:Wind-cold invading the nose,E_wind,wind
+1080,J:Wind-cold invading the nose,E_cold,cold
+1080,J:Wind-cold invading the nose,E_exterior,exterior
+1081,J:Wind-cold or wind-heat invading the exterior,E_wind,wind
+1081,J:Wind-cold or wind-heat invading the exterior,E_cold,cold
+1081,J:Wind-cold or wind-heat invading the exterior,E_heat,heat
+1081,J:Wind-cold or wind-heat invading the exterior,E_exterior,exterior
+1082,J:Wind-cold-damp obstructing collaterals,E_wind,wind
+1082,J:Wind-cold-damp obstructing collaterals,E_cold,cold
+1082,J:Wind-cold-damp obstructing collaterals,E_dampness,dampness
+1082,J:Wind-cold-damp obstructing collaterals,E_meridian,meridian
+1083,J:Wind-cold-dampness invading the joints,E_wind,wind
+1083,J:Wind-cold-dampness invading the joints,E_cold,cold
+1083,J:Wind-cold-dampness invading the joints,E_dampness,dampness
+1083,J:Wind-cold-dampness invading the joints,E_sinew-bone,sinew-bone
+1084,J:Wind-cold-dampness obstructing collaterals,E_wind,wind
+1084,J:Wind-cold-dampness obstructing collaterals,E_cold,cold
+1084,J:Wind-cold-dampness obstructing collaterals,E_dampness,dampness
+1084,J:Wind-cold-dampness obstructing collaterals,E_meridian,meridian
+1085,J:Wind-cold-dampness obstructing the collaterals,E_wind,wind
+1085,J:Wind-cold-dampness obstructing the collaterals,E_cold,cold
+1085,J:Wind-cold-dampness obstructing the collaterals,E_dampness,dampness
+1085,J:Wind-cold-dampness obstructing the collaterals,E_meridian,meridian
+1086,J:Wind-damp invading the skin,E_wind,wind
+1086,J:Wind-damp invading the skin,E_dampness,dampness
+1086,J:Wind-damp invading the skin,E_skin,skin
+1087,J:Wind-damp-heat invading the joints,E_wind,wind
+1087,J:Wind-damp-heat invading the joints,E_dampness,dampness
+1087,J:Wind-damp-heat invading the joints,E_heat,heat
+1087,J:Wind-damp-heat invading the joints,E_sinew-bone,sinew-bone
+1088,J:Wind-damp-heat obstructing the collaterals,E_wind,wind
+1088,J:Wind-damp-heat obstructing the collaterals,E_dampness,dampness
+1088,J:Wind-damp-heat obstructing the collaterals,E_heat,heat
+1088,J:Wind-damp-heat obstructing the collaterals,E_meridian,meridian
+1089,J:Wind-fire stirring internally,E_wind,wind
+1089,J:Wind-fire stirring internally,E_fire,fire
+1089,J:Wind-fire stirring internally,E_interior,interior
+1090,J:Wind-heat attacking the exterior,E_wind,wind
+1090,J:Wind-heat attacking the exterior,E_heat,heat
+1090,J:Wind-heat attacking the exterior,E_exterior,exterior
+1091,J:Wind-heat in the exterior,E_wind,wind
+1091,J:Wind-heat in the exterior,E_heat,heat
+1091,J:Wind-heat in the exterior,E_exterior,exterior
+1092,J:Wind-heat invading the exterior,E_wind,wind
+1092,J:Wind-heat invading the exterior,E_heat,heat
+1092,J:Wind-heat invading the exterior,E_exterior,exterior
+1093,J:Wind-heat invading the eye,E_wind,wind
+1093,J:Wind-heat invading the eye,E_heat,heat
+1093,J:Wind-heat invading the eye,E_exterior,exterior
+1094,J:Wind-heat invading the facial collaterals,E_wind,wind
+1094,J:Wind-heat invading the facial collaterals,E_heat,heat
+1094,J:Wind-heat invading the facial collaterals,E_meridian,meridian
+1095,J:Wind-heat invading the lung,E_wind,wind
+1095,J:Wind-heat invading the lung,E_heat,heat
+1095,J:Wind-heat invading the lung,E_lung,lung
+1096,J:Wind-heat stirring in the blood,E_wind,wind
+1096,J:Wind-heat stirring in the blood,E_heat,heat
+1096,J:Wind-heat stirring in the blood,E_blood-heat,blood-heat
+1097,J:Wind-heat stirring internal wind,E_wind,wind
+1097,J:Wind-heat stirring internal wind,E_heat,heat
+1097,J:Wind-heat stirring internal wind,E_interior,interior
+1098,J:Wind-heat stirring internally,E_wind,wind
+1098,J:Wind-heat stirring internally,E_heat,heat
+1098,J:Wind-heat stirring internally,E_interior,interior
+1099,J:Wind-phlegm disturbing the upper body,E_wind,wind
+1099,J:Wind-phlegm disturbing the upper body,E_phlegm,phlegm
+1100,J:Wind-phlegm obstructing collaterals,E_wind,wind
+1100,J:Wind-phlegm obstructing collaterals,E_phlegm,phlegm
+1100,J:Wind-phlegm obstructing collaterals,E_meridian,meridian
+1101,J:Wind-phlegm obstructing the collaterals,E_wind,wind
+1101,J:Wind-phlegm obstructing the collaterals,E_phlegm,phlegm
+1101,J:Wind-phlegm obstructing the collaterals,E_meridian,meridian
+1102,J:Wind-phlegm stirring internally,E_wind,wind
+1102,J:Wind-phlegm stirring internally,E_phlegm,phlegm
+1102,J:Wind-phlegm stirring internally,E_interior,interior
+1103,J:Wind-water invading the lung,E_wind,wind
+1103,J:Wind-water invading the lung,E_fluid-retention,fluid-retention
+1103,J:Wind-water invading the lung,E_lung,lung
+1104,J:Worm toxins accumulating in the interior,E_interior,interior
+1104,J:Worm toxins accumulating in the interior,E_toxin,toxin
+1104,J:Worm toxins accumulating in the interior,E_parasite,parasite
+1105,J:Yang collapse,E_yang-deficiency,yang-deficiency
+1105,J:Yang collapse,E_cold,cold
+1106,J:Yang deficiency failing to transform fluids,E_yang-deficiency,yang-deficiency
+1106,J:Yang deficiency failing to transform fluids,E_fluid-retention,fluid-retention
+1107,J:Yang deficiency failing to transform water,E_yang-deficiency,yang-deficiency
+1107,J:Yang deficiency failing to transform water,E_fluid-retention,fluid-retention
+1108,J:Yang deficiency of Spleen and Kidney,E_spleen,spleen
+1108,J:Yang deficiency of Spleen and Kidney,E_kidney,kidney
+1108,J:Yang deficiency of Spleen and Kidney,E_yang-deficiency,yang-deficiency
+1109,J:Yang deficiency of heart and kidney,E_heart,heart
+1109,J:Yang deficiency of heart and kidney,E_kidney,kidney
+1109,J:Yang deficiency of heart and kidney,E_yang-deficiency,yang-deficiency
+1110,J:Yang deficiency of heart and kidney with water retention,E_heart,heart
+1110,J:Yang deficiency of heart and kidney with water retention,E_kidney,kidney
+1110,J:Yang deficiency of heart and kidney with water retention,E_yang-deficiency,yang-deficiency
+1110,J:Yang deficiency of heart and kidney with water retention,E_fluid-retention,fluid-retention
+1111,J:Yang deficiency of spleen and kidney,E_spleen,spleen
+1111,J:Yang deficiency of spleen and kidney,E_kidney,kidney
+1111,J:Yang deficiency of spleen and kidney,E_yang-deficiency,yang-deficiency
+1112,J:Yang deficiency with cold coagulation,E_yang-deficiency,yang-deficiency
+1112,J:Yang deficiency with cold coagulation,E_cold,cold
+1113,J:Yang deficiency with phlegm-turbidity obstructing the collaterals,E_yang-deficiency,yang-deficiency
+1113,J:Yang deficiency with phlegm-turbidity obstructing the collaterals,E_phlegm,phlegm
+1113,J:Yang deficiency with phlegm-turbidity obstructing the collaterals,E_interior,interior
+1114,J:Yang deficiency with water retention,E_yang-deficiency,yang-deficiency
+1114,J:Yang deficiency with water retention,E_fluid-retention,fluid-retention
+1115,J:Yang deficiency with water-fluid retention,E_yang-deficiency,yang-deficiency
+1115,J:Yang deficiency with water-fluid retention,E_fluid-retention,fluid-retention
+1116,J:Yang qi collapse,E_yang-deficiency,yang-deficiency
+1116,J:Yang qi collapse,E_qi-counterflow,qi-counterflow
+1117,J:Yang qi collapsing,E_yang-deficiency,yang-deficiency
+1117,J:Yang qi collapsing,E_qi-counterflow,qi-counterflow
+1118,J:Yang qi deficiency,E_yang-deficiency,yang-deficiency
+1118,J:Yang qi deficiency,E_qi-deficiency,qi-deficiency
+1119,J:Yang qi deficiency failing to warm and circulate,E_yang-deficiency,yang-deficiency
+1119,J:Yang qi deficiency failing to warm and circulate,E_qi-deficiency,qi-deficiency
+1120,J:Yang qi deficiency of the heart,E_heart,heart
+1120,J:Yang qi deficiency of the heart,E_yang-deficiency,yang-deficiency
+1120,J:Yang qi deficiency of the heart,E_qi-deficiency,qi-deficiency
+1121,J:Yang qi deficiency with cold coagulation,E_yang-deficiency,yang-deficiency
+1121,J:Yang qi deficiency with cold coagulation,E_cold,cold
+1122,J:Yang qi deficiency with failure to warm the body,E_yang-deficiency,yang-deficiency
+1122,J:Yang qi deficiency with failure to warm the body,E_qi-deficiency,qi-deficiency
+1122,J:Yang qi deficiency with failure to warm the body,E_cold,cold
+1123,J:Yang qi deficiency with water dampness flooding upward,E_yang-deficiency,yang-deficiency
+1123,J:Yang qi deficiency with water dampness flooding upward,E_dampness,dampness
+1123,J:Yang qi deficiency with water dampness flooding upward,E_qi-deficiency,qi-deficiency
+1124,J:Yang qi deficiency with water dampness retention,E_yang-deficiency,yang-deficiency
+1124,J:Yang qi deficiency with water dampness retention,E_dampness,dampness
+1124,J:Yang qi deficiency with water dampness retention,E_fluid-retention,fluid-retention
+1125,J:Yang qi deficiency with water retention,E_yang-deficiency,yang-deficiency
+1125,J:Yang qi deficiency with water retention,E_fluid-retention,fluid-retention
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_yang-deficiency,yang-deficiency
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_qi-deficiency,qi-deficiency
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_wind,wind
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_cold,cold
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_dampness,dampness
+1126,J:Yang qi deficiency with wind-cold-dampness obstructing collaterals,E_meridian,meridian
+1127,J:Yang qi depletion,E_yang-deficiency,yang-deficiency
+1127,J:Yang qi depletion,E_deficiency,deficiency
+1128,J:Yang qi exhaustion,E_yang-deficiency,yang-deficiency
+1128,J:Yang qi exhaustion,E_deficiency,deficiency
+1129,J:Yang qi sudden collapse,E_yang-deficiency,yang-deficiency
+1129,J:Yang qi sudden collapse,E_qi-counterflow,qi-counterflow
+1130,J:Yin and yang collapse,E_yin-deficiency,yin-deficiency
+1130,J:Yin and yang collapse,E_yang-deficiency,yang-deficiency
+1130,J:Yin and yang collapse,E_deficiency,deficiency
+1131,J:Yin collapse,E_yin-deficiency,yin-deficiency
+1131,J:Yin collapse,E_deficiency,deficiency
+1132,J:Yin collapse and yang exhaustion,E_yin-deficiency,yin-deficiency
+1132,J:Yin collapse and yang exhaustion,E_yang-deficiency,yang-deficiency
+1132,J:Yin collapse and yang exhaustion,E_deficiency,deficiency
+1133,J:Yin deficiency affecting kidney,E_yin-deficiency,yin-deficiency
+1133,J:Yin deficiency affecting kidney,E_kidney,kidney
+1134,J:Yin deficiency and toxic heat,E_yin-deficiency,yin-deficiency
+1134,J:Yin deficiency and toxic heat,E_toxin,toxin
+1134,J:Yin deficiency and toxic heat,E_heat,heat
+1135,J:Yin deficiency of liver and kidney,E_liver,liver
+1135,J:Yin deficiency of liver and kidney,E_kidney,kidney
+1135,J:Yin deficiency of liver and kidney,E_yin-deficiency,yin-deficiency
+1136,J:Yin deficiency of lung,E_lung,lung
+1136,J:Yin deficiency of lung,E_yin-deficiency,yin-deficiency
+1137,J:Yin deficiency with blazing fire,E_yin-deficiency,yin-deficiency
+1137,J:Yin deficiency with blazing fire,E_fire,fire
+1138,J:Yin deficiency with blood heat,E_yin-deficiency,yin-deficiency
+1138,J:Yin deficiency with blood heat,E_blood-heat,blood-heat
+1139,J:Yin deficiency with blood stasis,E_yin-deficiency,yin-deficiency
+1139,J:Yin deficiency with blood stasis,E_blood-stasis,blood-stasis
+1140,J:Yin deficiency with dampness,E_yin-deficiency,yin-deficiency
+1140,J:Yin deficiency with dampness,E_dampness,dampness
+1141,J:Yin deficiency with dry heat,E_yin-deficiency,yin-deficiency
+1141,J:Yin deficiency with dry heat,E_dryness,dryness
+1141,J:Yin deficiency with dry heat,E_heat,heat
+1142,J:Yin deficiency with dry-heat,E_yin-deficiency,yin-deficiency
+1142,J:Yin deficiency with dry-heat,E_dryness,dryness
+1142,J:Yin deficiency with dry-heat,E_heat,heat
+1143,J:Yin deficiency with dryness,E_yin-deficiency,yin-deficiency
+1143,J:Yin deficiency with dryness,E_dryness,dryness
+1144,J:Yin deficiency with dryness-heat,E_yin-deficiency,yin-deficiency
+1144,J:Yin deficiency with dryness-heat,E_dryness,dryness
+1144,J:Yin deficiency with dryness-heat,E_heat,heat
+1145,J:Yin deficiency with empty fire,E_yin-deficiency,yin-deficiency
+1145,J:Yin deficiency with empty fire,E_fire,fire
+1146,J:Yin deficiency with empty-fire,E_yin-deficiency,yin-deficiency
+1146,J:Yin deficiency with empty-fire,E_fire,fire
+1147,J:Yin deficiency with empty-fire stirring blood,E_yin-deficiency,yin-deficiency
+1147,J:Yin deficiency with empty-fire stirring blood,E_fire,fire
+1147,J:Yin deficiency with empty-fire stirring blood,E_blood-heat,blood-heat
+1148,J:Yin deficiency with excess heat,E_yin-deficiency,yin-deficiency
+1148,J:Yin deficiency with excess heat,E_heat,heat
+1148,J:Yin deficiency with excess heat,E_excess,excess
+1149,J:Yin deficiency with excessive fire,E_yin-deficiency,yin-deficiency
+1149,J:Yin deficiency with excessive fire,E_fire,fire
+1149,J:Yin deficiency with excessive fire,E_excess,excess
+1150,J:Yin deficiency with excessive heat,E_yin-deficiency,yin-deficiency
+1150,J:Yin deficiency with excessive heat,E_heat,heat
+1150,J:Yin deficiency with excessive heat,E_excess,excess
+1151,J:Yin deficiency with exuberant fire,E_yin-deficiency,yin-deficiency
+1151,J:Yin deficiency with exuberant fire,E_fire,fire
+1152,J:Yin deficiency with fire,E_yin-deficiency,yin-deficiency
+1152,J:Yin deficiency with fire,E_fire,fire
+1153,J:Yin deficiency with fire flaring,E_yin-deficiency,yin-deficiency
+1153,J:Yin deficiency with fire flaring,E_fire,fire
+1154,J:Yin deficiency with fire hyperactivity,E_yin-deficiency,yin-deficiency
+1154,J:Yin deficiency with fire hyperactivity,E_fire,fire
+1155,J:Yin deficiency with fluid depletion,E_yin-deficiency,yin-deficiency
+1155,J:Yin deficiency with fluid depletion,E_fluid-deficiency,fluid-deficiency
+1156,J:Yin deficiency with heat,E_yin-deficiency,yin-deficiency
+1156,J:Yin deficiency with heat,E_heat,heat
+1157,J:Yin deficiency with heat effulgence,E_yin-deficiency,yin-deficiency
+1157,J:Yin deficiency with heat effulgence,E_heat,heat
+1157,J:Yin deficiency with heat effulgence,E_fire,fire
+1158,J:Yin deficiency with heat effusion,E_yin-deficiency,yin-deficiency
+1158,J:Yin deficiency with heat effusion,E_heat,heat
+1159,J:Yin deficiency with hyperactive yang,E_yin-deficiency,yin-deficiency
+1159,J:Yin deficiency with hyperactive yang,E_yang-deficiency,yang-deficiency
+1159,J:Yin deficiency with hyperactive yang,E_deficiency,deficiency
+1159,J:Yin deficiency with hyperactive yang,E_excess,excess
+1160,J:Yin deficiency with hyperactivity of fire,E_yin-deficiency,yin-deficiency
+1160,J:Yin deficiency with hyperactivity of fire,E_fire,fire
+1161,J:Yin deficiency with internal heat,E_yin-deficiency,yin-deficiency
+1161,J:Yin deficiency with internal heat,E_heat,heat
+1161,J:Yin deficiency with internal heat,E_interior,interior
+1162,J:Yin deficiency with lingering heat,E_yin-deficiency,yin-deficiency
+1162,J:Yin deficiency with lingering heat,E_heat,heat
+1163,J:Yin deficiency with lingering toxin,E_yin-deficiency,yin-deficiency
+1163,J:Yin deficiency with lingering toxin,E_toxin,toxin
+1164,J:Yin deficiency with residual toxin,E_yin-deficiency,yin-deficiency
+1164,J:Yin deficiency with residual toxin,E_toxin,toxin
+1165,J:Yin deficiency with stirring wind,E_yin-deficiency,yin-deficiency
+1165,J:Yin deficiency with stirring wind,E_wind,wind
+1166,J:Yin deficiency with toxic heat,E_yin-deficiency,yin-deficiency
+1166,J:Yin deficiency with toxic heat,E_heat,heat
+1166,J:Yin deficiency with toxic heat,E_toxin,toxin
+1167,J:Yin deficiency with yang hyperactivity,E_yin-deficiency,yin-deficiency
+1167,J:Yin deficiency with yang hyperactivity,E_yang-deficiency,yang-deficiency
+1167,J:Yin deficiency with yang hyperactivity,E_excess,excess
+1168,J:Yin depletion,E_yin-deficiency,yin-deficiency
+1168,J:Yin depletion,E_deficiency,deficiency
+1169,J:Yin depletion with collapse of yang,E_yin-deficiency,yin-deficiency
+1169,J:Yin depletion with collapse of yang,E_yang-deficiency,yang-deficiency
+1169,J:Yin depletion with collapse of yang,E_deficiency,deficiency
+1170,J:Yin depletion with yang exhaustion,E_yin-deficiency,yin-deficiency
+1170,J:Yin depletion with yang exhaustion,E_yang-deficiency,yang-deficiency
+1170,J:Yin depletion with yang exhaustion,E_deficiency,deficiency
+1171,J:Yin fluid depletion,E_fluid-deficiency,fluid-deficiency
+1171,J:Yin fluid depletion,E_yin-deficiency,yin-deficiency
+1171,J:Yin fluid depletion,E_deficiency,deficiency
+1172,J:Yin-blood depletion,E_yin-deficiency,yin-deficiency
+1172,J:Yin-blood depletion,E_blood-deficiency,blood-deficiency
+1173,J:Yin-cold congealing and binding,E_cold,cold
+1173,J:Yin-cold congealing and binding,E_yin-deficiency,yin-deficiency
+1173,J:Yin-cold congealing and binding,E_constraint,constraint
+1174,J:Yin-fluid exhaustion,E_yin-deficiency,yin-deficiency
+1174,J:Yin-fluid exhaustion,E_fluid-deficiency,fluid-deficiency
+1174,J:Yin-fluid exhaustion,E_deficiency,deficiency
+1175,J:Yin-yang imbalance,E_yin-deficiency,yin-deficiency
+1175,J:Yin-yang imbalance,E_yang-deficiency,yang-deficiency
+1177,J:Zangfu qi dysfunction,E_qi-stagnation,qi-stagnation
+1178,J:Zangfu qi stagnation,E_qi-stagnation,qi-stagnation
+1179,J:Zheng qi deficiency,E_qi-deficiency,qi-deficiency
+1179,J:Zheng qi deficiency,E_deficiency,deficiency
+1180,Z:Bladder,E_bladder,bladder
+1182,Z:Gallbladder,E_gallbladder,gallbladder
