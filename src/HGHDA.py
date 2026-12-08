@@ -668,12 +668,15 @@ class HGHDA(herbRecommender):
             fold_id = int(self.foldInfo.strip('[]'))
         except Exception:
             fold_id = 0
-        last_mask = None
+        clean_mask = np.ones_like(self.dis_incidence, dtype=np.float32)
+        fd_eval = {self.isTraining: 0}
+        if self.use_maskrec:
+            fd_eval[self.mask_ph] = clean_mask
         for epoch in range(self.maxEpoch):
             extra = {self.isTraining: 1}
             if self.use_maskrec:
                 mrng = np.random.RandomState(4200 + fold_id * 100 + epoch)
-                last_mask, extra = self._make_mask(mrng)
+                _, extra = self._make_mask(mrng)
                 extra[self.isTraining] = 1
             for n, batch in enumerate(self.next_batch_pairwise()):
                 herb_idx, i_idx, j_idx = batch
@@ -682,10 +685,7 @@ class HGHDA(herbRecommender):
                 _, l = self.sess.run([train, loss], feed_dict=fd)
                 print('training:', epoch + 1, 'batch', n, 'loss:', l)
             if self.patience:
-                fdv = {self.isTraining: 0}
-                if self.use_maskrec:
-                    fdv[self.mask_ph] = last_mask
-                u_ep, i_ep = self.sess.run([self.final_hcedge, self.final_pdedge], feed_dict=fdv)
+                u_ep, i_ep = self.sess.run([self.final_hcedge, self.final_pdedge], feed_dict=fd_eval)
                 va = roc_auc_score(val_y, np.sum(u_ep[val_h] * i_ep[val_d], axis=1))
                 print('epoch %d val_auc %.4f (best %.4f)' % (epoch + 1, va, max(best_auc, va)))
                 if va > best_auc:
@@ -695,39 +695,36 @@ class HGHDA(herbRecommender):
                     if bad >= self.patience:
                         print('early stop at epoch %d, best val_auc %.4f' % (epoch + 1, best_auc))
                         break
-        fd_end = {self.isTraining: 0}
-        if self.use_maskrec:
-            fd_end[self.mask_ph] = last_mask
         if best_u is not None:
             self.u, self.i = best_u, best_i
-            self.weight = self.sess.run(self.weights, feed_dict=fd_end)
+            self.weight = self.sess.run(self.weights, feed_dict=fd_eval)
         else:
-            self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict=fd_end)
+            self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict=fd_eval)
         if self.decoder_bias:
-            self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias], feed_dict=fd_end)
+            self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias], feed_dict=fd_eval)
         if self.use_gate:
             gm = {}
             if self.use_attrch:
-                gm['herb_keep_HC'] = round(float(np.mean(self.sess.run(self.gate_h_last, feed_dict=fd_end))), 4)
+                gm['herb_keep_HC'] = round(float(np.mean(self.sess.run(self.gate_h_last, feed_dict=fd_eval))), 4)
             if self.use_disch:
-                gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last, feed_dict=fd_end))), 4)
+                gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last, feed_dict=fd_eval))), 4)
             print('gate means (higher = keep main channel):', gm)
             gateTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
             if self.use_attrch:
-                np.savetxt('./results/gate_herb'+gateTime+'.txt', self.sess.run(self.gate_h_last, feed_dict=fd_end))
+                np.savetxt('./results/gate_herb'+gateTime+'.txt', self.sess.run(self.gate_h_last, feed_dict=fd_eval))
             if self.use_disch:
-                np.savetxt('./results/gate_disease'+gateTime+'.txt', self.sess.run(self.gate_d_last, feed_dict=fd_end))
+                np.savetxt('./results/gate_disease'+gateTime+'.txt', self.sess.run(self.gate_d_last, feed_dict=fd_eval))
         if self.use_typegate:
             tb = {}
             if self.use_attrch:
-                tb['herb_P/M/U/T'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_h, feed_dict=fd_end)]
+                tb['herb_P/M/U/T'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_h, feed_dict=fd_eval)]
             if self.use_disch:
-                tb['disease_B/J/Z'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_d, feed_dict=fd_end)]
+                tb['disease_B/J/Z'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_d, feed_dict=fd_eval)]
             print('type betas (1.0 = neutral):', tb)
         if self.use_layeratt:
             la = {}
-            la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h, feed_dict=fd_end)]
-            la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d, feed_dict=fd_end)]
+            la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h, feed_dict=fd_eval)]
+            la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d, feed_dict=fd_eval)]
             print('layer attention (1.0 = uniform):', la)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
