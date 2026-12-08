@@ -93,6 +93,15 @@ class HGHDA(herbRecommender):
             if dopt.contains('-mode'):
                 self.decoder_mode = dopt['-mode']
             self.decoder_bias = dopt.contains('-bias')
+        self.use_cross = False
+        self.cross_bi = False
+        if self.config.contains('cross.att.setup'):
+            copt = OptionConf(self.config['cross.att.setup'])
+            self.use_cross = copt.isMainOn()
+            self.cross_bi = copt.contains('-bi')
+        if self.use_cross and not (self.use_attrch and self.use_disch):
+            print('cross.att.setup requires both attr channels; disabled')
+            self.use_cross = False
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -385,6 +394,10 @@ class HGHDA(herbRecommender):
             self.layer_logits_d = tf.Variable(np.zeros(self.n_layer, dtype=np.float32), name='layer_logits_d')
             self.alpha_h = tf.nn.softmax(self.layer_logits_h) * float(self.n_layer)
             self.alpha_d = tf.nn.softmax(self.layer_logits_d) * float(self.n_layer)
+        if self.use_cross:
+            self.weights['cross_q'] = tf.Variable(initializer([self.emb_size, 16]), name='cross_q')
+            self.weights['cross_k'] = tf.Variable(initializer([self.emb_size, 16]), name='cross_k')
+            self.cross_beta = tf.Variable(0.1, dtype=tf.float32, name='cross_beta')
         if self.decoder_mode == 'bilinear':
             self.weights['score_W'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                   name='score_W')
@@ -503,6 +516,51 @@ class HGHDA(herbRecommender):
         else:
             hc_edge=tf.reduce_sum(all_hc_embeddings,axis=0)
             pd_edge=tf.reduce_sum(all_pd_embeddings,axis=0)
+        if self.use_cross:
+            def _pack_labels(incidence, k):
+                ids = np.zeros((incidence.shape[0], k), dtype=np.int32)
+                mask = np.zeros((incidence.shape[0], k), dtype=np.float32)
+                max_n = 0
+                for i in range(incidence.shape[0]):
+                    cols = np.where(incidence[i] > 0)[0]
+                    max_n = max(max_n, len(cols))
+                    n = min(len(cols), k)
+                    ids[i, :n] = cols[:n]
+                    mask[i, :n] = 1.0
+                assert max_n <= k, 'max label count %d > pad %d' % (max_n, k)
+                return ids, mask
+            self.herb_lab_ids, self.herb_lab_mask = _pack_labels(self.attr_incidence, 16)
+            self.dis_lab_ids, self.dis_lab_mask = _pack_labels(self.dis_incidence, 16)
+            self.final_attr_edge = new_attr_edge
+            self.final_dis_edge = new_dis_edge
+            self.herb_lab_pack = tf.gather(self.attr_node_emb, tf.constant(self.herb_lab_ids))
+            self.dis_lab_pack = tf.gather(self.dis_node_emb, tf.constant(self.dis_lab_ids))
+            self.herb_lab_mask_c = tf.constant(self.herb_lab_mask)
+            self.dis_lab_mask_c = tf.constant(self.dis_lab_mask)
+
+            def _attend(q_src, kv_pack, kv_mask):
+                q = tf.matmul(q_src, self.weights['cross_q'])
+                K = tf.matmul(kv_pack, self.weights['cross_k'])
+                sc = tf.einsum('bk,bjk->bj', q, K) * 0.25
+                sc = sc + (1.0 - kv_mask) * -1e9
+                sc = sc - tf.reduce_max(sc, axis=1, keepdims=True)
+                a = tf.exp(sc)
+                a = a / tf.reduce_sum(a, axis=1, keepdims=True)
+                return tf.einsum('bj,bjk->bk', a, kv_pack), a
+
+            c_hd, self.a_hd = _attend(tf.gather(self.final_attr_edge, self.u_idx),
+                                      tf.gather(self.dis_lab_pack, self.v_idx),
+                                      tf.gather(self.dis_lab_mask_c, self.v_idx))
+            ea = tf.gather(self.final_attr_edge, self.u_idx) + c_hd
+            if self.cross_bi:
+                c_dh, self.a_dh = _attend(tf.gather(self.final_dis_edge, self.v_idx),
+                                          tf.gather(self.herb_lab_pack, self.u_idx),
+                                          tf.gather(self.herb_lab_mask_c, self.u_idx))
+                et = tf.gather(self.final_dis_edge, self.v_idx) + c_dh
+            else:
+                self.a_dh = None
+                et = tf.gather(self.final_dis_edge, self.v_idx)
+            self.cross_term = tf.reduce_sum(ea * et, axis=1)
         if self.use_attr:
             hc_edge = hc_edge + self.attr_alpha * tf.matmul(self.attr_matrix_const, self.weights['attr_proj'])
 
@@ -532,6 +590,8 @@ class HGHDA(herbRecommender):
             logits = tf.reduce_sum(tf.matmul(self.u_embedding, self.weights['score_W']) * self.v_embedding, axis=1)
         else:
             logits=tf.reduce_sum(tf.multiply(self.u_embedding, self.v_embedding),1)
+        if self.use_cross:
+            logits = logits + self.cross_beta * self.cross_term
         if self.decoder_bias:
             logits = logits + tf.gather(self.herb_bias, self.u_idx) + tf.gather(self.dis_bias, self.v_idx)
         #print("loss compute")
@@ -587,6 +647,11 @@ class HGHDA(herbRecommender):
             self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
         if self.decoder_bias:
             self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias])
+        if self.use_cross:
+            self.cross_beta_val = float(self.sess.run(self.cross_beta))
+            self.fa_v, self.fd_v = self.sess.run([self.final_attr_edge, self.final_dis_edge])
+            self.hb_v, self.db_v = self.sess.run([self.herb_lab_pack, self.dis_lab_pack])
+            self.hm_v, self.dm_v = self.herb_lab_mask, self.dis_lab_mask
         if self.use_gate:
             gm = {}
             if self.use_attrch:
@@ -624,6 +689,38 @@ class HGHDA(herbRecommender):
             scores = self.u.dot(self.weight['score_W']).dot(self.i.transpose())
         else:
             scores = self.u.dot(self.i.transpose())
+        if self.use_cross:
+            beta = self.cross_beta_val
+            Wq = self.weight['cross_q']
+            Wk = self.weight['cross_k']
+            Ea = self.fa_v
+            Et = self.fd_v
+            db = self.db_v
+            dm = self.dm_v
+            hb = self.hb_v
+            hm = self.hm_v
+
+            def _sm(sc):
+                sc = sc - sc.max(axis=1, keepdims=True)
+                e = np.exp(sc)
+                return e / e.sum(axis=1, keepdims=True)
+
+            K_all = db @ Wk  # [1329,16,16]
+            if self.cross_bi:
+                q2_all = Et @ Wq  # [1329,16]
+            for h in range(self.u.shape[0]):
+                q = Ea[h] @ Wq  # [16]
+                sc = (K_all * q[None, None, :]).sum(-1) * 0.25 + (dm - 1.0) * 1e9
+                c_hd = np.einsum('dj,djk->dk', _sm(sc), db)
+                ea = Ea[h][None, :] + c_hd
+                if self.cross_bi:
+                    Kh = hb[h] @ Wk  # [16,16]
+                    sc2 = (q2_all[:, None, :] * Kh[None, :, :]).sum(-1) * 0.25 + (hm[h] - 1.0) * 1e9
+                    c_dh = _sm(sc2) @ hb[h]  # [1329,64]
+                    et = Et + c_dh
+                else:
+                    et = Et
+                scores[h] = scores[h] + beta * (ea * et).sum(axis=1)
         if self.decoder_bias:
             scores = scores + self.herb_bias_val.reshape(-1, 1) + self.dis_bias_val.reshape(1, -1)
         return scores
