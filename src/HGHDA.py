@@ -375,31 +375,28 @@ class HGHDA(herbRecommender):
         if self.use_disch:
             D_inc = self.dis_incidence
             if self.use_maskrec:
-                rng = np.random.RandomState(42)
-                drop = (rng.rand(*D_inc.shape) < self.mask_rate) & (D_inc > 0)
-                D_prop = D_inc * (1.0 - drop)
-                pos = np.argwhere(drop)
-                negs = []
-                while len(negs) < len(pos):
-                    dd = rng.randint(0, D_inc.shape[0])
-                    tt = rng.randint(0, D_inc.shape[1])
-                    if D_inc[dd, tt] == 0:
-                        negs.append((dd, tt))
-                rec_d = np.array([p[0] for p in pos] + [n[0] for n in negs], dtype=np.int32)
-                rec_t = np.array([p[1] for p in pos] + [n[1] for n in negs], dtype=np.int32)
-                rec_y = np.array([1.0] * len(pos) + [0.0] * len(negs), dtype=np.float32)
-                self.rec_d_c = tf.constant(rec_d)
-                self.rec_t_c = tf.constant(rec_t)
-                self.rec_y_c = tf.constant(rec_y)
+                self._train_dis_idx = set(self.data.disease[e[1]] for e in self.data.trainingData)
+                self.D_inc_const = tf.constant(D_inc, dtype=tf.float32)
+                self.mask_ph = tf.placeholder(tf.float32, shape=D_inc.shape, name='mask_ph')
+                D_prop_t = self.D_inc_const * self.mask_ph
+                rs = tf.maximum(tf.reduce_sum(D_prop_t, axis=1, keepdims=True), 1e-8)
+                cs = tf.maximum(tf.reduce_sum(D_prop_t, axis=0, keepdims=True), 1e-8)
+                self.dense_D_e = D_prop_t / rs
+                self.dense_D_n = tf.transpose(D_prop_t / cs)
+                self.MAX_REC = 6000
+                self.rec_d_ph = tf.placeholder(tf.int32, shape=[self.MAX_REC], name='rec_d')
+                self.rec_t_ph = tf.placeholder(tf.int32, shape=[self.MAX_REC], name='rec_t')
+                self.rec_y_ph = tf.placeholder(tf.float32, shape=[self.MAX_REC], name='rec_y')
+                self.rec_v_ph = tf.placeholder(tf.float32, shape=[self.MAX_REC], name='rec_v')
                 self.weights['W_rec'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
                                                     name='W_rec')
-                print('mask-rec: dropped %d D-T edges, %d rec pairs' % (len(pos), len(rec_d)))
+                print('mask-rec: per-epoch masking (both directions), %d max rec pairs, %d train diseases'
+                      % (self.MAX_REC, len(self._train_dis_idx)))
             else:
-                D_prop = D_inc
-            deg_dd = np.maximum(D_prop.sum(axis=1, keepdims=True), 1.0)
-            deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
-            self.dense_D_e = tf.constant((D_prop / deg_dd).astype(np.float32))
-            self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
+                deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
+                deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
+                self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
+                self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
             if self.use_elem:
                 mat_name = 'disease_label_element_rand.txt' if self.elem_rand else 'disease_label_element.txt'
                 TE = np.loadtxt(os.path.join(dataDir(self.config), mat_name), dtype=np.float32)
@@ -587,15 +584,40 @@ class HGHDA(herbRecommender):
         self.final_hcedge=hc_edge
         self.final_pdedge=pd_edge
         if self.use_maskrec:
-            E_d_rec = tf.gather(self.final_pdedge, self.rec_d_c)
-            Z_t_rec = tf.gather(dis_node_emb, self.rec_t_c)
+            E_d_rec = tf.gather(self.final_pdedge, self.rec_d_ph)
+            Z_t_rec = tf.gather(dis_node_emb, self.rec_t_ph)
             logits_rec = tf.reduce_sum(tf.matmul(E_d_rec, self.weights['W_rec']) * Z_t_rec, axis=1)
-            self.l_mask = tf.reduce_sum(tf.nn.sigmoid_cross_entropy_with_logits(
-                labels=self.rec_y_c, logits=logits_rec))
+            self.l_mask = tf.reduce_sum(self.rec_v_ph * tf.nn.sigmoid_cross_entropy_with_logits(
+                labels=self.rec_y_ph, logits=logits_rec))
 
         self.u_embedding = tf.nn.embedding_lookup(self.final_hcedge, self.u_idx)
         self.v_embedding = tf.nn.embedding_lookup(self.final_pdedge, self.v_idx)
         #self.v_embedding = self.final_pdedge
+
+    def _make_mask(self, rng):
+        """Per-epoch D-T edge mask + reconstruction pairs (training-fold diseases only)."""
+        D = self.dis_incidence
+        drop = (rng.rand(*D.shape) < self.mask_rate) & (D > 0)
+        pos = [(int(d), int(t)) for d, t in np.argwhere(drop) if int(d) in self._train_dis_idx]
+        negs = []
+        while len(negs) < len(pos):
+            dd = int(rng.randint(0, D.shape[0]))
+            tt = int(rng.randint(0, D.shape[1]))
+            if D[dd, tt] == 0 and dd in self._train_dis_idx:
+                negs.append((dd, tt))
+        pairs = pos + negs
+        n = len(pairs)
+        rec_d = np.zeros(self.MAX_REC, dtype=np.int32)
+        rec_t = np.zeros(self.MAX_REC, dtype=np.int32)
+        rec_y = np.zeros(self.MAX_REC, dtype=np.float32)
+        rec_v = np.zeros(self.MAX_REC, dtype=np.float32)
+        for k, (dd, tt) in enumerate(pairs[:self.MAX_REC]):
+            rec_d[k], rec_t[k], rec_v[k] = dd, tt, 1.0
+            rec_y[k] = 1.0 if k < len(pos) else 0.0
+        mask_np = (1.0 - drop).astype(np.float32)
+        feed = {self.mask_ph: mask_np, self.rec_d_ph: rec_d, self.rec_t_ph: rec_t,
+                self.rec_y_ph: rec_y, self.rec_v_ph: rec_v}
+        return mask_np, feed
 
     def trainModel(self):
 
@@ -641,14 +663,29 @@ class HGHDA(herbRecommender):
             val_y = np.array([float(e[2]) for e in val_data])
             from sklearn.metrics import roc_auc_score
         best_auc, best_u, best_i, bad = -1.0, None, None, 0
+        fold_id = 0
+        try:
+            fold_id = int(self.foldInfo.strip('[]'))
+        except Exception:
+            fold_id = 0
+        last_mask = None
         for epoch in range(self.maxEpoch):
+            extra = {self.isTraining: 1}
+            if self.use_maskrec:
+                mrng = np.random.RandomState(4200 + fold_id * 100 + epoch)
+                last_mask, extra = self._make_mask(mrng)
+                extra[self.isTraining] = 1
             for n, batch in enumerate(self.next_batch_pairwise()):
                 herb_idx, i_idx, j_idx = batch
-                _, l = self.sess.run([train, loss],
-                                feed_dict={self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx,self.isTraining:1})
+                fd = dict(extra)
+                fd.update({self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx})
+                _, l = self.sess.run([train, loss], feed_dict=fd)
                 print('training:', epoch + 1, 'batch', n, 'loss:', l)
             if self.patience:
-                u_ep, i_ep = self.sess.run([self.final_hcedge, self.final_pdedge], feed_dict={self.isTraining:0})
+                fdv = {self.isTraining: 0}
+                if self.use_maskrec:
+                    fdv[self.mask_ph] = last_mask
+                u_ep, i_ep = self.sess.run([self.final_hcedge, self.final_pdedge], feed_dict=fdv)
                 va = roc_auc_score(val_y, np.sum(u_ep[val_h] * i_ep[val_d], axis=1))
                 print('epoch %d val_auc %.4f (best %.4f)' % (epoch + 1, va, max(best_auc, va)))
                 if va > best_auc:
@@ -658,36 +695,39 @@ class HGHDA(herbRecommender):
                     if bad >= self.patience:
                         print('early stop at epoch %d, best val_auc %.4f' % (epoch + 1, best_auc))
                         break
+        fd_end = {self.isTraining: 0}
+        if self.use_maskrec:
+            fd_end[self.mask_ph] = last_mask
         if best_u is not None:
             self.u, self.i = best_u, best_i
-            self.weight = self.sess.run(self.weights, feed_dict={self.isTraining:0})
+            self.weight = self.sess.run(self.weights, feed_dict=fd_end)
         else:
-            self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict={self.isTraining:0})
+            self.u,self.i,self.weight=self.sess.run([self.final_hcedge,self.final_pdedge,self.weights],feed_dict=fd_end)
         if self.decoder_bias:
-            self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias])
+            self.herb_bias_val, self.dis_bias_val = self.sess.run([self.herb_bias, self.dis_bias], feed_dict=fd_end)
         if self.use_gate:
             gm = {}
             if self.use_attrch:
-                gm['herb_keep_HC'] = round(float(np.mean(self.sess.run(self.gate_h_last))), 4)
+                gm['herb_keep_HC'] = round(float(np.mean(self.sess.run(self.gate_h_last, feed_dict=fd_end))), 4)
             if self.use_disch:
-                gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last))), 4)
+                gm['disease_keep_PD'] = round(float(np.mean(self.sess.run(self.gate_d_last, feed_dict=fd_end))), 4)
             print('gate means (higher = keep main channel):', gm)
             gateTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
             if self.use_attrch:
-                np.savetxt('./results/gate_herb'+gateTime+'.txt', self.sess.run(self.gate_h_last))
+                np.savetxt('./results/gate_herb'+gateTime+'.txt', self.sess.run(self.gate_h_last, feed_dict=fd_end))
             if self.use_disch:
-                np.savetxt('./results/gate_disease'+gateTime+'.txt', self.sess.run(self.gate_d_last))
+                np.savetxt('./results/gate_disease'+gateTime+'.txt', self.sess.run(self.gate_d_last, feed_dict=fd_end))
         if self.use_typegate:
             tb = {}
             if self.use_attrch:
-                tb['herb_P/M/U/T'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_h)]
+                tb['herb_P/M/U/T'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_h, feed_dict=fd_end)]
             if self.use_disch:
-                tb['disease_B/J/Z'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_d)]
+                tb['disease_B/J/Z'] = [round(float(x), 3) for x in self.sess.run(self.type_beta_d, feed_dict=fd_end)]
             print('type betas (1.0 = neutral):', tb)
         if self.use_layeratt:
             la = {}
-            la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h)]
-            la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d)]
+            la['herb_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_h, feed_dict=fd_end)]
+            la['disease_L1-L5'] = [round(float(x), 3) for x in self.sess.run(self.alpha_d, feed_dict=fd_end)]
             print('layer attention (1.0 = uniform):', la)
         currentTime = strftime("%Y-%m-%d %H-%M-%S", localtime(time()))
         np.savetxt('./results/herbedgeDHCN_herb_embedding'+currentTime+'.txt',self.u)
