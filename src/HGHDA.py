@@ -102,6 +102,19 @@ class HGHDA(herbRecommender):
         if self.use_elem and not self.use_disch:
             print('elem.enhance.setup requires disease.attrchannel.setup; disabled')
             self.use_elem = False
+        self.use_maskrec = False
+        self.mask_rate = 0.10
+        self.mask_lambda = 0.05
+        if self.config.contains('mask.rec.setup'):
+            mopt = OptionConf(self.config['mask.rec.setup'])
+            self.use_maskrec = mopt.isMainOn()
+            if mopt.contains('-rate'):
+                self.mask_rate = float(mopt['-rate'])
+            if mopt.contains('-lambda'):
+                self.mask_lambda = float(mopt['-lambda'])
+        if self.use_maskrec and not self.use_disch:
+            print('mask.rec.setup requires disease.attrchannel.setup; disabled')
+            self.use_maskrec = False
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -361,9 +374,31 @@ class HGHDA(herbRecommender):
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
         if self.use_disch:
             D_inc = self.dis_incidence
-            deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
+            if self.use_maskrec:
+                rng = np.random.RandomState(42)
+                drop = (rng.rand(*D_inc.shape) < self.mask_rate) & (D_inc > 0)
+                D_prop = D_inc * (1.0 - drop)
+                pos = np.argwhere(drop)
+                negs = []
+                while len(negs) < len(pos):
+                    dd = rng.randint(0, D_inc.shape[0])
+                    tt = rng.randint(0, D_inc.shape[1])
+                    if D_inc[dd, tt] == 0:
+                        negs.append((dd, tt))
+                rec_d = np.array([p[0] for p in pos] + [n[0] for n in negs], dtype=np.int32)
+                rec_t = np.array([p[1] for p in pos] + [n[1] for n in negs], dtype=np.int32)
+                rec_y = np.array([1.0] * len(pos) + [0.0] * len(negs), dtype=np.float32)
+                self.rec_d_c = tf.constant(rec_d)
+                self.rec_t_c = tf.constant(rec_t)
+                self.rec_y_c = tf.constant(rec_y)
+                self.weights['W_rec'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
+                                                    name='W_rec')
+                print('mask-rec: dropped %d D-T edges, %d rec pairs' % (len(pos), len(rec_d)))
+            else:
+                D_prop = D_inc
+            deg_dd = np.maximum(D_prop.sum(axis=1, keepdims=True), 1.0)
             deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
-            self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
+            self.dense_D_e = tf.constant((D_prop / deg_dd).astype(np.float32))
             self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
             if self.use_elem:
                 mat_name = 'disease_label_element_rand.txt' if self.elem_rand else 'disease_label_element.txt'
@@ -551,6 +586,12 @@ class HGHDA(herbRecommender):
         self.final_uembedding = compound_embeddings
         self.final_hcedge=hc_edge
         self.final_pdedge=pd_edge
+        if self.use_maskrec:
+            E_d_rec = tf.gather(self.final_pdedge, self.rec_d_c)
+            Z_t_rec = tf.gather(dis_node_emb, self.rec_t_c)
+            logits_rec = tf.reduce_sum(tf.matmul(E_d_rec, self.weights['W_rec']) * Z_t_rec, axis=1)
+            self.l_mask = tf.reduce_sum(tf.nn.sigmoid_cross_entropy_with_logits(
+                labels=self.rec_y_c, logits=logits_rec))
 
         self.u_embedding = tf.nn.embedding_lookup(self.final_hcedge, self.u_idx)
         self.v_embedding = tf.nn.embedding_lookup(self.final_pdedge, self.v_idx)
@@ -581,6 +622,8 @@ class HGHDA(herbRecommender):
         reg_loss += self.regU * (tf.nn.l2_loss(self.final_hcedge) + tf.nn.l2_loss(self.final_pdedge))
 
         loss = tf.reduce_sum(y)+reg_loss
+        if self.use_maskrec:
+            loss = loss + self.mask_lambda * self.l_mask
         opt = tf.train.AdamOptimizer(self.lRate)
         train = opt.minimize(loss)
         init = tf.global_variables_initializer()
