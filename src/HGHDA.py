@@ -588,7 +588,7 @@ class HGHDA(herbRecommender):
             Z_t_rec = tf.gather(dis_node_emb, self.rec_t_ph)
             logits_rec = tf.reduce_sum(tf.matmul(E_d_rec, self.weights['W_rec']) * Z_t_rec, axis=1)
             self.l_mask = tf.reduce_sum(self.rec_v_ph * tf.nn.sigmoid_cross_entropy_with_logits(
-                labels=self.rec_y_ph, logits=logits_rec))
+                labels=self.rec_y_ph, logits=logits_rec)) / (tf.reduce_sum(self.rec_v_ph) + 1e-8)
 
         self.u_embedding = tf.nn.embedding_lookup(self.final_hcedge, self.u_idx)
         self.v_embedding = tf.nn.embedding_lookup(self.final_pdedge, self.v_idx)
@@ -645,7 +645,7 @@ class HGHDA(herbRecommender):
 
         loss = tf.reduce_sum(y)+reg_loss
         if self.use_maskrec:
-            loss = loss + self.mask_lambda * self.l_mask
+            loss = loss + self.mask_lambda * float(self.batch_size) * self.l_mask
         opt = tf.train.AdamOptimizer(self.lRate)
         train = opt.minimize(loss)
         init = tf.global_variables_initializer()
