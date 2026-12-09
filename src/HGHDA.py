@@ -102,19 +102,6 @@ class HGHDA(herbRecommender):
         if self.use_elem and not self.use_disch:
             print('elem.enhance.setup requires disease.attrchannel.setup; disabled')
             self.use_elem = False
-        self.use_maskrec = False
-        self.mask_rate = 0.10
-        self.mask_lambda = 0.05
-        if self.config.contains('mask.rec.setup'):
-            mopt = OptionConf(self.config['mask.rec.setup'])
-            self.use_maskrec = mopt.isMainOn()
-            if mopt.contains('-rate'):
-                self.mask_rate = float(mopt['-rate'])
-            if mopt.contains('-lambda'):
-                self.mask_lambda = float(mopt['-lambda'])
-        if self.use_maskrec and not self.use_disch:
-            print('mask.rec.setup requires disease.attrchannel.setup; disabled')
-            self.use_maskrec = False
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -374,29 +361,10 @@ class HGHDA(herbRecommender):
             self.attr_beta = tf.Variable(1.0, dtype=tf.float32, name='attr_beta')
         if self.use_disch:
             D_inc = self.dis_incidence
-            if self.use_maskrec:
-                self._train_dis_idx = set(self.data.disease[e[1]] for e in self.data.trainingData)
-                self.D_inc_const = tf.constant(D_inc, dtype=tf.float32)
-                self.mask_ph = tf.placeholder(tf.float32, shape=D_inc.shape, name='mask_ph')
-                D_prop_t = self.D_inc_const * self.mask_ph
-                rs = tf.maximum(tf.reduce_sum(D_prop_t, axis=1, keepdims=True), 1e-8)
-                cs = tf.maximum(tf.reduce_sum(D_prop_t, axis=0, keepdims=True), 1e-8)
-                self.dense_D_e = D_prop_t / rs
-                self.dense_D_n = tf.transpose(D_prop_t / cs)
-                self.MAX_REC = 6000
-                self.rec_d_ph = tf.placeholder(tf.int32, shape=[self.MAX_REC], name='rec_d')
-                self.rec_t_ph = tf.placeholder(tf.int32, shape=[self.MAX_REC], name='rec_t')
-                self.rec_y_ph = tf.placeholder(tf.float32, shape=[self.MAX_REC], name='rec_y')
-                self.rec_v_ph = tf.placeholder(tf.float32, shape=[self.MAX_REC], name='rec_v')
-                self.weights['W_rec'] = tf.Variable(initializer([self.emb_size, self.emb_size]),
-                                                    name='W_rec')
-                print('mask-rec: per-epoch masking (both directions), %d max rec pairs, %d train diseases'
-                      % (self.MAX_REC, len(self._train_dis_idx)))
-            else:
-                deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
-                deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
-                self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
-                self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
+            deg_dd = np.maximum(D_inc.sum(axis=1, keepdims=True), 1.0)
+            deg_dl = np.maximum(D_inc.sum(axis=0, keepdims=True), 1.0)
+            self.dense_D_e = tf.constant((D_inc / deg_dd).astype(np.float32))
+            self.dense_D_n = tf.constant((D_inc / deg_dl).transpose().astype(np.float32))
             if self.use_elem:
                 mat_name = 'disease_label_element_rand.txt' if self.elem_rand else 'disease_label_element.txt'
                 TE = np.loadtxt(os.path.join(dataDir(self.config), mat_name), dtype=np.float32)
@@ -583,41 +551,10 @@ class HGHDA(herbRecommender):
         self.final_uembedding = compound_embeddings
         self.final_hcedge=hc_edge
         self.final_pdedge=pd_edge
-        if self.use_maskrec:
-            E_d_rec = tf.gather(self.final_pdedge, self.rec_d_ph)
-            Z_t_rec = tf.gather(dis_node_emb, self.rec_t_ph)
-            logits_rec = tf.reduce_sum(tf.matmul(E_d_rec, self.weights['W_rec']) * Z_t_rec, axis=1)
-            self.l_mask = tf.reduce_sum(self.rec_v_ph * tf.nn.sigmoid_cross_entropy_with_logits(
-                labels=self.rec_y_ph, logits=logits_rec)) / (tf.reduce_sum(self.rec_v_ph) + 1e-8)
 
         self.u_embedding = tf.nn.embedding_lookup(self.final_hcedge, self.u_idx)
         self.v_embedding = tf.nn.embedding_lookup(self.final_pdedge, self.v_idx)
         #self.v_embedding = self.final_pdedge
-
-    def _make_mask(self, rng):
-        """Per-epoch D-T edge mask + reconstruction pairs (training-fold diseases only)."""
-        D = self.dis_incidence
-        drop = (rng.rand(*D.shape) < self.mask_rate) & (D > 0)
-        pos = [(int(d), int(t)) for d, t in np.argwhere(drop) if int(d) in self._train_dis_idx]
-        negs = []
-        while len(negs) < len(pos):
-            dd = int(rng.randint(0, D.shape[0]))
-            tt = int(rng.randint(0, D.shape[1]))
-            if D[dd, tt] == 0 and dd in self._train_dis_idx:
-                negs.append((dd, tt))
-        pairs = pos + negs
-        n = len(pairs)
-        rec_d = np.zeros(self.MAX_REC, dtype=np.int32)
-        rec_t = np.zeros(self.MAX_REC, dtype=np.int32)
-        rec_y = np.zeros(self.MAX_REC, dtype=np.float32)
-        rec_v = np.zeros(self.MAX_REC, dtype=np.float32)
-        for k, (dd, tt) in enumerate(pairs[:self.MAX_REC]):
-            rec_d[k], rec_t[k], rec_v[k] = dd, tt, 1.0
-            rec_y[k] = 1.0 if k < len(pos) else 0.0
-        mask_np = (1.0 - drop).astype(np.float32)
-        feed = {self.mask_ph: mask_np, self.rec_d_ph: rec_d, self.rec_t_ph: rec_t,
-                self.rec_y_ph: rec_y, self.rec_v_ph: rec_v}
-        return mask_np, feed
 
     def trainModel(self):
 
@@ -644,8 +581,6 @@ class HGHDA(herbRecommender):
         reg_loss += self.regU * (tf.nn.l2_loss(self.final_hcedge) + tf.nn.l2_loss(self.final_pdedge))
 
         loss = tf.reduce_sum(y)+reg_loss
-        if self.use_maskrec:
-            loss = loss + self.mask_lambda * float(self.batch_size) * self.l_mask
         opt = tf.train.AdamOptimizer(self.lRate)
         train = opt.minimize(loss)
         init = tf.global_variables_initializer()
@@ -663,26 +598,12 @@ class HGHDA(herbRecommender):
             val_y = np.array([float(e[2]) for e in val_data])
             from sklearn.metrics import roc_auc_score
         best_auc, best_u, best_i, bad = -1.0, None, None, 0
-        fold_id = 0
-        try:
-            fold_id = int(self.foldInfo.strip('[]'))
-        except Exception:
-            fold_id = 0
-        clean_mask = np.ones_like(self.dis_incidence, dtype=np.float32)
         fd_eval = {self.isTraining: 0}
-        if self.use_maskrec:
-            fd_eval[self.mask_ph] = clean_mask
         for epoch in range(self.maxEpoch):
-            extra = {self.isTraining: 1}
-            if self.use_maskrec:
-                mrng = np.random.RandomState(4200 + fold_id * 100 + epoch)
-                _, extra = self._make_mask(mrng)
-                extra[self.isTraining] = 1
             for n, batch in enumerate(self.next_batch_pairwise()):
                 herb_idx, i_idx, j_idx = batch
-                fd = dict(extra)
-                fd.update({self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx})
-                _, l = self.sess.run([train, loss], feed_dict=fd)
+                _, l = self.sess.run([train, loss],
+                                feed_dict={self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx,self.isTraining:1})
                 print('training:', epoch + 1, 'batch', n, 'loss:', l)
             if self.patience:
                 u_ep, i_ep = self.sess.run([self.final_hcedge, self.final_pdedge], feed_dict=fd_eval)
