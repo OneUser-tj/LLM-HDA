@@ -588,6 +588,7 @@ class HGHDA(herbRecommender):
 
 
         self.neg_idx = tf.placeholder(tf.float32, name="neg_holder")
+        self.pu_n_pos = tf.placeholder(tf.int32, shape=(), name='pu_n_pos')
 
         self.neg_disease_embedding = tf.convert_to_tensor(self.neg_idx,dtype=tf.float32)
         #self.neg_disease_embedding = tf.nn.embedding_lookup(tf.convert_to_tensor(A.toarray(),dtype=tf.float32), self.u_idx)
@@ -606,10 +607,13 @@ class HGHDA(herbRecommender):
 
         U is sampled uniformly from the herb x disease universe, excluding only
         training positives (pos_keys from self.data.trainingData). Test labels
-        are never read. Fixed seed 42 for reproducibility. Yields
-        (u_idx list, v_idx list, None) with positives first (len = batch_size).
+        are never read. RNG is seeded once per fold (42) and kept across epochs
+        so each epoch draws fresh U pairs while staying reproducible. Yields
+        (u_idx list, v_idx list, n_pos) with positives first (len = n_pos).
         """
-        rng = np.random.RandomState(42)
+        if getattr(self, '_pu_rng', None) is None:
+            self._pu_rng = np.random.RandomState(42)
+        rng = self._pu_rng
         # 仅取训练折中 rating>0 的已知正例；折内合成负样本（来自 negativehdlist）
         # 在 PU 模式下完全不参与训练，只用于与 PU0 保持一致的测试协议
         pairs = np.array([[self.data.herb[e[0]], self.data.disease[e[1]]]
@@ -621,16 +625,17 @@ class HGHDA(herbRecommender):
         order = rng.permutation(n)
         for s in range(0, n, self.batch_size):
             idx = order[s:s + self.batch_size]
+            n_pos = len(idx)
             p_u = pairs[idx, 0].tolist()
             p_v = pairs[idx, 1].tolist()
-            nU = self.batch_size * self.pu_ratio
+            nU = n_pos * self.pu_ratio
             uu = rng.randint(0, self.num_herbs, nU).tolist()
             uv = rng.randint(0, nd, nU).tolist()
             for k in range(nU):
                 while int(nd * uu[k] + uv[k]) in pos_keys:
                     uu[k] = int(rng.randint(0, self.num_herbs))
                     uv[k] = int(rng.randint(0, nd))
-            yield p_u + uu, p_v + uv, None
+            yield p_u + uu, p_v + uv, n_pos
 
     def trainModel(self):
 
@@ -646,19 +651,20 @@ class HGHDA(herbRecommender):
         if self.decoder_bias:
             logits = logits + tf.gather(self.herb_bias, self.u_idx) + tf.gather(self.dis_bias, self.v_idx)
         if self.use_pu:
-            nb = self.batch_size
-            z_p = logits[:nb]
-            z_u = logits[nb:]
+            n_pos = self.pu_n_pos
+            z_p = tf.slice(logits, [0], [n_pos])
+            z_u = tf.slice(logits, [n_pos], [-1])
             R_pos = tf.reduce_mean(tf.nn.softplus(-z_p))
             R_pneg = tf.reduce_mean(tf.nn.softplus(z_p))
             R_uneg = tf.reduce_mean(tf.nn.softplus(z_u))
             neg_risk = R_uneg - self.pu_pi * R_pneg
             r_clip = tf.maximum(0.0, neg_risk)
-            pu_loss = self.pu_pi * R_pos + r_clip
-        #print("loss compute")
-        #print(logits)
-        #print(self.neg_disease_embedding)
+            pu_risk = self.pu_pi * R_pos + r_clip
+            pu_loss = tf.cast(n_pos, tf.float32) * pu_risk
         else:
+            #print("loss compute")
+            #print(logits)
+            #print(self.neg_disease_embedding)
             y=tf.nn.sigmoid_cross_entropy_with_logits(labels=self.neg_disease_embedding, logits=logits)
 
 
@@ -692,17 +698,17 @@ class HGHDA(herbRecommender):
         for epoch in range(self.maxEpoch):
             batches = self.next_batch_pu() if self.use_pu else self.next_batch_pairwise()
             for n, batch in enumerate(batches):
-                herb_idx, i_idx, j_idx = batch
                 if self.use_pu:
-                    zeros = np.zeros(len(herb_idx), dtype=np.float32)
+                    herb_idx, i_idx, n_pos = batch
                     _, l, rp, rpn, run, rc = self.sess.run(
                         [train, loss, R_pos, R_pneg, R_uneg, r_clip],
-                        feed_dict={self.u_idx: herb_idx, self.neg_idx: zeros,
-                                   self.v_idx: i_idx, self.isTraining: 1})
+                        feed_dict={self.u_idx: herb_idx, self.v_idx: i_idx,
+                                   self.pu_n_pos: n_pos, self.isTraining: 1})
                     if n % 5 == 0:
-                        print('PU ep%d b%d loss %.4f | R_pos %.4f R_pneg %.4f R_uneg %.4f clip %.4f'
-                              % (epoch + 1, n, l, rp, rpn, run, rc))
+                        print('PU ep%d b%d npos %d loss %.4f | R_pos %.4f R_pneg %.4f R_uneg %.4f clip %.4f'
+                              % (epoch + 1, n, n_pos, l, rp, rpn, run, rc))
                 else:
+                    herb_idx, i_idx, j_idx = batch
                     _, l = self.sess.run([train, loss],
                                 feed_dict={self.u_idx: herb_idx, self.neg_idx: j_idx, self.v_idx: i_idx,self.isTraining:1})
                     print('training:', epoch + 1, 'batch', n, 'loss:', l)
