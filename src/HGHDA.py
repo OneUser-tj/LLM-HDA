@@ -102,6 +102,19 @@ class HGHDA(herbRecommender):
         if self.use_elem and not self.use_disch:
             print('elem.enhance.setup requires disease.attrchannel.setup; disabled')
             self.use_elem = False
+        self.use_ppi = False
+        self.ppi_gamma_init = 0.1
+        self.ppi_file = 'ppi_human_string_700.npz'
+        if self.config.contains('ppi.setup'):
+            popt = OptionConf(self.config['ppi.setup'])
+            self.use_ppi = popt.isMainOn()
+            if popt.contains('-file'):
+                self.ppi_file = popt['-file']
+            if popt.contains('-gamma'):
+                self.ppi_gamma_init = float(popt['-gamma'])
+        if self.use_ppi and not self.use_disch:
+            print('ppi.setup requires disease.attrchannel.setup; disabled')
+            self.use_ppi = False
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -236,6 +249,17 @@ class HGHDA(herbRecommender):
         D_P_e = P_d.sum(axis=0).reshape(1, -1)
         temp1 = (P_d.multiply(1.0 / D_P_e)).transpose()
         temp2 = (P_d.transpose().multiply(1.0 / D_P_v)).transpose()
+        if self.use_ppi:
+            keep = np.zeros(self.num_diseases, dtype=np.float32)
+            for e in self.data.trainingData:
+                d = self.data.disease.get(e[1])
+                if d is not None:
+                    keep[d] = 1.0
+            temp2 = temp2.multiply(keep.reshape(1, -1)).tocsr()
+            rs = np.maximum(np.asarray(temp2.sum(axis=1)).ravel(), 1e-8)
+            temp2 = temp2.multiply((1.0 / rs).reshape(-1, 1)).tocsr()
+            print('strict cold: protein updates (P_n) restricted to %d training diseases of fold %s'
+                  % (int(keep.sum()), self.foldInfo))
         pd_edge=temp1
         pd_node=temp2
         A_pde=pd_edge.tocoo()
@@ -451,6 +475,17 @@ class HGHDA(herbRecommender):
         all_compound_embeddings = [compound_embeddings]
 
         protein_embeddings = self.protein_embeddings
+        if self.use_ppi:
+            ppi = np.load(os.path.join(dataDir(self.config), self.ppi_file))
+            ind = np.stack([ppi['row'], ppi['col']], axis=1).astype(np.int64)
+            self.A_ppi = tf.SparseTensor(tf.constant(ind), tf.constant(ppi['data'].astype(np.float32)),
+                                         [int(ppi['shape'][0]), int(ppi['shape'][1])])
+            self.weights['W_PPI'] = tf.Variable(initializer([self.emb_size, self.emb_size]), name='W_PPI')
+            self.gamma_ppi = tf.Variable(self.ppi_gamma_init, dtype=tf.float32, name='gamma_ppi')
+            ppi_msg = tf.sparse_tensor_dense_matmul(self.A_ppi, tf.matmul(protein_embeddings, self.weights['W_PPI']))
+            protein_embeddings = tf.math.l2_normalize(
+                protein_embeddings + self.gamma_ppi * tf.nn.leaky_relu(ppi_msg), axis=1)
+            print('PPI residual once: nnz=%d, gamma_init=%.2f' % (len(ppi['data']), self.ppi_gamma_init))
         all_protein_embeddings = [protein_embeddings]
         all_hc_embeddings=[]
         all_pd_embeddings=[]
