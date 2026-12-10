@@ -69,6 +69,8 @@ class FileIO(object):
         if ratingConfig.contains('-delim'):
             delim=ratingConfig['-delim']
         # 负样本数量与正样本数量相同（1:1比例）
+        # PU 模式（pu.setup=on）不改动此处：整集负采样保持与 PU0 完全一致，
+        # 保证 5 折划分与测试集负样本逐条相同；PU 侧只在模型采样器里忽略训练负样本
         n_positive = len(trainingData)
         # 用独立种子的 Random 抽取负样本，保证每次运行抽到完全相同的负样本；
         # 种子优先级：-negseed > -seed > 默认 42。-negseed 与冷启动分折种子（-seed）
