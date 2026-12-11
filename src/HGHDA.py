@@ -118,6 +118,8 @@ class HGHDA(herbRecommender):
         self.use_pu = False
         self.pu_pi = 0.01
         self.pu_ratio = 3
+        self.pu_pi_mode = 'fixed'
+        self.pu_pi_mult = 1.0
         if self.config.contains('pu.setup'):
             pu_opt = OptionConf(self.config['pu.setup'])
             self.use_pu = pu_opt.isMainOn()
@@ -125,6 +127,10 @@ class HGHDA(herbRecommender):
                 self.pu_pi = float(pu_opt['-pi'])
             if pu_opt.contains('-u_ratio'):
                 self.pu_ratio = int(pu_opt['-u_ratio'])
+            if pu_opt.contains('-pi_mode'):
+                self.pu_pi_mode = pu_opt['-pi_mode']
+            if pu_opt.contains('-pi_mult'):
+                self.pu_pi_mult = float(pu_opt['-pi_mult'])
         if self.use_typegate:
             def _col_types(vocab_name, prefix_order):
                 ids = []
@@ -651,15 +657,24 @@ class HGHDA(herbRecommender):
         if self.decoder_bias:
             logits = logits + tf.gather(self.herb_bias, self.u_idx) + tf.gather(self.dis_bias, self.v_idx)
         if self.use_pu:
+            n_train_pos = sum(1 for e in self.data.trainingData if float(e[2]) > 0)
+            pi_lb = n_train_pos / float(self.num_herbs * self.num_diseases)
+            if self.pu_pi_mode == 'train_lower_bound':
+                self.pu_pi_eff = min(self.pu_pi_mult * pi_lb, 0.20)
+            else:
+                self.pu_pi_eff = self.pu_pi
+            print('[%s] PU pi_eff=%.6f (mode=%s mult=%.2f train_pos=%d dim=%dx%d pi_lb=%.6f)'
+                  % (getattr(self, 'foldInfo', '[?]'), self.pu_pi_eff, self.pu_pi_mode,
+                     self.pu_pi_mult, n_train_pos, self.num_herbs, self.num_diseases, pi_lb))
             n_pos = self.pu_n_pos
             z_p = tf.slice(logits, [0], [n_pos])
             z_u = tf.slice(logits, [n_pos], [-1])
             R_pos = tf.reduce_mean(tf.nn.softplus(-z_p))
             R_pneg = tf.reduce_mean(tf.nn.softplus(z_p))
             R_uneg = tf.reduce_mean(tf.nn.softplus(z_u))
-            neg_risk = R_uneg - self.pu_pi * R_pneg
+            neg_risk = R_uneg - self.pu_pi_eff * R_pneg
             r_clip = tf.maximum(0.0, neg_risk)
-            pu_risk = self.pu_pi * R_pos + r_clip
+            pu_risk = self.pu_pi_eff * R_pos + r_clip
             pu_loss = tf.cast(n_pos, tf.float32) * pu_risk
         else:
             #print("loss compute")
