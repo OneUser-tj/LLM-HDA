@@ -248,6 +248,115 @@ cd src && python main.py ./HGHDA_cold_layeratt.conf
 5. **结构化增强与辅助任务正式弃用**：证素分解（O1 0.7536 ≈ O1-random 0.7535，结构≈随机）与 D-T 掩码重建（5 个实现版本 0.7498~0.7509，均 −0.005，根因：D-T 仅 ~4.9k 边、监督量撑不起稀释）经对照实验证伪，保留为消融；
 6. 双通道 + 门控 + 层注意力 + **合法先验 nnPU** 为当前最终模型：**AUROC 0.7583 ± 0.017 / AUPRC 0.7358 ± 0.016（5 种子）**，AUPRC 5/5 种子正提升（+0.0240，t=3.18），代码与数据全部可复现。
 
+## 🏗️ 模型设计说明（端到端架构与训练目标）
+
+当前模型在 HGHDA 基座上引入**双通道属性超图、节点级门控融合、全局层注意力**与**合法先验 nnPU 训练目标**。全部实现在 `src/HGHDA.py`，各模块由 `.conf` 独立开关控制，缺省全关时与原版 HGHDA 完全一致。
+
+### 1. 整体架构数据流
+
+```
+成分 X_C (11669×64, 自门控)              靶点 X_P (10933×64, 固定自编码器输入)
+      │                                        │
+      ▼                                        ▼
+ ┌─────────────────── 第 l 层传播（l = 1..5）───────────────────────┐
+ │  H-C 主机制:  M_hc = H_e · C^(l-1)     P-D 主机制:  M_pd = P_e · P^(l-1)
+ │  H-A 药属性:  M_ha = A_e · Z_A^(l-1)   D-T 病语义:  M_dt = D_e · Z_T^(l-1)
+ │  标签节点更新: Z_A ← L2Norm(LeakyReLU(A_n M_ha W_A) + Z_A)（疾病侧同理）
+ │  节点级门控:   g_h = σ([M_hc ‖ M_ha] W_g,h^l + b_g,h^l)  ∈ [0,1]^(568×64)
+ │               g_d = σ([M_pd ‖ M_dt] W_g,d^l + b_g,d^l)  ∈ [0,1]^(1329×64)
+ │  凸组合融合:   F_h^l = g_h ⊙ M_hc + (1-g_h) ⊙ M_ha
+ │               F_d^l = g_d ⊙ M_pd + (1-g_d) ⊙ M_dt
+ │  归一化:       F_h^l, F_d^l ← L2Norm(·)；C^(l), P^(l) 经反向聚合+残差+L2Norm 更新
+ └──────────────────────────────────────────────────────────────────┘
+      │                                        │
+      ▼                                        ▼
+ 全局层注意力: α_h = n_layer · softmax(a_h)   α_d = n_layer · softmax(a_d)
+ 最终节点表示:  E_H = Σ_l α_h[l] · F_h^l      E_D = Σ_l α_d[l] · F_d^l
+      │                                        │
+      └──────────────┬─────────────────────────┘
+                     ▼
+        点积解码: z(h,d) = E_H[h] · E_D[d]，ŷ = sigmoid(z(h,d))
+                     │
+                     ▼
+        训练损失: BCE（默认） 或 合法先验 nnPU（pu.setup=on）
+```
+
+### 2. 超图传播（双侧同构）
+
+设二部关联矩阵 `H_C ∈ {0,1}^(568×11669)`，定义按关联对方度数归一化的聚合算子：
+- `H_e[h,c] = H_C[h,c] / deg(c)`：`H_e · C` 得到每味药对其所有成分表示的**均值聚合**；
+- `H_n[c,h] = H_C[h,c] / deg(h)`：`H_n · M_hc` 把药表示回传给成分，供下一层更新。
+
+四个通道均复用这一均值超图卷积，不做任何稠密大矩阵乘法或测试 H-D 边传播：
+
+| 通道 | 关联矩阵 | 节点初始表示 | 说明 |
+|---|---|---|---|
+| H-C（药←成分） | `H_C`（568×11669） | Morgan 指纹→Tanimoto→自编码器 64 维，前置逐维 sigmoid 自门控 | 主机制证据 |
+| P-D（病←靶点） | `P_D`（1329×10933） | 蛋白序列相似度→自编码器 64 维 | 主机制证据 |
+| H-A（药←药性标签） | `herb_attr_incidence.txt`（568×207） | 207 个可训练标签节点（Glorot 初始化），逐层残差+L2Norm 更新 | 四气五味/归经/部位/毒性，LLM 补全缺失字段 |
+| D-T（病←中医标签） | `disease_attr_incidence.txt`（1329×1185） | 1185 个可训练标签节点，逐层残差+L2Norm 更新 | LLM 受限生成的病名(B)/病机(J)/脏腑(Z) |
+
+### 3. 节点级门控融合（`gate.fusion.setup=on`）
+
+未开门控时为标量加权 `M_hc + β · M_ha`（所有药共享一个 β）。开门控后改为**每味药、每层、每一维独立**的 64 维凸门控：
+
+```
+g_h = sigmoid([M_hc ‖ M_ha] · W_g,h^l + b_g,h^l)      # W ∈ R^(128×64)
+F_h^l = g_h ⊙ M_hc + (1 - g_h) ⊙ M_ha
+```
+
+成分/靶点信息充足的药自动提高 `g_h`（信主机制），分子证据稀疏但药性完整的药则更多依赖属性通道。疾病侧同理（`W_g,d^l ∈ R^(128×64)`）。
+
+### 4. 全局层注意力（`layer.att.setup=on`）
+
+5 层输出不再直接等权求和，而是用药/病各自独立的 5 个可学习 logit 做 softmax 加权（代码中乘 `n_layer` 使初始权重为 1，与等权求和起点一致）：
+
+```
+α_h = 5 · softmax(layer_logits_h)    # 初始 α_h = [1,1,1,1,1]
+E_H = Σ_{l=1..5} α_h[l] · F_h^l
+```
+
+跨种子稳定学到 **L1 提拔（≈1.19 / 1.12）、L3–L4 降权、L5 微升**，说明一跳局部聚合最可靠、深层存在过平滑。
+
+### 5. 训练目标：BCE 与合法先验 nnPU（`pu.setup=on`）
+
+**严格无泄露约定**：
+- 冷启动按整味药 5 折切分（`-seed`），测试药的 H-D 关联不参与训练、不参与图传播梯度；
+- 训练负样本/测试负样本由 `-negseed 43` 固定（1:1）。nnPU 模式下**忽略训练折内的合成负样本**，只取 `rating > 0` 的已知正例作为 P；
+- U 集从 `568 × 1329` 全空间均匀采样（数量为当前批正例数的 `u_ratio` 倍，默认 3），**仅排除训练正例**，不读取测试标签。
+
+**逐折合法先验**（`-pi_mode train_lower_bound`）：
+
+```
+pi_lb_fold = n_train_pos / (n_herbs × n_diseases)     # 仅由当前训练折正例计算
+π = min(pi_mult × pi_lb_fold, 0.20)                   # 最终配置 pi_mult = 1.25 → π ≈ 0.042–0.044
+```
+
+先验不得低于已观测正例比例下界；过小 π（如 0.0056/0.01）会把所有 logit 压到 `logit(π) ≈ -5`。
+
+**nnPU 风险**（`z_p` / `z_u` 按当前批真实正例数 `n_pos` 用 `tf.slice` 动态切分）：
+
+```
+R_pos     = mean(softplus(-z_p))
+R_pneg    = mean(softplus(z_p))
+R_uneg    = mean(softplus(z_u))
+R_nnPU    = π · R_pos + max(0, R_uneg - π · R_pneg)
+loss      = n_pos · R_nnPU + 0.001 · Σ||W||² + 0.2 · (||E_H||² + ||E_D||²)
+```
+
+乘回 `n_pos` 是为了与原版 `reduce_sum(BCE)` 保持相同的任务损失/正则化相对尺度。每折随机数生成器仅初始化一次（`RandomState(42)`），逐 epoch 抽取不同的 U 与正例顺序。
+
+### 6. 模块开关速查
+
+| 配置项 | 作用 | 最终模型（`HGHDA_cold_pu_lb125.conf`） |
+|---|---|---|
+| `herb.attrchannel.setup=on` | 开启 H-A 药属性超图通道 | on |
+| `disease.attrchannel.setup=on` | 开启 D-T 疾病中医超图通道 | on |
+| `gate.fusion.setup=on` | 节点级 64 维凸门控替代全局标量 β | on |
+| `layer.att.setup=on` | 五层全局 softmax 层注意力 | on |
+| `pu.setup=on -pi_mode train_lower_bound -pi_mult 1.25 -u_ratio 3` | 合法先验 nnPU 损失与 P/U 采样器 | on（BCE 版主线见 `HGHDA_cold_layeratt.conf`） |
+| `herb.attribute.setup` / `herb.sim.setup` / `ppi.setup` 等 | 已验证无效的注入/kNN/PPI 等消融模块 | off（保留复现） |
+
 ## 🚀 安装
 
 创建虚拟环境并安装依赖：
@@ -264,8 +373,12 @@ pip install -r requirements.txt
 
 ```bash
 cd src
+python main.py ./HGHDA_cold.conf       # dataset-evidence，冷启动基线（无属性通道）
+python main.py ./HGHDA_cold_layeratt.conf    # 双通道 + 门控 + 层注意力（BCE 主线）
+python main.py ./HGHDA_cold_pu_lb125.conf    # 上述编码器 + 合法先验 nnPU（当前最终模型）
+
+# 其他历史对照配置
 python main.py ./HGHDA.conf            # dataset-path，标准 5 折交叉验证
-python main.py ./HGHDA_cold.conf       # dataset-path，冷启动（按 herb 分组）
 python main.py ./HGHDA_std.conf        # dataset-path，标准 5 折（同 HGHDA.conf）
 python main.py ./HGHDA_evidence.conf   # dataset-evidence，标准 5 折
 python main.py ./HGHDA_cold_attr.conf  # dataset-evidence，冷启动 + multi-hot 属性注入
@@ -285,21 +398,20 @@ python main.py ./HGHDA_cold_llmsim.conf # dataset-evidence，冷启动 + LLM 补
 |---|---|
 | 数据集 | `src/dataset-evidence/`（证据增强版：H-D 32,415 条 = 9,588 证据关联 + 22,827 HERB 2.0 官方统计推断） |
 | 评估任务 | 冷启动 5 折交叉验证（按 herb 分组；每折测试 108/108/108/108/110 味，训练/测试 herb 严格零重叠） |
-| 划分种子 | 固定 `-seed 42`（每次运行抽取的 herb 折完全一致，可复现） |
-| 模型 | HGHDA（双通道超图卷积），隐因子 64 维 |
+| 划分种子 | `-seed` 控制药材折划分（主报告 `-seed 42`，稳健性验证取 42/1/2/3/4） |
+| 负样本种子 | `-negseed 43` 固定，测试阴性对逐条一致 |
+| 模型 | HGHDA 基座 + 双属性超图通道 + 节点级门控 + 全局层注意力，隐因子 64 维 |
 | 训练 | 4 epoch，batch size 2000，学习率 init 0.005 / max 1 |
 | 正则化 | regU 0.001，regI 0.001，regB 0.2，regS 0.2 |
-| 负样本 | 与正样本 1:1，从全集剔除正样本后全局均匀采样（32,415 对） |
+| 训练目标 | 原版 BCE（1:1 负采样）或合法先验 nnPU（P=训练正例，U=全集均匀采样，π 逐折由训练正例下界计算） |
 | 预训练输入 | 成分/靶点 64 维自编码器 embedding（见"预训练 embedding"一节） |
 | 环境 | Python 3.9，TensorFlow-CPU 2.6.2，Windows |
-| 运行命令 | `cd src && python main.py ./HGHDA_cold.conf` |
+| 运行命令 | `cd src && python main.py ./HGHDA_cold_pu_lb125.conf` |
 
-### 实验结果（dataset-evidence 冷启动，2026-11-26 运行）
+### 实验结果（dataset-evidence 冷启动，2026-11-26 早期运行归档）
 
-> **基线波动说明**：负采样与权重初始化未固定种子，同一基线配置不同次运行的
-> AUROC 在 0.718~0.731 间波动（已观测三次：0.7312 / 0.7177 / 0.7243）。
-> 因此**只有同一次会话内的对照才有效**——上一节"冷启动对照"表的基线
-> （0.7243）是与所有属性变体同会话跑出的；请勿跨表比较绝对值。
+> **历史说明**：以下为早期未固定负采样种子的基线记录（AUROC 在 0.718~0.731 间波动）。
+> 当前所有正式对照均已固定 `-negseed 43` 与 `-seed`，请以"主结果"一节为准。
 
 5 折平均：
 
@@ -336,9 +448,14 @@ python main.py ./HGHDA_cold_llmsim.conf # dataset-evidence，冷启动 + LLM 补
 - `datapath`：H_D 数据文件路径
 - `dataset.setup`：数据集目录（见上节）
 - `ratings.setup`：列映射，默认 `-columns 0 1 2`（herb, disease, rating）
-- `evaluation.setup`：交叉验证折数，`-cv 5` 标准 5 折；`-cv 5 -cold` 冷启动 5 折
+- `evaluation.setup`：交叉验证折数，`-cv 5` 标准 5 折；`-cv 5 -cold` 冷启动 5 折；`-seed` 分折种子；`-negseed` 负采样种子
 - `num.factors`：隐因子维度（默认 64）
 - `num.max.epoch`：最大训练轮数（默认 4）
+- `herb.attrchannel.setup=on -file herb_attr_incidence.txt`：药属性节点超图通道
+- `disease.attrchannel.setup=on -file disease_attr_incidence.txt`：疾病中医病机节点超图通道
+- `gate.fusion.setup=on`：节点级 64 维门控融合（替代全局标量 β）
+- `layer.att.setup=on`：五层全局层注意力
+- `pu.setup=on -pi_mode train_lower_bound -pi_mult 1.25 -u_ratio 3`：合法先验 nnPU 训练损失与采样器（不加 `pu.setup` 时退化为原版 BCE）
 - `output.setup`：结果输出目录
 
 ## 🚄 Benchmarks
