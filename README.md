@@ -3,7 +3,7 @@
 </h1>
 
 基于双通道超图卷积网络（Dual-channel Hypergraph Convolutional Network）预测中药（herb）-疾病（disease）关联。
-本仓库在论文《Dual-channel hypergraph convolutional network for predicting herb–disease associations》（Briefings in Bioinformatics, 2024）官方代码基础上，将数据源由 TCM-suite 替换为 HERB 2.0 数据库，并重构了数据集构建流程。
+本仓库在论文《Dual-channel hypergraph convolutional network for predicting herb–disease associations》（Briefings in Bioinformatics, 2024）官方代码基础上，将数据源由 TCM-suite 替换为 HERB 2.0 数据库，并引入 **LLM 知识补全的药性/中医病机双属性超图通道、节点级门控、全局层注意力与合法先验 nnPU 训练目标**（端到端设计见下文"模型设计说明"）。
 
 ## 📂 目录说明
 
@@ -180,7 +180,7 @@ Eˡ ← Eˡ + β · new_attr_edge          # 结构来自"共享属性"，无相
 
 - **合法先验**：`pi = min(1.25 × n_train_pos / (568×1329), 0.20)`，逐折仅由训练正例计算（π≈0.042–0.044）。先验必须 ≥ 已观测正例比例下界（π=0.0056/0.01 属于非法先验，会把所有 logit 压到 logit(π)≈−5）
 - **损失与采样**：R_pos / R_pneg / R_uneg 取均值，总风险乘回 `n_pos` 以对齐原 BCE 正则尺度；尾批用 `pu_n_pos` 动态切分；每折固定种子、逐 epoch 重采样 U
-- **5 种子配对（vs PU0）**：AUPRC **5/5 种子正提升**，Δ = **+0.0240 ± 0.0169**（t=3.18）；AUROC 3/5 正提升，Δ = **+0.0054 ± 0.0163**（t=0.75，种子间方差较大）
+- **5 种子配对（vs PU0）**：AUPRC **5/5 种子正提升**，Δ = **+0.0240 ± 0.0169**（t=3.18）；AUROC 3/5 正提升，Δ = **+0.0054 ± 0.0163**（t=0.75，种子间方差较大）；但逐药 Top-3 / Top-5 P 下降（见消融 E2），故逐药推荐建议用 BCE 版
 
 学到的层权重跨种子一致：**L1 被提拔（药 1.19 / 病 1.12，直接一跳聚合
 最可靠）、L3-L4 降权（过平滑）、L5 小幅回升**——"浅层传播更可靠"的
@@ -191,14 +191,16 @@ AUROC Δ = −0.003 ± 0.016（t=−0.48，无显著差异；种子间 +0.014~�
 高方差摆动，seed 4 崩塌 −0.033），AUPRC Δ = +0.005 ± 0.019——W_score
 4096 参数超出 4 epoch 冷启动训练预算的稳定容量，弃用并保留为消融记录。
 
-最优模型复现：
+模型复现（编码器相同，按场景选训练目标）：
 
 ```bash
-cd src && python main.py ./HGHDA_cold_layeratt.conf
-# = HGHDA 基座 + herb.attrchannel.setup（568×207 药性标签）
-#        + disease.attrchannel.setup（1329×1185 中医病名/病机/脏腑标签）
-#        + gate.fusion.setup（节点级凸门融合）
-#        + layer.att.setup（全局层注意力，L1 1.19↑ / L3-4↓）
+cd src
+python main.py ./HGHDA_cold_layeratt.conf    # 逐药推荐 / Top-K 场景（BCE）
+python main.py ./HGHDA_cold_pu_lb125.conf    # 全局筛选 / AUPRC 场景（合法先验 nnPU）
+# 共享编码器 = HGHDA 基座 + herb.attrchannel.setup（568×207 药性标签）
+#                  + disease.attrchannel.setup（1329×1185 中医病名/病机/脏腑标签）
+#                  + gate.fusion.setup（节点级凸门融合）
+#                  + layer.att.setup（全局层注意力，L1 1.19↑ / L3-4↓）
 ```
 
 ### 消融 A：属性特征形态（注入通路 `herb.attribute.setup`）
@@ -288,7 +290,14 @@ cd src && python main.py ./HGHDA_cold_layeratt.conf
 
 ## 🏗️ 模型设计说明（端到端架构与训练目标）
 
-当前模型在 HGHDA 基座上引入**双通道属性超图、节点级门控融合、全局层注意力**与**合法先验 nnPU 训练目标**。全部实现在 `src/HGHDA.py`，各模块由 `.conf` 独立开关控制，缺省全关时与原版 HGHDA 完全一致。
+当前模型由**一个共享编码器**与**两种可切换的训练目标**组成，全部实现在 `src/HGHDA.py`：
+
+- **共享编码器**（两配置完全一致）：HGHDA 基座 + 双通道属性超图（H-A 药性 / D-T 中医病机）+ 节点级门控融合 + 全局层注意力 + 点积解码器；
+- **训练目标二选一**（编码器不动，仅换 H-D 损失与采样器）：
+  - **BCE**（`HGHDA_cold_layeratt.conf`）：1:1 负采样交叉熵。**逐药局部推荐 / Top-K 场景首选**（逐药 Top-3 P 0.5412、Top-5 P 0.5092，5 种子方差最小）；
+  - **合法先验 nnPU**（`HGHDA_cold_pu_lb125.conf`）：不把未知对当真负例。**全局大规模筛选场景首选**（AUPRC 0.7358 ± 0.016、全局 Top-10% P 0.8194，但逐药 Top-K 下降，见消融 E）。
+
+各模块由 `.conf` 独立开关控制，缺省全关时与原版 HGHDA 完全一致。
 
 ### 1. 整体架构数据流
 
@@ -386,13 +395,13 @@ loss      = n_pos · R_nnPU + 0.001 · Σ||W||² + 0.2 · (||E_H||² + ||E_D||²
 
 ### 6. 模块开关速查
 
-| 配置项 | 作用 | 最终模型（`HGHDA_cold_pu_lb125.conf`） |
+| 配置项 | 作用 | 共享编码器 + nnPU（`HGHDA_cold_pu_lb125.conf`） |
 |---|---|---|
-| `herb.attrchannel.setup=on` | 开启 H-A 药属性超图通道 | on |
-| `disease.attrchannel.setup=on` | 开启 D-T 疾病中医超图通道 | on |
-| `gate.fusion.setup=on` | 节点级 64 维凸门控替代全局标量 β | on |
-| `layer.att.setup=on` | 五层全局 softmax 层注意力 | on |
-| `pu.setup=on -pi_mode train_lower_bound -pi_mult 1.25 -u_ratio 3` | 合法先验 nnPU 损失与 P/U 采样器 | on（BCE 版主线见 `HGHDA_cold_layeratt.conf`） |
+| `herb.attrchannel.setup=on` | 开启 H-A 药属性超图通道 | on（两配置相同） |
+| `disease.attrchannel.setup=on` | 开启 D-T 疾病中医超图通道 | on（两配置相同） |
+| `gate.fusion.setup=on` | 节点级 64 维凸门控替代全局标量 β | on（两配置相同） |
+| `layer.att.setup=on` | 五层全局 softmax 层注意力 | on（两配置相同） |
+| `pu.setup=on -pi_mode train_lower_bound -pi_mult 1.25 -u_ratio 3` | 合法先验 nnPU 损失与 P/U 采样器 | on；逐药推荐场景去掉此项即为 BCE 版（`HGHDA_cold_layeratt.conf`） |
 | `herb.attribute.setup` / `herb.sim.setup` / `ppi.setup` 等 | 已验证无效的注入/kNN/PPI 等消融模块 | off（保留复现） |
 
 ## 🚀 安装
